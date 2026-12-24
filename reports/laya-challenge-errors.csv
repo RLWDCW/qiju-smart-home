@@ -1,0 +1,22 @@
+﻿mode,id,text,scene,actions,query,reject,pred_scene,pred_actions,pred_query,message,route
+laya,C001,我到家啦，欢迎我一下,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C002,刚进门，帮我切回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C003,加完班终于回来了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C004,一会要出门，先开离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C005,出门上班去喽,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C009,把客厅切成影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C010,今天好累，准备睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C012,大家晚安,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C013,早安，新的一天开始啦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C018,想在客厅看看书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,laya
+laya,C037,晚安，关掉净化器,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C050,外头阳光太晃眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C051,屋里好热啊,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C052,地上有点脏,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C053,空气太闷了,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C054,家里有点暗,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,C055,这里很吵,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya_policy,C012,大家晚安,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,大模型响应超时，未执行。请用明确的场景或设备名称重试。,llm
+laya_policy,C013,早安，新的一天开始啦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,大模型响应超时，未执行。请用明确的场景或设备名称重试。,llm
+laya_policy,C018,想在客厅看看书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,laya
+laya_policy,C037,晚安，关掉净化器,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,大模型响应超时，未执行。请用明确的场景或设备名称重试。,llm

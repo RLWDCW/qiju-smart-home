@@ -1,0 +1,157 @@
+{
+  "time": "2026-12-22T19:56:24",
+  "python": "3.12.10",
+  "dataset": "rooms.csv",
+  "live": true,
+  "results": {
+    "rules": {
+      "count": 2244,
+      "correct": 2220,
+      "accuracy": 98.93,
+      "failures": {
+        "refused": 84
+      },
+      "wrong_actions": 0,
+      "llm_p95": null,
+      "llm_mean": null,
+      "mean": 0.032,
+      "p95": 0.05,
+      "max": 0.308,
+      "over500": 0,
+      "groups": {
+        "compound": [
+          615,
+          615
+        ],
+        "query": [
+          300,
+          300
+        ],
+        "value": [
+          342,
+          342
+        ],
+        "guard": [
+          60,
+          60
+        ],
+        "switch": [
+          750,
+          750
+        ],
+        "indirect": [
+          0,
+          24
+        ],
+        "scope": [
+          63,
+          63
+        ],
+        "context": [
+          18,
+          18
+        ],
+        "scene": [
+          72,
+          72
+        ]
+      },
+      "routes": {
+        "rules": 2205,
+        "guard": 39
+      }
+    },
+    "llm": {
+      "count": 2244,
+      "correct": 1647,
+      "accuracy": 73.4,
+      "failures": {
+        "output": 596,
+        "refused": 60
+      },
+      "wrong_actions": 1,
+      "llm_p95": 147.151,
+      "llm_mean": 102.889,
+      "mean": 101.102,
+      "p95": 146.709,
+      "max": 743.482,
+      "over500": 4,
+      "groups": {
+        "compound": [
+          289,
+          615
+        ],
+        "query": [
+          254,
+          300
+        ],
+        "value": [
+          330,
+          342
+        ],
+        "guard": [
+          60,
+          60
+        ],
+        "switch": [
+          594,
+          750
+        ],
+        "indirect": [
+          6,
+          24
+        ],
+        "scope": [
+          27,
+          63
+        ],
+        "context": [
+          18,
+          18
+        ],
+        "scene": [
+          69,
+          72
+        ]
+      },
+      "routes": {
+        "llm": 2205,
+        "guard": 39
+      }
+    }
+  },
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "build": "b12000",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "temperature": 0,
+  "warmup_ms": "261.523",
+  "initial_state": {
+    "light": 80,
+    "ac": 26,
+    "curtain": 100,
+    "tv": 0,
+    "lamp": 45,
+    "speaker": 0,
+    "purifier": 0,
+    "vacuum": 0,
+    "humidifier": 0,
+    "master_light": 0,
+    "master_lamp": 0,
+    "master_ac": 0,
+    "master_curtain": 100,
+    "master_humidifier": 0,
+    "guest_light": 0,
+    "guest_ac": 0,
+    "guest_curtain": 100,
+    "study_light": 0,
+    "study_lamp": 0,
+    "study_ac": 0,
+    "study_purifier": 0,
+    "kitchen_light": 0,
+    "kitchen_fan": 0,
+    "bath_light": 0,
+    "bath_fan": 0
+  },
+  "dataset_sha256": "8e8431cb62ae88f5c327a0f5cd95c181cee58a0e75ea8ea82d119dcd12cf23a9",
+  "prompt_sha256": "4cea4e898941e515ed01946df9771f9062a23cd2be324c3dbac0a825be5a57dc"
+}

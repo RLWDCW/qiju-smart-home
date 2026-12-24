@@ -1,0 +1,14 @@
+{
+  "count": 2244,
+  "correct": 2220,
+  "accuracy": 98.93,
+  "routes": {
+    "rules": 2205,
+    "guard": 39
+  },
+  "mode": "rules",
+  "mean_ms": 5.093,
+  "p95_ms": 16.301,
+  "max_ms": 35.897,
+  "over500": 0
+}

@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-20T14:49:25",
+  "python": "3.12.10",
+  "dataset": "test.csv",
+  "live": false,
+  "results": {
+    "rules": {
+      "count": 2572,
+      "correct": 2312,
+      "accuracy": 89.89,
+      "mean": 0.018,
+      "p95": 0.03,
+      "max": 0.296,
+      "over500": 0,
+      "groups": {
+        "value": [
+          440,
+          440
+        ],
+        "scene": [
+          400,
+          600
+        ],
+        "guard": [
+          60,
+          60
+        ],
+        "query": [
+          360,
+          360
+        ],
+        "switch": [
+          720,
+          720
+        ],
+        "compound": [
+          332,
+          332
+        ],
+        "indirect": [
+          0,
+          60
+        ]
+      },
+      "routes": {
+        "rules": 2532,
+        "guard": 40
+      }
+    }
+  }
+}

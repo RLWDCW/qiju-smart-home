@@ -1,0 +1,261 @@
+﻿mode,id,text,scene,actions,query,reject,pred_scene,pred_actions,pred_query,message,route
+rules,T0015,嘿，我现在要出去一趟,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0022,听我说，我现在要出去一趟,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0027,该上床了，谢谢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0044,嗨，这里太黑了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0063,早晨好啊哦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0074,管家，空气有点闷！,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0077,进入学习模式哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0081,听我说，客厅太吵了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0082,嘿，准备看大片了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0087,管家，我这就走了！,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0095,外面太刺眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0106,管家，准备看会书！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0108,听我说，我想读本书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0126,嗨，切换到唤醒模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0128,我想读本书呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0143,管家，准备看大片了！,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0163,一块儿学习吧呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0167,马上离开家了，麻烦了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0181,地板脏了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0208,准备看大片了，谢谢,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0217,小管家，该上床了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0225,嗨，外面太刺眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0231,嗨，地板脏了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0252,嗨，该休息啦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0254,我已经醒了哦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0258,新的一天开始了哦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0259,嗨，我来写作业了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0279,听我说，家里没人啦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0283,嘿，我们准备入睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0296,嗨，打算看小说了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0316,我有点困了呢，谢谢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0319,听我说，地板脏了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0324,我们准备入睡了哦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0339,新的一天开始了，麻烦了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0342,我想读本书，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0344,今晚要看剧呀,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0350,小管家，我想读本书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0351,我这就走了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0374,一块儿学习吧,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0382,听我说，该上床了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0383,嗨，马上离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0409,听我说，一块儿学习吧,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0424,一块儿学习吧，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0431,我已经醒了，谢谢,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0434,听我说，进入学习模式,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0466,嘿，今晚要看剧,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0469,管家，我现在要出去一趟！,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0472,嗨，进入学习模式,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0490,我们准备入睡了，谢谢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0495,管家，家里没人啦！,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0499,听我说，我们准备入睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0500,屋里太热了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0527,嘿，地板脏了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0530,嗨，今晚要看剧,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0544,嗨，我有点困了呢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0560,小管家，地板脏了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0562,切换到唤醒模式呀,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0580,嗨，空气有点闷,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0582,小管家，一块儿学习吧,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0584,我想读本书，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0603,我来写作业了哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0616,管家，马上离开家了！,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0625,马上离开家了哦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0632,嗨，我们准备入睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0645,管家，一块儿学习吧！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0654,小管家，我们准备入睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0655,嘿，这里太黑了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0665,管家，打算看小说了！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0667,听我说，空气有点闷,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0686,准备看大片了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0703,小管家，屋里太热了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0706,这里太黑了哦,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0743,打算看小说了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0751,我有点困了呢哦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0761,切换到唤醒模式，谢谢,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0765,听我说，我有点困了呢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0770,我这就走了，麻烦了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0780,该休息啦，谢谢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0785,嘿，我来写作业了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0796,该休息啦，麻烦了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0808,一块儿学习吧，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0816,听我说，屋里太热了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0823,嘿，马上离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0830,家里没人啦，谢谢,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0845,该上床了呀,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0847,嘿，该休息啦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0854,该休息啦哦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0857,小管家，外面太刺眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0858,今晚要看剧，麻烦了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0879,小管家，我已经醒了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0915,准备看会书，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0923,嘿，切换到唤醒模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0926,切换到唤醒模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0935,管家，进入学习模式！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0941,进入学习模式呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0944,嗨，我想读本书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0957,家里没人啦，麻烦了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0978,小管家，该休息啦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0979,准备看大片了哦,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0991,小管家，这里太黑了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T0995,我有点困了呢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1004,嘿，该上床了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1021,新的一天开始了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1043,外面太刺眼了，谢谢,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1052,准备看大片了呀,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1092,我们准备入睡了，麻烦了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1097,听我说，我已经醒了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1098,进入学习模式,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1126,马上离开家了呀,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1140,我已经醒了呀,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1147,外面太刺眼了哦,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1157,马上离开家了，谢谢,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1160,嗨，我这就走了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1165,空气有点闷,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1177,听我说，准备看大片了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1182,管家，这里太黑了！,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1188,听我说，打算看小说了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1189,小管家，客厅太吵了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1197,嗨，准备看大片了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1207,新的一天开始了呀,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1209,屋里太热了，麻烦了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1212,空气有点闷，麻烦了,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1243,管家，屋里太热了！,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1280,嘿，空气有点闷,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1291,管家，今晚要看剧！,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1299,该上床了哦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1311,我现在要出去一趟，谢谢,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1323,听我说，准备看会书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1330,小管家，新的一天开始了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1349,屋里太热了哦,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1371,嗨，新的一天开始了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1375,听我说，早晨好啊,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1379,小管家，我这就走了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1381,管家，该休息啦！,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1382,管家，我们准备入睡了！,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1386,我想读本书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1397,该休息啦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1403,嗨，我现在要出去一趟,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1450,嘿，客厅太吵了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1470,嗨，客厅太吵了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1479,打算看小说了呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1484,嘿，家里没人啦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1497,我来写作业了，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1517,早晨好啊,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1520,管家，地板脏了！,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1536,听我说，这里太黑了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1553,客厅太吵了呀,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1569,我现在要出去一趟哦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1574,小管家，我有点困了呢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1585,小管家，我来写作业了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1592,管家，我已经醒了！,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1593,屋里太热了，谢谢,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1595,嘿，准备看会书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1602,我这就走了，谢谢,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1607,我来写作业了呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1620,该上床了，麻烦了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1621,这里太黑了呀,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1622,家里没人啦哦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1624,打算看小说了，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1627,我已经醒了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1638,管家，新的一天开始了！,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1640,嗨，家里没人啦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1646,新的一天开始了，谢谢,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1661,我这就走了哦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1663,屋里太热了呀,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1683,嘿，我已经醒了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1692,管家，我想读本书！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1706,听我说，马上离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1710,准备看会书呀,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1712,我有点困了呢呀,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1715,地板脏了，谢谢,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1736,我们准备入睡了呀,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1738,嗨，我已经醒了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1743,进入学习模式，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1754,听我说，外面太刺眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1765,准备看会书，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1767,我来写作业了，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1783,管家，早晨好啊！,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1786,听我说，切换到唤醒模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1797,嘿，早晨好啊,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1803,早晨好啊，谢谢,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1814,嘿，进入学习模式,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1833,早晨好啊，麻烦了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1837,空气有点闷哦,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1839,嘿，我想读本书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1842,打算看小说了，麻烦了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1853,听我说，我来写作业了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1857,我们准备入睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1868,客厅太吵了哦,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1876,小管家，家里没人啦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1911,嘿，屋里太热了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1922,听我说，该休息啦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1927,这里太黑了，谢谢,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1930,这里太黑了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1938,地板脏了呀,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1940,我想读本书哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1946,家里没人啦,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1948,切换到唤醒模式，麻烦了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1955,我这就走了呀,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1957,准备看会书哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1972,嘿，一块儿学习吧,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1973,管家，客厅太吵了！,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T1994,管家，该上床了！,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2005,管家，我来写作业了！,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2008,小管家，切换到唤醒模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2057,该上床了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2080,打算看小说了哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2082,早晨好啊呀,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2102,我现在要出去一趟，麻烦了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2112,该休息啦呀,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2140,准备看会书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2143,今晚要看剧哦,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2150,小管家，我现在要出去一趟,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2154,听我说，新的一天开始了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2172,嗨，屋里太热了,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2207,听我说，我这就走了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2215,家里没人啦呀,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2224,嗨，一块儿学习吧,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2227,我现在要出去一趟,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2230,管家，我有点困了呢！,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2233,客厅太吵了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2241,外面太刺眼了呀,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2243,嘿，新的一天开始了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2244,空气有点闷呀,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2245,我来写作业了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2257,小管家，今晚要看剧,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2259,嘿，打算看小说了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2272,一块儿学习吧哦,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2282,嗨，该上床了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2283,嘿，我这就走了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2285,小管家，早晨好啊,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2289,今晚要看剧,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2338,这里太黑了，麻烦了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2339,进入学习模式，谢谢,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2341,空气有点闷，谢谢,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2350,小管家，准备看大片了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2365,小管家，打算看小说了,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2380,地板脏了哦,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2388,嗨，早晨好啊,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2405,嗨，准备看会书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2407,听我说，今晚要看剧,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2410,小管家，空气有点闷,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2417,管家，切换到唤醒模式！,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2427,地板脏了，麻烦了,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2440,客厅太吵了，麻烦了,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2441,外面太刺眼了，麻烦了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2444,我已经醒了，麻烦了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2460,嘿，我有点困了呢,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2474,客厅太吵了，谢谢,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2488,小管家，马上离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2490,准备看大片了，麻烦了,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2510,管家，外面太刺眼了！,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2511,嘿，外面太刺眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2517,我现在要出去一趟呀,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2518,今晚要看剧，谢谢,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2526,小管家，准备看会书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2536,我有点困了呢，麻烦了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2561,马上离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2567,小管家，进入学习模式,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,T2572,切换到唤醒模式哦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules

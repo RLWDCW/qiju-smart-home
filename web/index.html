@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栖居 · 智能家居控制台</title>
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/style.css">
+<script src="/icons.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#home"><img src="/logo.svg" alt="">栖居</a>
+  <nav aria-label="主导航">
+    <a href="#home" data-page="home"><i data-icon="grid"></i>家庭总览</a>
+    <a href="#log" data-page="log"><i data-icon="history"></i>调度记录</a>
+    <a href="#metrics" data-page="metrics"><i data-icon="chart"></i>模型评测</a>
+  </nav>
+  <div class="row system"><span id="online"><b></b>模拟环境</span><button class="icon-btn" id="options" title="系统设置" aria-label="系统设置"><i data-icon="settings"></i></button></div>
+</div></header>
+<main class="wrap">
+<div id="loading" role="status">正在连接模拟家庭…</div>
+<section id="home" class="page" hidden>
+  <div class="roomlist" id="roomNav" role="group" aria-label="选择房间"></div>
+  <div class="hero">
+    <article class="panel environment">
+      <div class="row panelhead"><h1 id="roomTitle">客厅</h1><span id="activeCount"></span><span id="activeScene" hidden></span>
+        <div class="row tools"><button id="markersToggle" class="muted small" aria-pressed="true"></button>
+        <button id="zoom" class="icon-btn" title="放大当前房间" aria-label="放大当前房间"><i data-icon="expand"></i></button></div>
+      </div>
+      <div class="room" id="room">
+        <img id="roomPhoto" src="/room.png" alt="模拟客厅，窗帘和沙发在左，空调、电视和净化器在右">
+        <div id="screen"></div><div id="shade"></div><div id="markers"></div>
+      </div>
+    </article>
+    <article class="panel command">
+      <div class="row panelhead">
+        <h2><i data-icon="spark"></i>智能指令</h2>
+        <label class="select"><select id="mode" aria-label="选择决策模式"></select><i data-icon="down"></i></label>
+      </div>
+      <div class="scopeHint" id="scopeHint"></div>
+      <form id="commandForm">
+        <textarea id="command" rows="2" maxlength="200" placeholder="试试说「我要看电影，把空调调到 24 度」" aria-label="输入智能家居指令"></textarea>
+        <div class="row"><button class="muted" type="button" id="compare" title="只比较各方案的设备计划，不实际执行"><i data-icon="chart"></i>对比方案</button><button class="primary" id="submit"><i data-icon="send"></i>执行指令</button></div>
+      </form>
+      <div class="lower" aria-live="polite" id="feedback"></div>
+    </article>
+  </div>
+  <div class="sectionhead"><h2>家庭场景</h2><button class="muted small" id="sceneDetails"><i data-icon="list"></i>查看联动</button></div>
+  <div id="scenes"></div>
+  <div class="sectionhead devicehead"><div class="row"><h2><span id="deviceTitle">客厅设备</span><span id="deviceCount"></span></h2>
+    <button id="showAll" class="muted small" aria-pressed="false">查看全屋</button></div>
+    <div class="segmented" id="filter"><button class="selected" data-filter="all">全部</button><button data-filter="on">已开启</button><button data-filter="off">已关闭</button></div>
+  </div>
+  <div id="devices"></div>
+</section>
+<section id="log" class="page secondary" hidden>
+  <div class="sectionhead"><h1>调度记录</h1><button id="reload" class="muted"><i data-icon="refresh"></i>刷新</button></div>
+  <div class="panel">
+    <div class="toolbar row"><label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="搜索指令或设备" aria-label="搜索调度记录"></label>
+      <label class="select"><select id="logFilter" aria-label="筛选记录"><option value="all">全部结果</option><option value="ok">已执行</option><option value="query">状态查询</option><option value="error">未执行</option></select><i data-icon="down"></i></label>
+    </div>
+    <div id="records"></div>
+  </div>
+</section>
+<section id="metrics" class="page secondary" hidden>
+  <div class="sectionhead"><h1>模型评测</h1><a class="primary" id="datasetDownload" href="/data/rooms.csv" download><i data-icon="download"></i>下载测试集</a></div>
+  <div id="experiments"></div>
+  <div id="report"></div>
+</section>
+</main>
+<dialog id="dialog"><div class="dialoginner"><div class="row"><h2 id="dialogTitle"></h2><button class="icon-btn" id="close" aria-label="关闭"><i data-icon="close"></i></button></div><div id="content"></div></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

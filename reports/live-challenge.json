@@ -1,0 +1,125 @@
+{
+  "time": "2026-12-21T13:57:13",
+  "python": "3.12.10",
+  "dataset": "challenge.csv",
+  "live": true,
+  "results": {
+    "rules": {
+      "count": 64,
+      "correct": 53,
+      "accuracy": 82.81,
+      "failures": {
+        "refused": 20
+      },
+      "wrong_actions": 0,
+      "llm_p95": null,
+      "llm_mean": null,
+      "mean": 0.039,
+      "p95": 0.094,
+      "max": 0.397,
+      "over500": 0,
+      "groups": {
+        "scene": [
+          13,
+          18
+        ],
+        "switch": [
+          9,
+          9
+        ],
+        "value": [
+          8,
+          8
+        ],
+        "compound": [
+          8,
+          8
+        ],
+        "query": [
+          6,
+          6
+        ],
+        "indirect": [
+          0,
+          6
+        ],
+        "guard": [
+          9,
+          9
+        ]
+      },
+      "routes": {
+        "rules": 56,
+        "guard": 8
+      }
+    },
+    "llm": {
+      "count": 64,
+      "correct": 50,
+      "accuracy": 78.12,
+      "failures": {
+        "refused": 8,
+        "output": 1
+      },
+      "wrong_actions": 13,
+      "llm_p95": 116.252,
+      "llm_mean": 79.851,
+      "mean": 69.871,
+      "p95": 105.328,
+      "max": 122.005,
+      "over500": 0,
+      "groups": {
+        "scene": [
+          17,
+          18
+        ],
+        "switch": [
+          6,
+          9
+        ],
+        "value": [
+          5,
+          8
+        ],
+        "compound": [
+          6,
+          8
+        ],
+        "query": [
+          5,
+          6
+        ],
+        "indirect": [
+          3,
+          6
+        ],
+        "guard": [
+          8,
+          9
+        ]
+      },
+      "routes": {
+        "llm": 56,
+        "guard": 8
+      }
+    }
+  },
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "build": "b12000",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "temperature": 0,
+  "warmup_ms": "176.638",
+  "initial_state": {
+    "light": 80,
+    "ac": 26,
+    "curtain": 100,
+    "tv": 0,
+    "lamp": 45,
+    "speaker": 0,
+    "purifier": 0,
+    "vacuum": 0,
+    "humidifier": 0
+  },
+  "dataset_sha256": "1671b97b6fb45cb535b915fd5b3365680b6e5fd2ed443e948c5e71dfe701592b",
+  "prompt_sha256": "e5553c5bfa3f8e0902305b456c2989410a65f6affac2f0e625b26c89c46effad"
+}

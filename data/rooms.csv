@@ -1,0 +1,2245 @@
+﻿id,group,text,scene,actions,query,reject,room
+R0001,compound,打开厨房排风扇，关闭客厅音箱,,"{""kitchen_fan"": 1, ""speaker"": 0}",,0,living
+R0002,query,帮我查看书房主灯,,{},study_light,0,living
+R0003,value,帮我把书房空调调到19度,,"{""study_ac"": 19}",,0,living
+R0004,guard,小栖，关闭卧室的灯，厨房空调调到25度,,{},,1,living
+R0005,value,帮我次卧窗帘设为75%,,"{""guest_curtain"": 75}",,0,living
+R0006,switch,帮我关闭主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0007,compound,帮我关掉次卧空调然后开启书房台灯,,"{""guest_ac"": 0, ""study_lamp"": 45}",,0,living
+R0008,query,厨房照明灯开着吗,,{},kitchen_light,0,living
+R0009,query,小栖，主卧加湿器现在怎么样,,{},master_humidifier,0,living
+R0010,compound,小栖，关掉客厅电视然后开启主卧窗帘,,"{""tv"": 0, ""master_curtain"": 100}",,0,living
+R0011,compound,帮我关掉主卧加湿器然后开启厨房照明灯,,"{""master_humidifier"": 0, ""kitchen_light"": 80}",,0,living
+R0012,value,帮我书房主灯设为5%,,"{""study_light"": 5}",,0,living
+R0013,switch,帮我打开客厅主灯,,"{""light"": 80}",,0,living
+R0014,switch,关掉客厅主灯,,"{""light"": 0}",,0,living
+R0015,value,小栖，把客厅加湿器调到55%,,"{""humidifier"": 55}",,0,living
+R0016,switch,主卧空调关一下,,"{""master_ac"": 0}",,0,living
+R0017,switch,关掉书房主灯,,"{""study_light"": 0}",,0,living
+R0018,switch,帮我停止卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0019,value,小栖，书房主灯设为75%,,"{""study_light"": 75}",,0,living
+R0020,switch,停止客厅加湿器,,"{""humidifier"": 0}",,0,living
+R0021,switch,把书房主灯打开,,"{""study_light"": 80}",,0,living
+R0022,switch,帮我开启厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0023,query,帮我厨房排风扇现在怎么样,,{},kitchen_fan,0,living
+R0024,switch,客厅落地灯关一下,,"{""lamp"": 0}",,0,living
+R0025,switch,帮我开启主卧空调,,"{""master_ac"": 26}",,0,living
+R0026,compound,帮我关掉主卧床头灯然后开启厨房照明灯,,"{""master_lamp"": 0, ""kitchen_light"": 80}",,0,living
+R0027,switch,帮我主卧窗帘开一下,,"{""master_curtain"": 100}",,0,living
+R0028,compound,关掉卫生间照明灯然后开启主卧主灯,,"{""bath_light"": 0, ""master_light"": 80}",,0,living
+R0029,value,帮我客厅落地灯设为5%,,"{""lamp"": 5}",,0,living
+R0030,compound,帮我关掉厨房排风扇然后开启客厅音箱,,"{""kitchen_fan"": 0, ""speaker"": 30}",,0,living
+R0031,indirect,小栖，书房有点热,,"{""study_ac"": 24}",,0,living
+R0032,switch,小栖，关掉卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R0033,switch,帮我开启卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R0034,scope,小栖，关闭除厨房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""bath_light"": 0}",,0,living
+R0035,value,帮我把客厅空调调到25度,,"{""ac"": 25}",,0,living
+R0036,compound,关掉客厅落地灯然后开启厨房排风扇,,"{""lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R0037,indirect,帮我客厅有点热,,"{""ac"": 24}",,0,living
+R0038,value,帮我把主卧床头灯调到50%,,"{""master_lamp"": 50}",,0,living
+R0039,compound,帮我打开卫生间照明灯，关闭客厅净化器,,"{""bath_light"": 80, ""purifier"": 0}",,0,living
+R0040,compound,小栖，打开主卧空调，关闭客厅主灯,,"{""master_ac"": 26, ""light"": 0}",,0,living
+R0041,value,客厅主灯设为75%,,"{""light"": 75}",,0,living
+R0042,compound,小栖，打开客厅音箱，关闭书房净化器,,"{""speaker"": 30, ""study_purifier"": 0}",,0,living
+R0043,switch,书房净化器关一下,,"{""study_purifier"": 0}",,0,living
+R0044,compound,帮我关掉厨房照明灯然后开启客厅落地灯,,"{""kitchen_light"": 0, ""lamp"": 45}",,0,living
+R0045,compound,小栖，打开卫生间排风扇，关闭客厅扫地机,,"{""bath_fan"": 1, ""vacuum"": 0}",,0,living
+R0046,switch,客厅音箱关一下,,"{""speaker"": 0}",,0,living
+R0047,switch,客厅落地灯开一下,,"{""lamp"": 45}",,0,living
+R0048,context,小栖，灯调到35%,,"{""kitchen_light"": 35}",,0,kitchen
+R0049,switch,帮我打开次卧主灯,,"{""guest_light"": 80}",,0,living
+R0050,scene,切换回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0051,compound,小栖，打开卫生间照明灯，关闭客厅主灯,,"{""bath_light"": 80, ""light"": 0}",,0,living
+R0052,compound,帮我打开卫生间排风扇，关闭客厅扫地机,,"{""bath_fan"": 1, ""vacuum"": 0}",,0,living
+R0053,query,查看书房空调,,{},study_ac,0,living
+R0054,switch,帮我厨房照明灯关一下,,"{""kitchen_light"": 0}",,0,living
+R0055,switch,小栖，把客厅空调关掉,,"{""ac"": 0}",,0,living
+R0056,compound,帮我关掉客厅窗帘然后开启书房净化器,,"{""curtain"": 0, ""study_purifier"": 1}",,0,living
+R0057,compound,打开客厅净化器，关闭次卧空调,,"{""purifier"": 1, ""guest_ac"": 0}",,0,living
+R0058,switch,启动书房主灯,,"{""study_light"": 80}",,0,living
+R0059,switch,打开客厅电视,,"{""tv"": 1}",,0,living
+R0060,value,把客厅主灯调到20%,,"{""light"": 20}",,0,living
+R0061,guard,把次卧空调设为15度,,{},,1,living
+R0062,value,小栖，书房空调设为22度,,"{""study_ac"": 22}",,0,living
+R0063,query,查询卫生间排风扇状态,,{},bath_fan,0,living
+R0064,compound,小栖，关掉客厅加湿器然后开启卫生间照明灯,,"{""humidifier"": 0, ""bath_light"": 80}",,0,living
+R0065,value,主卧床头灯设为75%,,"{""master_lamp"": 75}",,0,living
+R0066,switch,帮我关掉主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R0067,compound,小栖，关掉主卧床头灯然后开启书房台灯,,"{""master_lamp"": 0, ""study_lamp"": 45}",,0,living
+R0068,compound,帮我打开主卧床头灯，关闭次卧空调,,"{""master_lamp"": 45, ""guest_ac"": 0}",,0,living
+R0069,scope,帮我查询次卧所有设备状态,,{},"guest_light,guest_ac,guest_curtain",0,living
+R0070,compound,帮我打开书房主灯，关闭客厅窗帘,,"{""study_light"": 80, ""curtain"": 0}",,0,living
+R0071,context,灯调到33%,,"{""guest_light"": 33}",,0,guest
+R0072,compound,关掉书房空调然后开启客厅落地灯,,"{""study_ac"": 0, ""lamp"": 45}",,0,living
+R0073,guard,帮我关闭厨房的空调,,{},,1,living
+R0074,value,帮我把主卧空调调到19度,,"{""master_ac"": 19}",,0,living
+R0075,switch,帮我次卧主灯关一下,,"{""guest_light"": 0}",,0,living
+R0076,compound,打开次卧窗帘，关闭客厅主灯,,"{""guest_curtain"": 100, ""light"": 0}",,0,living
+R0077,value,小栖，主卧床头灯设为5%,,"{""master_lamp"": 5}",,0,living
+R0078,compound,小栖，打开客厅空调，关闭主卧加湿器,,"{""ac"": 26, ""master_humidifier"": 0}",,0,living
+R0079,value,把次卧主灯调到50%,,"{""guest_light"": 50}",,0,living
+R0080,query,书房空调开着吗,,{},study_ac,0,living
+R0081,query,帮我查看客厅主灯,,{},light,0,living
+R0082,value,帮我把次卧窗帘调到50%,,"{""guest_curtain"": 50}",,0,living
+R0083,guard,帮我关闭卧室的灯，厨房空调调到25度,,{},,1,living
+R0084,guard,帮我如果天黑就打开次卧主灯,,{},,1,living
+R0085,switch,帮我打开客厅电视,,"{""tv"": 1}",,0,living
+R0086,value,把厨房照明灯调到20%,,"{""kitchen_light"": 20}",,0,living
+R0087,guard,小栖，开灯，查询厨房排风扇状态,,{},,1,living
+R0088,value,小栖，把次卧主灯调到20%,,"{""guest_light"": 20}",,0,living
+R0089,switch,帮我卫生间照明灯开一下,,"{""bath_light"": 80}",,0,living
+R0090,value,把客厅落地灯调到20%,,"{""lamp"": 20}",,0,living
+R0091,switch,帮我关闭客厅空调,,"{""ac"": 0}",,0,living
+R0092,query,帮我客厅扫地机现在怎么样,,{},vacuum,0,living
+R0093,scene,回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0094,compound,帮我打开客厅净化器，关闭书房台灯,,"{""purifier"": 1, ""study_lamp"": 0}",,0,living
+R0095,switch,帮我主卧加湿器关一下,,"{""master_humidifier"": 0}",,0,living
+R0096,switch,启动厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R0097,query,查看主卧床头灯,,{},master_lamp,0,living
+R0098,compound,帮我关掉书房主灯然后开启卫生间排风扇,,"{""study_light"": 0, ""bath_fan"": 1}",,0,living
+R0099,query,客厅落地灯开着吗,,{},lamp,0,living
+R0100,compound,小栖，关掉主卧床头灯然后开启卫生间排风扇,,"{""master_lamp"": 0, ""bath_fan"": 1}",,0,living
+R0101,value,小栖，把书房空调调到19度,,"{""study_ac"": 19}",,0,living
+R0102,switch,帮我启动客厅电视,,"{""tv"": 1}",,0,living
+R0103,switch,关掉卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R0104,switch,开启客厅扫地机,,"{""vacuum"": 1}",,0,living
+R0105,query,帮我客厅扫地机开着吗,,{},vacuum,0,living
+R0106,query,帮我查看书房净化器,,{},study_purifier,0,living
+R0107,query,主卧窗帘开着吗,,{},master_curtain,0,living
+R0108,value,帮我客厅主灯设为35%,,"{""light"": 35}",,0,living
+R0109,value,小栖，把主卧床头灯调到100%,,"{""master_lamp"": 100}",,0,living
+R0110,switch,小栖，把厨房排风扇打开,,"{""kitchen_fan"": 1}",,0,living
+R0111,switch,小栖，把客厅主灯关掉,,"{""light"": 0}",,0,living
+R0112,switch,小栖，主卧主灯关一下,,"{""master_light"": 0}",,0,living
+R0113,query,小栖，查询厨房照明灯状态,,{},kitchen_light,0,living
+R0114,value,小栖，主卧加湿器设为30%,,"{""master_humidifier"": 30}",,0,living
+R0115,compound,帮我打开主卧主灯，关闭书房净化器,,"{""master_light"": 80, ""study_purifier"": 0}",,0,living
+R0116,compound,帮我关掉次卧窗帘然后开启客厅主灯,,"{""guest_curtain"": 0, ""light"": 80}",,0,living
+R0117,value,帮我把次卧主灯调到50%,,"{""guest_light"": 50}",,0,living
+R0118,value,帮我书房主灯设为75%,,"{""study_light"": 75}",,0,living
+R0119,compound,打开客厅电视，关闭次卧空调,,"{""tv"": 1, ""guest_ac"": 0}",,0,living
+R0120,value,把次卧空调调到30度,,"{""guest_ac"": 30}",,0,living
+R0121,switch,小栖，打开主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R0122,compound,关掉书房空调然后开启客厅空调,,"{""study_ac"": 0, ""ac"": 26}",,0,living
+R0123,compound,帮我关掉客厅落地灯然后开启厨房排风扇,,"{""lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R0124,query,帮我查询卫生间排风扇状态,,{},bath_fan,0,living
+R0125,guard,帮我推荐一部电影,,{},,1,living
+R0126,compound,小栖，关掉次卧空调然后开启厨房照明灯,,"{""guest_ac"": 0, ""kitchen_light"": 80}",,0,living
+R0127,compound,关掉客厅净化器然后开启次卧空调,,"{""purifier"": 0, ""guest_ac"": 26}",,0,living
+R0128,scene,晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0129,compound,关掉客厅落地灯然后开启次卧窗帘,,"{""lamp"": 0, ""guest_curtain"": 100}",,0,living
+R0130,switch,停止卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0131,value,小栖，把客厅空调调到25度,,"{""ac"": 25}",,0,living
+R0132,compound,打开书房主灯，关闭厨房照明灯,,"{""study_light"": 80, ""kitchen_light"": 0}",,0,living
+R0133,query,帮我书房净化器现在怎么样,,{},study_purifier,0,living
+R0134,switch,小栖，打开主卧空调,,"{""master_ac"": 26}",,0,living
+R0135,compound,打开客厅主灯，关闭主卧主灯,,"{""light"": 80, ""master_light"": 0}",,0,living
+R0136,scene,帮我阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R0137,switch,小栖，关掉客厅电视,,"{""tv"": 0}",,0,living
+R0138,compound,小栖，打开主卧加湿器，关闭书房台灯,,"{""master_humidifier"": 50, ""study_lamp"": 0}",,0,living
+R0139,scene,帮我晚安,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0140,query,查看客厅主灯,,{},light,0,living
+R0141,compound,帮我关掉书房主灯然后开启厨房照明灯,,"{""study_light"": 0, ""kitchen_light"": 80}",,0,living
+R0142,query,帮我查看客厅电视,,{},tv,0,living
+R0143,switch,小栖，关闭主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0144,compound,小栖，关掉书房主灯然后开启客厅音箱,,"{""study_light"": 0, ""speaker"": 30}",,0,living
+R0145,scope,帮我关闭除书房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0146,guard,打开客厅电视，主卧空调调到45度,,{},,1,living
+R0147,compound,打开主卧空调，关闭次卧窗帘,,"{""master_ac"": 26, ""guest_curtain"": 0}",,0,living
+R0148,scope,帮我查询客厅所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier",0,living
+R0149,switch,小栖，启动客厅窗帘,,"{""curtain"": 100}",,0,living
+R0150,compound,打开客厅窗帘，关闭主卧空调,,"{""curtain"": 100, ""master_ac"": 0}",,0,living
+R0151,value,主卧加湿器设为40%,,"{""master_humidifier"": 40}",,0,living
+R0152,compound,帮我打开客厅空调，关闭次卧窗帘,,"{""ac"": 26, ""guest_curtain"": 0}",,0,living
+R0153,compound,帮我打开主卧加湿器，关闭书房台灯,,"{""master_humidifier"": 50, ""study_lamp"": 0}",,0,living
+R0154,query,小栖，主卧空调现在怎么样,,{},master_ac,0,living
+R0155,switch,帮我停止次卧主灯,,"{""guest_light"": 0}",,0,living
+R0156,scope,关闭除卫生间以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0}",,0,living
+R0157,switch,小栖，关掉主卧空调,,"{""master_ac"": 0}",,0,living
+R0158,compound,帮我关掉厨房排风扇然后开启客厅窗帘,,"{""kitchen_fan"": 0, ""curtain"": 100}",,0,living
+R0159,value,小栖，把次卧空调调到30度,,"{""guest_ac"": 30}",,0,living
+R0160,value,帮我把客厅落地灯调到20%,,"{""lamp"": 20}",,0,living
+R0161,value,把客厅落地灯调到50%,,"{""lamp"": 50}",,0,living
+R0162,switch,帮我打开客厅窗帘,,"{""curtain"": 100}",,0,living
+R0163,switch,小栖，客厅落地灯关一下,,"{""lamp"": 0}",,0,living
+R0164,value,帮我把次卧窗帘调到20%,,"{""guest_curtain"": 20}",,0,living
+R0165,switch,帮我把客厅电视关掉,,"{""tv"": 0}",,0,living
+R0166,scene,开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0167,value,小栖，把客厅窗帘调到20%,,"{""curtain"": 20}",,0,living
+R0168,switch,打开客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0169,switch,帮我客厅音箱开一下,,"{""speaker"": 30}",,0,living
+R0170,compound,帮我打开客厅音箱，关闭次卧主灯,,"{""speaker"": 30, ""guest_light"": 0}",,0,living
+R0171,query,查询书房空调状态,,{},study_ac,0,living
+R0172,compound,小栖，打开主卧主灯，关闭书房主灯,,"{""master_light"": 80, ""study_light"": 0}",,0,living
+R0173,switch,帮我关闭主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R0174,scope,小栖，关闭客厅所有设备,,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0175,value,帮我客厅窗帘设为5%,,"{""curtain"": 5}",,0,living
+R0176,switch,小栖，把客厅窗帘打开,,"{""curtain"": 100}",,0,living
+R0177,switch,帮我书房空调开一下,,"{""study_ac"": 26}",,0,living
+R0178,compound,小栖，关掉客厅落地灯然后开启厨房排风扇,,"{""lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R0179,query,查询厨房排风扇状态,,{},kitchen_fan,0,living
+R0180,compound,关掉卫生间排风扇然后开启主卧床头灯,,"{""bath_fan"": 0, ""master_lamp"": 45}",,0,living
+R0181,value,把主卧加湿器调到70%,,"{""master_humidifier"": 70}",,0,living
+R0182,compound,打开客厅加湿器，关闭书房净化器,,"{""humidifier"": 50, ""study_purifier"": 0}",,0,living
+R0183,compound,帮我打开主卧空调，关闭客厅主灯,,"{""master_ac"": 26, ""light"": 0}",,0,living
+R0184,switch,关掉主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R0185,query,帮我客厅净化器现在怎么样,,{},purifier,0,living
+R0186,value,书房主灯设为75%,,"{""study_light"": 75}",,0,living
+R0187,switch,开启次卧空调,,"{""guest_ac"": 26}",,0,living
+R0188,query,小栖，查询书房台灯状态,,{},study_lamp,0,living
+R0189,switch,打开书房空调,,"{""study_ac"": 26}",,0,living
+R0190,value,帮我卫生间照明灯设为35%,,"{""bath_light"": 35}",,0,living
+R0191,switch,小栖，启动客厅电视,,"{""tv"": 1}",,0,living
+R0192,switch,关掉书房空调,,"{""study_ac"": 0}",,0,living
+R0193,compound,帮我打开厨房照明灯，关闭客厅空调,,"{""kitchen_light"": 80, ""ac"": 0}",,0,living
+R0194,value,小栖，把卫生间照明灯调到100%,,"{""bath_light"": 100}",,0,living
+R0195,switch,停止客厅落地灯,,"{""lamp"": 0}",,0,living
+R0196,query,小栖，查看书房净化器,,{},study_purifier,0,living
+R0197,compound,打开主卧窗帘，关闭卫生间照明灯,,"{""master_curtain"": 100, ""bath_light"": 0}",,0,living
+R0198,switch,帮我把书房台灯打开,,"{""study_lamp"": 45}",,0,living
+R0199,switch,帮我关掉主卧主灯,,"{""master_light"": 0}",,0,living
+R0200,indirect,小栖，客厅有点热,,"{""ac"": 24}",,0,living
+R0201,scene,我要睡觉了,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0202,compound,帮我打开次卧空调，关闭厨房照明灯,,"{""guest_ac"": 26, ""kitchen_light"": 0}",,0,living
+R0203,switch,帮我把主卧床头灯打开,,"{""master_lamp"": 45}",,0,living
+R0204,query,小栖，查看客厅窗帘,,{},curtain,0,living
+R0205,query,帮我查看厨房排风扇,,{},kitchen_fan,0,living
+R0206,switch,帮我停止次卧空调,,"{""guest_ac"": 0}",,0,living
+R0207,compound,帮我关掉客厅落地灯然后开启主卧加湿器,,"{""lamp"": 0, ""master_humidifier"": 50}",,0,living
+R0208,value,书房空调设为22度,,"{""study_ac"": 22}",,0,living
+R0209,query,查看客厅电视,,{},tv,0,living
+R0210,compound,小栖，关掉书房空调然后开启客厅落地灯,,"{""study_ac"": 0, ""lamp"": 45}",,0,living
+R0211,switch,关掉次卧空调,,"{""guest_ac"": 0}",,0,living
+R0212,switch,关闭客厅窗帘,,"{""curtain"": 0}",,0,living
+R0213,compound,帮我打开主卧主灯，关闭卫生间照明灯,,"{""master_light"": 80, ""bath_light"": 0}",,0,living
+R0214,switch,把主卧窗帘打开,,"{""master_curtain"": 100}",,0,living
+R0215,query,客厅窗帘现在怎么样,,{},curtain,0,living
+R0216,switch,帮我停止客厅扫地机,,"{""vacuum"": 0}",,0,living
+R0217,switch,小栖，停止主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R0218,value,帮我卫生间照明灯设为5%,,"{""bath_light"": 5}",,0,living
+R0219,compound,帮我关掉客厅扫地机然后开启书房空调,,"{""vacuum"": 0, ""study_ac"": 26}",,0,living
+R0220,guard,帮我打开书房电视,,{},,1,living
+R0221,value,帮我把书房台灯调到50%,,"{""study_lamp"": 50}",,0,living
+R0222,query,帮我查询客厅窗帘状态,,{},curtain,0,living
+R0223,compound,小栖，打开次卧主灯，关闭书房净化器,,"{""guest_light"": 80, ""study_purifier"": 0}",,0,living
+R0224,compound,帮我打开主卧床头灯，关闭书房台灯,,"{""master_lamp"": 45, ""study_lamp"": 0}",,0,living
+R0225,query,小栖，主卧加湿器开着吗,,{},master_humidifier,0,living
+R0226,compound,小栖，打开书房主灯，关闭卫生间排风扇,,"{""study_light"": 80, ""bath_fan"": 0}",,0,living
+R0227,switch,小栖，把次卧空调打开,,"{""guest_ac"": 26}",,0,living
+R0228,compound,小栖，打开卫生间排风扇，关闭客厅空调,,"{""bath_fan"": 1, ""ac"": 0}",,0,living
+R0229,scene,我回来了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0230,compound,小栖，关掉客厅窗帘然后开启书房净化器,,"{""curtain"": 0, ""study_purifier"": 1}",,0,living
+R0231,compound,关掉客厅音箱然后开启书房净化器,,"{""speaker"": 0, ""study_purifier"": 1}",,0,living
+R0232,compound,帮我打开厨房排风扇，关闭客厅窗帘,,"{""kitchen_fan"": 1, ""curtain"": 0}",,0,living
+R0233,switch,帮我客厅窗帘关一下,,"{""curtain"": 0}",,0,living
+R0234,switch,帮我把主卧加湿器打开,,"{""master_humidifier"": 50}",,0,living
+R0235,switch,主卧床头灯开一下,,"{""master_lamp"": 45}",,0,living
+R0236,value,把次卧窗帘调到100%,,"{""guest_curtain"": 100}",,0,living
+R0237,value,厨房照明灯设为35%,,"{""kitchen_light"": 35}",,0,living
+R0238,compound,帮我关掉客厅空调然后开启次卧窗帘,,"{""ac"": 0, ""guest_curtain"": 100}",,0,living
+R0239,switch,把主卧主灯打开,,"{""master_light"": 80}",,0,living
+R0240,switch,帮我开启次卧空调,,"{""guest_ac"": 26}",,0,living
+R0241,switch,小栖，关掉次卧空调,,"{""guest_ac"": 0}",,0,living
+R0242,switch,小栖，启动客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0243,switch,小栖，关闭客厅主灯,,"{""light"": 0}",,0,living
+R0244,guard,帮我打开客厅电视，主卧空调调到45度,,{},,1,living
+R0245,switch,帮我把客厅空调打开,,"{""ac"": 26}",,0,living
+R0246,scope,查询主卧所有设备状态,,{},"master_light,master_lamp,master_ac,master_curtain,master_humidifier",0,living
+R0247,query,小栖，查看次卧主灯,,{},guest_light,0,living
+R0248,guard,帮我把次卧空调设为15度,,{},,1,living
+R0249,value,帮我把主卧空调调到30度,,"{""master_ac"": 30}",,0,living
+R0250,switch,帮我关掉次卧空调,,"{""guest_ac"": 0}",,0,living
+R0251,compound,打开客厅空调，关闭书房空调,,"{""ac"": 26, ""study_ac"": 0}",,0,living
+R0252,compound,关掉书房空调然后开启客厅扫地机,,"{""study_ac"": 0, ""vacuum"": 1}",,0,living
+R0253,compound,帮我打开客厅电视，关闭书房台灯,,"{""tv"": 1, ""study_lamp"": 0}",,0,living
+R0254,query,查看卫生间照明灯,,{},bath_light,0,living
+R0255,compound,打开厨房排风扇，关闭客厅窗帘,,"{""kitchen_fan"": 1, ""curtain"": 0}",,0,living
+R0256,switch,帮我客厅主灯开一下,,"{""light"": 80}",,0,living
+R0257,switch,帮我开启主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R0258,value,帮我主卧空调设为22度,,"{""master_ac"": 22}",,0,living
+R0259,compound,帮我打开卫生间照明灯，关闭客厅电视,,"{""bath_light"": 80, ""tv"": 0}",,0,living
+R0260,compound,小栖，打开次卧窗帘，关闭客厅电视,,"{""guest_curtain"": 100, ""tv"": 0}",,0,living
+R0261,value,把客厅窗帘调到20%,,"{""curtain"": 20}",,0,living
+R0262,value,帮我客厅音箱设为75%,,"{""speaker"": 75}",,0,living
+R0263,switch,小栖，打开次卧空调,,"{""guest_ac"": 26}",,0,living
+R0264,compound,帮我打开书房净化器，关闭客厅音箱,,"{""study_purifier"": 1, ""speaker"": 0}",,0,living
+R0265,guard,打开和关闭厨房灯,,{},,1,living
+R0266,value,帮我厨房照明灯设为75%,,"{""kitchen_light"": 75}",,0,living
+R0267,query,帮我卫生间照明灯开着吗,,{},bath_light,0,living
+R0268,compound,关掉次卧空调然后开启书房台灯,,"{""guest_ac"": 0, ""study_lamp"": 45}",,0,living
+R0269,compound,打开书房空调，关闭客厅空调,,"{""study_ac"": 26, ""ac"": 0}",,0,living
+R0270,value,帮我把主卧窗帘调到50%,,"{""master_curtain"": 50}",,0,living
+R0271,switch,小栖，启动厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0272,value,次卧主灯设为75%,,"{""guest_light"": 75}",,0,living
+R0273,query,小栖，查询客厅主灯状态,,{},light,0,living
+R0274,switch,帮我打开书房台灯,,"{""study_lamp"": 45}",,0,living
+R0275,guard,小栖，如果天黑就打开次卧主灯,,{},,1,living
+R0276,query,帮我客厅落地灯开着吗,,{},lamp,0,living
+R0277,switch,客厅主灯关一下,,"{""light"": 0}",,0,living
+R0278,value,小栖，主卧主灯设为35%,,"{""master_light"": 35}",,0,living
+R0279,switch,小栖，打开书房台灯,,"{""study_lamp"": 45}",,0,living
+R0280,switch,帮我把客厅音箱打开,,"{""speaker"": 30}",,0,living
+R0281,compound,关掉客厅空调然后开启主卧床头灯,,"{""ac"": 0, ""master_lamp"": 45}",,0,living
+R0282,compound,关掉厨房照明灯然后开启客厅扫地机,,"{""kitchen_light"": 0, ""vacuum"": 1}",,0,living
+R0283,switch,帮我把书房净化器打开,,"{""study_purifier"": 1}",,0,living
+R0284,switch,把主卧加湿器关掉,,"{""master_humidifier"": 0}",,0,living
+R0285,switch,帮我停止客厅电视,,"{""tv"": 0}",,0,living
+R0286,switch,帮我厨房照明灯开一下,,"{""kitchen_light"": 80}",,0,living
+R0287,value,帮我客厅加湿器设为40%,,"{""humidifier"": 40}",,0,living
+R0288,switch,小栖，关闭书房空调,,"{""study_ac"": 0}",,0,living
+R0289,scope,小栖，查询书房所有设备状态,,{},"study_light,study_lamp,study_ac,study_purifier",0,living
+R0290,compound,小栖，关掉次卧主灯然后开启书房净化器,,"{""guest_light"": 0, ""study_purifier"": 1}",,0,living
+R0291,switch,帮我把书房空调打开,,"{""study_ac"": 26}",,0,living
+R0292,compound,打开书房净化器，关闭客厅加湿器,,"{""study_purifier"": 1, ""humidifier"": 0}",,0,living
+R0293,switch,小栖，把厨房照明灯关掉,,"{""kitchen_light"": 0}",,0,living
+R0294,switch,帮我把客厅加湿器关掉,,"{""humidifier"": 0}",,0,living
+R0295,compound,帮我打开主卧空调，关闭厨房排风扇,,"{""master_ac"": 26, ""kitchen_fan"": 0}",,0,living
+R0296,query,小栖，客厅净化器现在怎么样,,{},purifier,0,living
+R0297,value,帮我书房空调设为16度,,"{""study_ac"": 16}",,0,living
+R0298,switch,帮我关掉客厅音箱,,"{""speaker"": 0}",,0,living
+R0299,compound,小栖，打开客厅主灯，关闭次卧空调,,"{""light"": 80, ""guest_ac"": 0}",,0,living
+R0300,query,客厅音箱现在怎么样,,{},speaker,0,living
+R0301,query,主卧窗帘现在怎么样,,{},master_curtain,0,living
+R0302,compound,帮我打开客厅空调，关闭书房空调,,"{""ac"": 26, ""study_ac"": 0}",,0,living
+R0303,scope,帮我关闭书房所有设备,,"{""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0}",,0,living
+R0304,switch,帮我关闭主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R0305,compound,帮我关掉书房净化器然后开启客厅窗帘,,"{""study_purifier"": 0, ""curtain"": 100}",,0,living
+R0306,value,帮我书房台灯设为75%,,"{""study_lamp"": 75}",,0,living
+R0307,scene,帮我切换观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0308,scope,关闭主卧所有设备,,"{""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0}",,0,living
+R0309,value,卫生间照明灯设为75%,,"{""bath_light"": 75}",,0,living
+R0310,switch,把厨房排风扇打开,,"{""kitchen_fan"": 1}",,0,living
+R0311,value,帮我书房台灯设为5%,,"{""study_lamp"": 5}",,0,living
+R0312,switch,停止客厅主灯,,"{""light"": 0}",,0,living
+R0313,switch,帮我主卧床头灯关一下,,"{""master_lamp"": 0}",,0,living
+R0314,scene,我起床了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0315,indirect,帮我主卧有点热,,"{""master_ac"": 24}",,0,living
+R0316,value,小栖，次卧空调设为28度,,"{""guest_ac"": 28}",,0,living
+R0317,scene,小栖，观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0318,query,小栖，厨房排风扇开着吗,,{},kitchen_fan,0,living
+R0319,value,帮我客厅窗帘设为75%,,"{""curtain"": 75}",,0,living
+R0320,compound,关掉主卧空调然后开启书房空调,,"{""master_ac"": 0, ""study_ac"": 26}",,0,living
+R0321,value,帮我主卧主灯设为75%,,"{""master_light"": 75}",,0,living
+R0322,query,小栖，厨房排风扇现在怎么样,,{},kitchen_fan,0,living
+R0323,query,小栖，卫生间排风扇开着吗,,{},bath_fan,0,living
+R0324,switch,打开卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R0325,switch,打开次卧空调,,"{""guest_ac"": 26}",,0,living
+R0326,compound,帮我打开书房净化器，关闭客厅加湿器,,"{""study_purifier"": 1, ""humidifier"": 0}",,0,living
+R0327,switch,把书房台灯关掉,,"{""study_lamp"": 0}",,0,living
+R0328,switch,启动客厅电视,,"{""tv"": 1}",,0,living
+R0329,switch,小栖，把书房空调关掉,,"{""study_ac"": 0}",,0,living
+R0330,guard,帮我关闭厨房灯，打开厨房灯,,{},,1,living
+R0331,value,把卫生间照明灯调到100%,,"{""bath_light"": 100}",,0,living
+R0332,compound,打开客厅窗帘，关闭书房净化器,,"{""curtain"": 100, ""study_purifier"": 0}",,0,living
+R0333,switch,帮我客厅落地灯开一下,,"{""lamp"": 45}",,0,living
+R0334,compound,帮我打开卫生间排风扇，关闭主卧床头灯,,"{""bath_fan"": 1, ""master_lamp"": 0}",,0,living
+R0335,compound,关掉书房主灯然后开启客厅窗帘,,"{""study_light"": 0, ""curtain"": 100}",,0,living
+R0336,switch,小栖，停止书房台灯,,"{""study_lamp"": 0}",,0,living
+R0337,query,查看书房净化器,,{},study_purifier,0,living
+R0338,value,小栖，书房台灯设为5%,,"{""study_lamp"": 5}",,0,living
+R0339,query,帮我主卧主灯现在怎么样,,{},master_light,0,living
+R0340,compound,打开次卧主灯，关闭书房净化器,,"{""guest_light"": 80, ""study_purifier"": 0}",,0,living
+R0341,compound,关掉次卧空调然后开启厨房照明灯,,"{""guest_ac"": 0, ""kitchen_light"": 80}",,0,living
+R0342,switch,小栖，开启客厅电视,,"{""tv"": 1}",,0,living
+R0343,switch,停止客厅窗帘,,"{""curtain"": 0}",,0,living
+R0344,query,小栖，查询客厅净化器状态,,{},purifier,0,living
+R0345,compound,关掉主卧窗帘然后开启书房主灯,,"{""master_curtain"": 0, ""study_light"": 80}",,0,living
+R0346,switch,小栖，停止书房空调,,"{""study_ac"": 0}",,0,living
+R0347,compound,关掉客厅音箱然后开启卫生间照明灯,,"{""speaker"": 0, ""bath_light"": 80}",,0,living
+R0348,switch,帮我打开主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R0349,switch,把客厅净化器关掉,,"{""purifier"": 0}",,0,living
+R0350,value,帮我把卫生间照明灯调到100%,,"{""bath_light"": 100}",,0,living
+R0351,compound,小栖，打开主卧窗帘，关闭书房净化器,,"{""master_curtain"": 100, ""study_purifier"": 0}",,0,living
+R0352,switch,开启次卧主灯,,"{""guest_light"": 80}",,0,living
+R0353,compound,小栖，关掉主卧窗帘然后开启卫生间照明灯,,"{""master_curtain"": 0, ""bath_light"": 80}",,0,living
+R0354,query,帮我客厅加湿器开着吗,,{},humidifier,0,living
+R0355,context,灯调到35%,,"{""kitchen_light"": 35}",,0,kitchen
+R0356,switch,帮我把厨房照明灯打开,,"{""kitchen_light"": 80}",,0,living
+R0357,compound,帮我关掉书房净化器然后开启客厅音箱,,"{""study_purifier"": 0, ""speaker"": 30}",,0,living
+R0358,compound,关掉厨房照明灯然后开启客厅落地灯,,"{""kitchen_light"": 0, ""lamp"": 45}",,0,living
+R0359,value,小栖，把客厅窗帘调到100%,,"{""curtain"": 100}",,0,living
+R0360,query,帮我查看客厅空调,,{},ac,0,living
+R0361,value,把主卧空调调到30度,,"{""master_ac"": 30}",,0,living
+R0362,switch,小栖，关掉书房主灯,,"{""study_light"": 0}",,0,living
+R0363,query,主卧空调现在怎么样,,{},master_ac,0,living
+R0364,switch,关掉卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0365,switch,帮我启动主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R0366,compound,帮我打开书房主灯，关闭厨房照明灯,,"{""study_light"": 80, ""kitchen_light"": 0}",,0,living
+R0367,query,小栖，查看客厅加湿器,,{},humidifier,0,living
+R0368,query,查看客厅落地灯,,{},lamp,0,living
+R0369,value,小栖，把次卧窗帘调到20%,,"{""guest_curtain"": 20}",,0,living
+R0370,switch,把主卧主灯关掉,,"{""master_light"": 0}",,0,living
+R0371,compound,关掉书房台灯然后开启客厅电视,,"{""study_lamp"": 0, ""tv"": 1}",,0,living
+R0372,value,主卧主灯设为35%,,"{""master_light"": 35}",,0,living
+R0373,query,查询次卧空调状态,,{},guest_ac,0,living
+R0374,switch,关闭书房净化器,,"{""study_purifier"": 0}",,0,living
+R0375,switch,小栖，启动主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R0376,switch,关掉次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R0377,guard,小栖，打开书房灯然后关闭餐厅灯,,{},,1,living
+R0378,compound,帮我打开次卧主灯，关闭客厅空调,,"{""guest_light"": 80, ""ac"": 0}",,0,living
+R0379,switch,打开客厅音箱,,"{""speaker"": 30}",,0,living
+R0380,value,客厅音箱设为5%,,"{""speaker"": 5}",,0,living
+R0381,compound,把客厅空调调到26度，卧室调到24度,,"{""ac"": 26, ""master_ac"": 24}",,0,living
+R0382,switch,帮我客厅净化器开一下,,"{""purifier"": 1}",,0,living
+R0383,compound,小栖，关掉厨房照明灯然后开启客厅空调,,"{""kitchen_light"": 0, ""ac"": 26}",,0,living
+R0384,compound,关掉客厅净化器然后开启书房台灯,,"{""purifier"": 0, ""study_lamp"": 45}",,0,living
+R0385,compound,小栖，关掉主卧窗帘然后开启书房净化器,,"{""master_curtain"": 0, ""study_purifier"": 1}",,0,living
+R0386,compound,小栖，关掉书房主灯然后开启厨房照明灯,,"{""study_light"": 0, ""kitchen_light"": 80}",,0,living
+R0387,switch,帮我把主卧床头灯关掉,,"{""master_lamp"": 0}",,0,living
+R0388,query,帮我查询客厅空调状态,,{},ac,0,living
+R0389,scope,小栖，查询厨房所有设备状态,,{},"kitchen_light,kitchen_fan",0,living
+R0390,compound,帮我关掉卫生间照明灯然后开启客厅净化器,,"{""bath_light"": 0, ""purifier"": 1}",,0,living
+R0391,compound,关掉次卧空调然后开启客厅窗帘,,"{""guest_ac"": 0, ""curtain"": 100}",,0,living
+R0392,compound,小栖，打开主卧窗帘，关闭书房主灯,,"{""master_curtain"": 100, ""study_light"": 0}",,0,living
+R0393,query,帮我主卧空调现在怎么样,,{},master_ac,0,living
+R0394,guard,帮我打开阳台灯,,{},,1,living
+R0395,compound,打开书房台灯，关闭客厅净化器,,"{""study_lamp"": 45, ""purifier"": 0}",,0,living
+R0396,switch,客厅主灯开一下,,"{""light"": 80}",,0,living
+R0397,value,帮我次卧主灯设为75%,,"{""guest_light"": 75}",,0,living
+R0398,switch,小栖，打开厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0399,compound,打开客厅扫地机，关闭次卧窗帘,,"{""vacuum"": 1, ""guest_curtain"": 0}",,0,living
+R0400,switch,客厅扫地机关一下,,"{""vacuum"": 0}",,0,living
+R0401,switch,小栖，开启书房净化器,,"{""study_purifier"": 1}",,0,living
+R0402,scene,睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0403,switch,小栖，关闭客厅电视,,"{""tv"": 0}",,0,living
+R0404,scene,帮我我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0405,value,次卧主灯设为35%,,"{""guest_light"": 35}",,0,living
+R0406,compound,打开主卧主灯，关闭书房净化器,,"{""master_light"": 80, ""study_purifier"": 0}",,0,living
+R0407,switch,帮我开启书房台灯,,"{""study_lamp"": 45}",,0,living
+R0408,compound,关掉主卧主灯然后开启书房主灯,,"{""master_light"": 0, ""study_light"": 80}",,0,living
+R0409,compound,帮我关掉书房台灯然后开启厨房排风扇,,"{""study_lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R0410,value,帮我主卧主灯设为35%,,"{""master_light"": 35}",,0,living
+R0411,context,小栖，灯调到31%,,"{""light"": 31}",,0,living
+R0412,scene,帮我切换睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0413,guard,小栖，不要关闭主卧灯,,{},,1,living
+R0414,switch,小栖，关掉客厅音箱,,"{""speaker"": 0}",,0,living
+R0415,compound,小栖，关掉客厅音箱然后开启次卧主灯,,"{""speaker"": 0, ""guest_light"": 80}",,0,living
+R0416,value,小栖，把客厅音箱调到100%,,"{""speaker"": 100}",,0,living
+R0417,switch,启动厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0418,value,小栖，次卧空调设为16度,,"{""guest_ac"": 16}",,0,living
+R0419,scope,小栖，关闭除书房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0420,switch,小栖，关掉书房台灯,,"{""study_lamp"": 0}",,0,living
+R0421,compound,关掉客厅扫地机然后开启书房空调,,"{""vacuum"": 0, ""study_ac"": 26}",,0,living
+R0422,compound,帮我打开次卧主灯，关闭书房主灯,,"{""guest_light"": 80, ""study_light"": 0}",,0,living
+R0423,switch,小栖，厨房排风扇开一下,,"{""kitchen_fan"": 1}",,0,living
+R0424,value,小栖，把主卧窗帘调到100%,,"{""master_curtain"": 100}",,0,living
+R0425,compound,打开客厅主灯，关闭次卧空调,,"{""light"": 80, ""guest_ac"": 0}",,0,living
+R0426,switch,帮我次卧空调关一下,,"{""guest_ac"": 0}",,0,living
+R0427,switch,小栖，主卧加湿器开一下,,"{""master_humidifier"": 50}",,0,living
+R0428,switch,关掉书房台灯,,"{""study_lamp"": 0}",,0,living
+R0429,switch,小栖，打开客厅窗帘,,"{""curtain"": 100}",,0,living
+R0430,compound,帮我关掉客厅主灯然后开启次卧空调,,"{""light"": 0, ""guest_ac"": 26}",,0,living
+R0431,compound,帮我打开客厅扫地机，关闭次卧窗帘,,"{""vacuum"": 1, ""guest_curtain"": 0}",,0,living
+R0432,switch,关闭主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0433,switch,开启厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0434,query,小栖，主卧主灯开着吗,,{},master_light,0,living
+R0435,query,主卧主灯开着吗,,{},master_light,0,living
+R0436,switch,小栖，停止客厅窗帘,,"{""curtain"": 0}",,0,living
+R0437,switch,打开书房主灯,,"{""study_light"": 80}",,0,living
+R0438,switch,帮我关掉次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R0439,compound,小栖，打开厨房照明灯，关闭客厅落地灯,,"{""kitchen_light"": 80, ""lamp"": 0}",,0,living
+R0440,compound,打开卫生间照明灯，关闭主卧主灯,,"{""bath_light"": 80, ""master_light"": 0}",,0,living
+R0441,switch,主卧空调开一下,,"{""master_ac"": 26}",,0,living
+R0442,switch,帮我关掉厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R0443,compound,小栖，打开主卧主灯，关闭卫生间照明灯,,"{""master_light"": 80, ""bath_light"": 0}",,0,living
+R0444,query,帮我查看客厅净化器,,{},purifier,0,living
+R0445,query,帮我查询主卧主灯状态,,{},master_light,0,living
+R0446,query,主卧床头灯开着吗,,{},master_lamp,0,living
+R0447,compound,打开客厅电视，关闭书房台灯,,"{""tv"": 1, ""study_lamp"": 0}",,0,living
+R0448,compound,小栖，打开客厅净化器，关闭卫生间排风扇,,"{""purifier"": 1, ""bath_fan"": 0}",,0,living
+R0449,query,书房净化器开着吗,,{},study_purifier,0,living
+R0450,guard,小栖，关闭厨房灯，打开厨房灯,,{},,1,living
+R0451,switch,小栖，启动书房净化器,,"{""study_purifier"": 1}",,0,living
+R0452,switch,帮我卫生间照明灯关一下,,"{""bath_light"": 0}",,0,living
+R0453,value,小栖，书房空调设为28度,,"{""study_ac"": 28}",,0,living
+R0454,compound,帮我打开书房空调，关闭卫生间照明灯,,"{""study_ac"": 26, ""bath_light"": 0}",,0,living
+R0455,compound,打开次卧主灯，关闭卫生间照明灯,,"{""guest_light"": 80, ""bath_light"": 0}",,0,living
+R0456,switch,次卧空调开一下,,"{""guest_ac"": 26}",,0,living
+R0457,switch,帮我启动厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0458,switch,小栖，把卫生间照明灯打开,,"{""bath_light"": 80}",,0,living
+R0459,scene,我想看书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R0460,switch,小栖，把客厅扫地机打开,,"{""vacuum"": 1}",,0,living
+R0461,compound,帮我关掉厨房照明灯然后开启卫生间照明灯,,"{""kitchen_light"": 0, ""bath_light"": 80}",,0,living
+R0462,switch,把卫生间排风扇打开,,"{""bath_fan"": 1}",,0,living
+R0463,value,帮我把主卧加湿器调到55%,,"{""master_humidifier"": 55}",,0,living
+R0464,switch,小栖，开启书房主灯,,"{""study_light"": 80}",,0,living
+R0465,switch,帮我开启客厅空调,,"{""ac"": 26}",,0,living
+R0466,switch,小栖，关闭客厅净化器,,"{""purifier"": 0}",,0,living
+R0467,value,小栖，把书房主灯调到100%,,"{""study_light"": 100}",,0,living
+R0468,compound,帮我打开客厅加湿器，关闭书房净化器,,"{""humidifier"": 50, ""study_purifier"": 0}",,0,living
+R0469,switch,小栖，卫生间照明灯关一下,,"{""bath_light"": 0}",,0,living
+R0470,compound,帮我打开厨房排风扇，关闭卫生间排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 0}",,0,living
+R0471,switch,小栖，客厅音箱关一下,,"{""speaker"": 0}",,0,living
+R0472,switch,把次卧主灯关掉,,"{""guest_light"": 0}",,0,living
+R0473,switch,帮我启动客厅音箱,,"{""speaker"": 30}",,0,living
+R0474,value,把主卧加湿器调到55%,,"{""master_humidifier"": 55}",,0,living
+R0475,switch,打开客厅净化器,,"{""purifier"": 1}",,0,living
+R0476,compound,帮我打开书房主灯，关闭客厅音箱,,"{""study_light"": 80, ""speaker"": 0}",,0,living
+R0477,switch,小栖，书房主灯开一下,,"{""study_light"": 80}",,0,living
+R0478,switch,小栖，启动主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R0479,query,查看书房主灯,,{},study_light,0,living
+R0480,switch,把主卧空调打开,,"{""master_ac"": 26}",,0,living
+R0481,query,书房主灯现在怎么样,,{},study_light,0,living
+R0482,switch,启动客厅空调,,"{""ac"": 26}",,0,living
+R0483,switch,关闭客厅落地灯,,"{""lamp"": 0}",,0,living
+R0484,indirect,书房太暗了,,"{""study_light"": 80}",,0,living
+R0485,value,帮我主卧窗帘设为75%,,"{""master_curtain"": 75}",,0,living
+R0486,query,小栖，查看卫生间照明灯,,{},bath_light,0,living
+R0487,compound,小栖，打开客厅窗帘，关闭主卧空调,,"{""curtain"": 100, ""master_ac"": 0}",,0,living
+R0488,switch,小栖，客厅扫地机开一下,,"{""vacuum"": 1}",,0,living
+R0489,scene,小栖，切换离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0490,value,小栖，把主卧主灯调到100%,,"{""master_light"": 100}",,0,living
+R0491,scope,查询厨房所有设备状态,,{},"kitchen_light,kitchen_fan",0,living
+R0492,query,查看厨房排风扇,,{},kitchen_fan,0,living
+R0493,value,帮我主卧窗帘设为5%,,"{""master_curtain"": 5}",,0,living
+R0494,compound,关掉客厅电视然后开启主卧窗帘,,"{""tv"": 0, ""master_curtain"": 100}",,0,living
+R0495,switch,帮我关掉卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R0496,switch,帮我停止客厅窗帘,,"{""curtain"": 0}",,0,living
+R0497,query,查询次卧窗帘状态,,{},guest_curtain,0,living
+R0498,compound,关掉主卧加湿器然后开启卫生间排风扇,,"{""master_humidifier"": 0, ""bath_fan"": 1}",,0,living
+R0499,compound,小栖，打开客厅电视，关闭厨房照明灯,,"{""tv"": 1, ""kitchen_light"": 0}",,0,living
+R0500,compound,小栖，打开主卧床头灯，关闭书房台灯,,"{""master_lamp"": 45, ""study_lamp"": 0}",,0,living
+R0501,compound,帮我打开卧室的灯，关闭客厅的电视,,"{""master_light"": 80, ""tv"": 0}",,0,living
+R0502,switch,帮我主卧加湿器开一下,,"{""master_humidifier"": 50}",,0,living
+R0503,scene,帮我开始读书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R0504,query,帮我查询厨房排风扇状态,,{},kitchen_fan,0,living
+R0505,query,查询书房台灯状态,,{},study_lamp,0,living
+R0506,switch,帮我次卧主灯开一下,,"{""guest_light"": 80}",,0,living
+R0507,compound,帮我打开主卧窗帘，关闭卫生间照明灯,,"{""master_curtain"": 100, ""bath_light"": 0}",,0,living
+R0508,switch,小栖，关掉客厅窗帘,,"{""curtain"": 0}",,0,living
+R0509,switch,帮我主卧窗帘关一下,,"{""master_curtain"": 0}",,0,living
+R0510,switch,把客厅扫地机关掉,,"{""vacuum"": 0}",,0,living
+R0511,scope,小栖，查询卫生间所有设备状态,,{},"bath_light,bath_fan",0,living
+R0512,value,次卧窗帘设为75%,,"{""guest_curtain"": 75}",,0,living
+R0513,query,帮我次卧主灯现在怎么样,,{},guest_light,0,living
+R0514,query,小栖，主卧主灯现在怎么样,,{},master_light,0,living
+R0515,switch,小栖，关闭主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R0516,value,把客厅主灯调到100%,,"{""light"": 100}",,0,living
+R0517,query,帮我主卧主灯开着吗,,{},master_light,0,living
+R0518,switch,帮我打开次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R0519,compound,打开次卧窗帘，关闭书房空调,,"{""guest_curtain"": 100, ""study_ac"": 0}",,0,living
+R0520,query,帮我书房空调现在怎么样,,{},study_ac,0,living
+R0521,compound,关掉客厅主灯然后开启主卧窗帘,,"{""light"": 0, ""master_curtain"": 100}",,0,living
+R0522,value,客厅音箱设为35%,,"{""speaker"": 35}",,0,living
+R0523,compound,小栖，打开厨房排风扇，关闭客厅加湿器,,"{""kitchen_fan"": 1, ""humidifier"": 0}",,0,living
+R0524,compound,帮我关掉主卧窗帘然后开启卫生间照明灯,,"{""master_curtain"": 0, ""bath_light"": 80}",,0,living
+R0525,switch,小栖，开启卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R0526,compound,帮我打开主卧主灯，关闭书房主灯,,"{""master_light"": 80, ""study_light"": 0}",,0,living
+R0527,switch,小栖，关闭书房台灯,,"{""study_lamp"": 0}",,0,living
+R0528,switch,帮我关掉客厅净化器,,"{""purifier"": 0}",,0,living
+R0529,switch,帮我启动客厅窗帘,,"{""curtain"": 100}",,0,living
+R0530,switch,小栖，书房主灯关一下,,"{""study_light"": 0}",,0,living
+R0531,compound,关掉客厅加湿器然后开启主卧床头灯,,"{""humidifier"": 0, ""master_lamp"": 45}",,0,living
+R0532,switch,帮我停止书房主灯,,"{""study_light"": 0}",,0,living
+R0533,query,帮我客厅窗帘开着吗,,{},curtain,0,living
+R0534,compound,把次卧和书房的空调分别调到22度和25度,,"{""guest_ac"": 22, ""study_ac"": 25}",,0,living
+R0535,switch,帮我厨房排风扇关一下,,"{""kitchen_fan"": 0}",,0,living
+R0536,query,次卧主灯现在怎么样,,{},guest_light,0,living
+R0537,value,把主卧床头灯调到50%,,"{""master_lamp"": 50}",,0,living
+R0538,query,小栖，次卧窗帘开着吗,,{},guest_curtain,0,living
+R0539,value,把次卧窗帘调到50%,,"{""guest_curtain"": 50}",,0,living
+R0540,query,客厅落地灯现在怎么样,,{},lamp,0,living
+R0541,query,查询客厅窗帘状态,,{},curtain,0,living
+R0542,compound,打开次卧主灯，关闭书房主灯,,"{""guest_light"": 80, ""study_light"": 0}",,0,living
+R0543,compound,关掉客厅扫地机然后开启厨房排风扇,,"{""vacuum"": 0, ""kitchen_fan"": 1}",,0,living
+R0544,compound,小栖，打开主卧窗帘，关闭客厅空调,,"{""master_curtain"": 100, ""ac"": 0}",,0,living
+R0545,query,卫生间排风扇现在怎么样,,{},bath_fan,0,living
+R0546,switch,帮我开启客厅窗帘,,"{""curtain"": 100}",,0,living
+R0547,query,帮我查看主卧加湿器,,{},master_humidifier,0,living
+R0548,compound,小栖，关掉卫生间排风扇然后开启主卧床头灯,,"{""bath_fan"": 0, ""master_lamp"": 45}",,0,living
+R0549,switch,打开卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R0550,scene,我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0551,value,帮我书房主灯设为35%,,"{""study_light"": 35}",,0,living
+R0552,compound,小栖，打开客厅主灯，关闭书房台灯,,"{""light"": 80, ""study_lamp"": 0}",,0,living
+R0553,scope,帮我关闭主卧所有设备,,"{""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0}",,0,living
+R0554,switch,小栖，把客厅加湿器关掉,,"{""humidifier"": 0}",,0,living
+R0555,value,帮我把主卧主灯调到50%,,"{""master_light"": 50}",,0,living
+R0556,switch,停止主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0557,guard,帮我打开主卧落地灯,,{},,1,living
+R0558,scene,帮我晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0559,compound,打开厨房照明灯，关闭卫生间照明灯,,"{""kitchen_light"": 80, ""bath_light"": 0}",,0,living
+R0560,compound,帮我关掉书房主灯然后开启客厅窗帘,,"{""study_light"": 0, ""curtain"": 100}",,0,living
+R0561,compound,关掉客厅音箱然后开启书房主灯,,"{""speaker"": 0, ""study_light"": 80}",,0,living
+R0562,switch,小栖，打开书房主灯,,"{""study_light"": 80}",,0,living
+R0563,switch,帮我关掉卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0564,query,帮我查询主卧床头灯状态,,{},master_lamp,0,living
+R0565,switch,帮我关闭客厅扫地机,,"{""vacuum"": 0}",,0,living
+R0566,switch,启动主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R0567,value,帮我客厅加湿器设为60%,,"{""humidifier"": 60}",,0,living
+R0568,switch,帮我客厅音箱关一下,,"{""speaker"": 0}",,0,living
+R0569,switch,启动客厅音箱,,"{""speaker"": 30}",,0,living
+R0570,switch,小栖，关闭厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R0571,switch,帮我打开主卧主灯,,"{""master_light"": 80}",,0,living
+R0572,switch,开启厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R0573,compound,小栖，打开客厅音箱，关闭书房主灯,,"{""speaker"": 30, ""study_light"": 0}",,0,living
+R0574,value,书房空调设为28度,,"{""study_ac"": 28}",,0,living
+R0575,switch,书房台灯开一下,,"{""study_lamp"": 45}",,0,living
+R0576,value,帮我客厅主灯设为5%,,"{""light"": 5}",,0,living
+R0577,value,把主卧空调调到19度,,"{""master_ac"": 19}",,0,living
+R0578,query,帮我查询主卧加湿器状态,,{},master_humidifier,0,living
+R0579,value,帮我把主卧主灯调到20%,,"{""master_light"": 20}",,0,living
+R0580,compound,打开书房净化器，关闭卫生间排风扇,,"{""study_purifier"": 1, ""bath_fan"": 0}",,0,living
+R0581,compound,关掉次卧空调然后开启卫生间排风扇,,"{""guest_ac"": 0, ""bath_fan"": 1}",,0,living
+R0582,query,查询主卧窗帘状态,,{},master_curtain,0,living
+R0583,compound,小栖，关掉客厅净化器然后开启厨房照明灯,,"{""purifier"": 0, ""kitchen_light"": 80}",,0,living
+R0584,scene,晚安,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0585,value,客厅空调设为22度,,"{""ac"": 22}",,0,living
+R0586,scope,关闭除厨房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""bath_light"": 0}",,0,living
+R0587,compound,帮我打开书房空调，关闭客厅扫地机,,"{""study_ac"": 26, ""vacuum"": 0}",,0,living
+R0588,switch,小栖，把客厅净化器关掉,,"{""purifier"": 0}",,0,living
+R0589,compound,帮我关掉次卧窗帘然后开启客厅电视,,"{""guest_curtain"": 0, ""tv"": 1}",,0,living
+R0590,switch,小栖，次卧空调关一下,,"{""guest_ac"": 0}",,0,living
+R0591,compound,打开次卧空调，关闭卫生间排风扇,,"{""guest_ac"": 26, ""bath_fan"": 0}",,0,living
+R0592,switch,小栖，打开卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R0593,compound,小栖，关掉客厅加湿器然后开启主卧床头灯,,"{""humidifier"": 0, ""master_lamp"": 45}",,0,living
+R0594,value,小栖，把卫生间照明灯调到50%,,"{""bath_light"": 50}",,0,living
+R0595,value,书房主灯设为35%,,"{""study_light"": 35}",,0,living
+R0596,compound,帮我打开厨房排风扇，关闭客厅音箱,,"{""kitchen_fan"": 1, ""speaker"": 0}",,0,living
+R0597,query,小栖，客厅窗帘现在怎么样,,{},curtain,0,living
+R0598,switch,小栖，卫生间照明灯开一下,,"{""bath_light"": 80}",,0,living
+R0599,value,把厨房照明灯调到100%,,"{""kitchen_light"": 100}",,0,living
+R0600,compound,打开书房空调，关闭客厅落地灯,,"{""study_ac"": 26, ""lamp"": 0}",,0,living
+R0601,value,把客厅窗帘调到100%,,"{""curtain"": 100}",,0,living
+R0602,compound,小栖，打开次卧窗帘，关闭书房空调,,"{""guest_curtain"": 100, ""study_ac"": 0}",,0,living
+R0603,guard,小栖，过五分钟关闭浴室排风扇,,{},,1,living
+R0604,compound,小栖，关掉客厅净化器然后开启书房台灯,,"{""purifier"": 0, ""study_lamp"": 45}",,0,living
+R0605,compound,小栖，关掉书房净化器然后开启客厅加湿器,,"{""study_purifier"": 0, ""humidifier"": 50}",,0,living
+R0606,compound,打开卧室的灯，关闭客厅的电视,,"{""master_light"": 80, ""tv"": 0}",,0,living
+R0607,switch,小栖，停止客厅空调,,"{""ac"": 0}",,0,living
+R0608,compound,小栖，打开卫生间照明灯，关闭客厅电视,,"{""bath_light"": 80, ""tv"": 0}",,0,living
+R0609,query,小栖，客厅落地灯开着吗,,{},lamp,0,living
+R0610,scope,小栖，关闭所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0611,switch,把书房台灯打开,,"{""study_lamp"": 45}",,0,living
+R0612,switch,小栖，把主卧窗帘关掉,,"{""master_curtain"": 0}",,0,living
+R0613,value,小栖，把书房空调调到30度,,"{""study_ac"": 30}",,0,living
+R0614,switch,帮我打开卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R0615,value,小栖，客厅音箱设为35%,,"{""speaker"": 35}",,0,living
+R0616,compound,关掉书房主灯然后开启卫生间排风扇,,"{""study_light"": 0, ""bath_fan"": 1}",,0,living
+R0617,query,帮我厨房照明灯开着吗,,{},kitchen_light,0,living
+R0618,compound,帮我打开次卧窗帘，关闭客厅主灯,,"{""guest_curtain"": 100, ""light"": 0}",,0,living
+R0619,switch,小栖，客厅电视关一下,,"{""tv"": 0}",,0,living
+R0620,compound,小栖，关掉客厅主灯然后开启书房台灯,,"{""light"": 0, ""study_lamp"": 45}",,0,living
+R0621,scope,小栖，打开全屋的空调,,"{""ac"": 26, ""master_ac"": 26, ""guest_ac"": 26, ""study_ac"": 26}",,0,living
+R0622,value,帮我把次卧主灯调到20%,,"{""guest_light"": 20}",,0,living
+R0623,compound,关掉客厅空调然后开启次卧窗帘,,"{""ac"": 0, ""guest_curtain"": 100}",,0,living
+R0624,query,帮我主卧加湿器开着吗,,{},master_humidifier,0,living
+R0625,compound,帮我主卧和次卧的灯都打开,,"{""master_light"": 80, ""guest_light"": 80}",,0,living
+R0626,value,把书房空调调到19度,,"{""study_ac"": 19}",,0,living
+R0627,query,小栖，查询书房净化器状态,,{},study_purifier,0,living
+R0628,switch,帮我停止主卧主灯,,"{""master_light"": 0}",,0,living
+R0629,switch,开启主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R0630,compound,打开客厅落地灯，关闭主卧加湿器,,"{""lamp"": 45, ""master_humidifier"": 0}",,0,living
+R0631,compound,关掉厨房照明灯然后开启卫生间照明灯,,"{""kitchen_light"": 0, ""bath_light"": 80}",,0,living
+R0632,query,帮我查询客厅落地灯状态,,{},lamp,0,living
+R0633,switch,帮我把主卧主灯打开,,"{""master_light"": 80}",,0,living
+R0634,compound,关掉主卧床头灯然后开启书房台灯,,"{""master_lamp"": 0, ""study_lamp"": 45}",,0,living
+R0635,compound,帮我打开客厅落地灯，关闭次卧窗帘,,"{""lamp"": 45, ""guest_curtain"": 0}",,0,living
+R0636,switch,帮我启动主卧主灯,,"{""master_light"": 80}",,0,living
+R0637,switch,帮我主卧主灯关一下,,"{""master_light"": 0}",,0,living
+R0638,compound,帮我关掉主卧加湿器然后开启客厅窗帘,,"{""master_humidifier"": 0, ""curtain"": 100}",,0,living
+R0639,value,把主卧主灯调到50%,,"{""master_light"": 50}",,0,living
+R0640,query,次卧空调现在怎么样,,{},guest_ac,0,living
+R0641,compound,小栖，关掉客厅主灯然后开启主卧窗帘,,"{""light"": 0, ""master_curtain"": 100}",,0,living
+R0642,switch,小栖，把客厅音箱打开,,"{""speaker"": 30}",,0,living
+R0643,switch,厨房照明灯关一下,,"{""kitchen_light"": 0}",,0,living
+R0644,switch,停止次卧空调,,"{""guest_ac"": 0}",,0,living
+R0645,query,帮我查询厨房照明灯状态,,{},kitchen_light,0,living
+R0646,switch,把客厅主灯打开,,"{""light"": 80}",,0,living
+R0647,query,小栖，客厅落地灯现在怎么样,,{},lamp,0,living
+R0648,switch,小栖，把主卧主灯打开,,"{""master_light"": 80}",,0,living
+R0649,scene,小栖，晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0650,compound,帮我把客厅空调调到26度，卧室调到24度,,"{""ac"": 26, ""master_ac"": 24}",,0,living
+R0651,switch,帮我关闭客厅窗帘,,"{""curtain"": 0}",,0,living
+R0652,compound,帮我打开厨房和卫生间的排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 1}",,0,living
+R0653,context,帮我灯调到31%,,"{""light"": 31}",,0,living
+R0654,switch,小栖，开启客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0655,guard,小栖，明早打开主卧窗帘,,{},,1,living
+R0656,value,主卧空调设为16度,,"{""master_ac"": 16}",,0,living
+R0657,switch,帮我客厅加湿器开一下,,"{""humidifier"": 50}",,0,living
+R0658,switch,停止次卧主灯,,"{""guest_light"": 0}",,0,living
+R0659,switch,帮我关闭主卧空调,,"{""master_ac"": 0}",,0,living
+R0660,query,帮我查看客厅音箱,,{},speaker,0,living
+R0661,compound,帮我把次卧和书房的空调分别调到22度和25度,,"{""guest_ac"": 22, ""study_ac"": 25}",,0,living
+R0662,compound,小栖，关掉书房净化器然后开启客厅窗帘,,"{""study_purifier"": 0, ""curtain"": 100}",,0,living
+R0663,query,客厅电视开着吗,,{},tv,0,living
+R0664,compound,小栖，关掉厨房照明灯然后开启卫生间照明灯,,"{""kitchen_light"": 0, ""bath_light"": 80}",,0,living
+R0665,value,小栖，把主卧床头灯调到20%,,"{""master_lamp"": 20}",,0,living
+R0666,compound,小栖，关掉客厅加湿器然后开启书房净化器,,"{""humidifier"": 0, ""study_purifier"": 1}",,0,living
+R0667,switch,把主卧加湿器打开,,"{""master_humidifier"": 50}",,0,living
+R0668,value,把主卧主灯调到20%,,"{""master_light"": 20}",,0,living
+R0669,guard,打开书房灯然后关闭餐厅灯,,{},,1,living
+R0670,compound,关掉书房台灯然后开启客厅主灯,,"{""study_lamp"": 0, ""light"": 80}",,0,living
+R0671,switch,小栖，书房空调开一下,,"{""study_ac"": 26}",,0,living
+R0672,switch,帮我停止主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R0673,query,客厅净化器开着吗,,{},purifier,0,living
+R0674,switch,把次卧空调关掉,,"{""guest_ac"": 0}",,0,living
+R0675,scene,帮我切换离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0676,switch,停止主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R0677,switch,帮我打开客厅落地灯,,"{""lamp"": 45}",,0,living
+R0678,switch,小栖，停止卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0679,compound,打开客厅电视，关闭主卧窗帘,,"{""tv"": 1, ""master_curtain"": 0}",,0,living
+R0680,switch,小栖，开启次卧空调,,"{""guest_ac"": 26}",,0,living
+R0681,query,帮我书房台灯现在怎么样,,{},study_lamp,0,living
+R0682,switch,小栖，把厨房排风扇关掉,,"{""kitchen_fan"": 0}",,0,living
+R0683,switch,关掉客厅音箱,,"{""speaker"": 0}",,0,living
+R0684,compound,打开主卧窗帘，关闭客厅空调,,"{""master_curtain"": 100, ""ac"": 0}",,0,living
+R0685,scope,小栖，查询主卧所有设备状态,,{},"master_light,master_lamp,master_ac,master_curtain,master_humidifier",0,living
+R0686,compound,帮我打开主卧床头灯，关闭厨房照明灯,,"{""master_lamp"": 45, ""kitchen_light"": 0}",,0,living
+R0687,switch,小栖，把客厅扫地机关掉,,"{""vacuum"": 0}",,0,living
+R0688,switch,关掉主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0689,compound,帮我打开客厅主灯，关闭主卧主灯,,"{""light"": 80, ""master_light"": 0}",,0,living
+R0690,compound,帮我关掉次卧主灯然后开启卫生间照明灯,,"{""guest_light"": 0, ""bath_light"": 80}",,0,living
+R0691,scene,我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0692,compound,关掉客厅落地灯然后开启主卧加湿器,,"{""lamp"": 0, ""master_humidifier"": 50}",,0,living
+R0693,switch,小栖，启动客厅空调,,"{""ac"": 26}",,0,living
+R0694,query,帮我客厅音箱现在怎么样,,{},speaker,0,living
+R0695,switch,小栖，客厅空调开一下,,"{""ac"": 26}",,0,living
+R0696,switch,开启客厅空调,,"{""ac"": 26}",,0,living
+R0697,value,把书房空调调到25度,,"{""study_ac"": 25}",,0,living
+R0698,compound,小栖，打开客厅主灯，关闭主卧窗帘,,"{""light"": 80, ""master_curtain"": 0}",,0,living
+R0699,compound,小栖，关掉客厅音箱然后开启卫生间照明灯,,"{""speaker"": 0, ""bath_light"": 80}",,0,living
+R0700,compound,打开客厅空调，关闭次卧窗帘,,"{""ac"": 26, ""guest_curtain"": 0}",,0,living
+R0701,guard,小栖，推荐一部电影,,{},,1,living
+R0702,value,小栖，把书房台灯调到100%,,"{""study_lamp"": 100}",,0,living
+R0703,compound,关掉客厅加湿器然后开启书房主灯,,"{""humidifier"": 0, ""study_light"": 80}",,0,living
+R0704,switch,开启主卧主灯,,"{""master_light"": 80}",,0,living
+R0705,scope,打开全屋的空调,,"{""ac"": 26, ""master_ac"": 26, ""guest_ac"": 26, ""study_ac"": 26}",,0,living
+R0706,value,把次卧空调调到25度,,"{""guest_ac"": 25}",,0,living
+R0707,switch,帮我启动客厅空调,,"{""ac"": 26}",,0,living
+R0708,compound,打开主卧空调，关闭客厅主灯,,"{""master_ac"": 26, ""light"": 0}",,0,living
+R0709,switch,帮我关掉书房台灯,,"{""study_lamp"": 0}",,0,living
+R0710,switch,小栖，把主卧主灯关掉,,"{""master_light"": 0}",,0,living
+R0711,query,小栖，书房净化器开着吗,,{},study_purifier,0,living
+R0712,switch,书房空调开一下,,"{""study_ac"": 26}",,0,living
+R0713,scene,帮我我起床了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0714,query,帮我次卧空调现在怎么样,,{},guest_ac,0,living
+R0715,switch,小栖，关掉主卧主灯,,"{""master_light"": 0}",,0,living
+R0716,value,帮我把客厅窗帘调到50%,,"{""curtain"": 50}",,0,living
+R0717,switch,启动客厅扫地机,,"{""vacuum"": 1}",,0,living
+R0718,guard,小栖，关闭厨房的空调,,{},,1,living
+R0719,switch,帮我把次卧窗帘关掉,,"{""guest_curtain"": 0}",,0,living
+R0720,switch,小栖，主卧窗帘开一下,,"{""master_curtain"": 100}",,0,living
+R0721,switch,帮我关闭主卧主灯,,"{""master_light"": 0}",,0,living
+R0722,switch,小栖，把次卧主灯关掉,,"{""guest_light"": 0}",,0,living
+R0723,query,小栖，查看客厅音箱,,{},speaker,0,living
+R0724,query,次卧窗帘开着吗,,{},guest_curtain,0,living
+R0725,value,把书房主灯调到20%,,"{""study_light"": 20}",,0,living
+R0726,switch,打开厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R0727,switch,帮我关掉书房净化器,,"{""study_purifier"": 0}",,0,living
+R0728,compound,帮我关掉主卧空调然后开启书房空调,,"{""master_ac"": 0, ""study_ac"": 26}",,0,living
+R0729,context,小栖，灯调到32%,,"{""master_light"": 32}",,0,master
+R0730,switch,卫生间排风扇关一下,,"{""bath_fan"": 0}",,0,living
+R0731,switch,小栖，厨房排风扇关一下,,"{""kitchen_fan"": 0}",,0,living
+R0732,switch,帮我把厨房照明灯关掉,,"{""kitchen_light"": 0}",,0,living
+R0733,switch,小栖，停止次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R0734,compound,小栖，关掉客厅扫地机然后开启次卧窗帘,,"{""vacuum"": 0, ""guest_curtain"": 100}",,0,living
+R0735,query,主卧加湿器开着吗,,{},master_humidifier,0,living
+R0736,switch,把客厅加湿器关掉,,"{""humidifier"": 0}",,0,living
+R0737,compound,帮我关掉主卧加湿器然后开启卫生间排风扇,,"{""master_humidifier"": 0, ""bath_fan"": 1}",,0,living
+R0738,compound,关掉主卧主灯然后开启书房净化器,,"{""master_light"": 0, ""study_purifier"": 1}",,0,living
+R0739,compound,帮我打开客厅主灯，关闭主卧窗帘,,"{""light"": 80, ""master_curtain"": 0}",,0,living
+R0740,scope,小栖，关闭除主卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0741,switch,小栖，关闭次卧空调,,"{""guest_ac"": 0}",,0,living
+R0742,compound,帮我打开书房净化器，关闭客厅窗帘,,"{""study_purifier"": 1, ""curtain"": 0}",,0,living
+R0743,compound,关掉次卧主灯然后开启客厅空调,,"{""guest_light"": 0, ""ac"": 26}",,0,living
+R0744,scene,帮我切换晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0745,value,帮我主卧加湿器设为30%,,"{""master_humidifier"": 30}",,0,living
+R0746,switch,停止主卧主灯,,"{""master_light"": 0}",,0,living
+R0747,switch,小栖，停止书房主灯,,"{""study_light"": 0}",,0,living
+R0748,switch,把书房空调打开,,"{""study_ac"": 26}",,0,living
+R0749,switch,关闭书房空调,,"{""study_ac"": 0}",,0,living
+R0750,switch,小栖，启动卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R0751,switch,客厅音箱开一下,,"{""speaker"": 30}",,0,living
+R0752,switch,小栖，停止次卧主灯,,"{""guest_light"": 0}",,0,living
+R0753,value,帮我主卧床头灯设为5%,,"{""master_lamp"": 5}",,0,living
+R0754,value,帮我把卫生间照明灯调到50%,,"{""bath_light"": 50}",,0,living
+R0755,query,帮我客厅加湿器现在怎么样,,{},humidifier,0,living
+R0756,scene,小栖，切换晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0757,switch,书房空调关一下,,"{""study_ac"": 0}",,0,living
+R0758,compound,小栖，关掉客厅净化器然后开启次卧空调,,"{""purifier"": 0, ""guest_ac"": 26}",,0,living
+R0759,value,小栖，主卧窗帘设为35%,,"{""master_curtain"": 35}",,0,living
+R0760,query,小栖，书房主灯开着吗,,{},study_light,0,living
+R0761,value,小栖，客厅主灯设为5%,,"{""light"": 5}",,0,living
+R0762,switch,次卧空调关一下,,"{""guest_ac"": 0}",,0,living
+R0763,switch,把厨房照明灯关掉,,"{""kitchen_light"": 0}",,0,living
+R0764,scene,帮我离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0765,compound,帮我打开次卧空调，关闭卫生间排风扇,,"{""guest_ac"": 26, ""bath_fan"": 0}",,0,living
+R0766,switch,小栖，把书房主灯关掉,,"{""study_light"": 0}",,0,living
+R0767,scope,关闭所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0768,scene,离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R0769,value,帮我把客厅落地灯调到50%,,"{""lamp"": 50}",,0,living
+R0770,switch,小栖，书房台灯关一下,,"{""study_lamp"": 0}",,0,living
+R0771,switch,帮我打开客厅净化器,,"{""purifier"": 1}",,0,living
+R0772,compound,小栖，关掉客厅主灯然后开启主卧主灯,,"{""light"": 0, ""master_light"": 80}",,0,living
+R0773,query,小栖，查询次卧主灯状态,,{},guest_light,0,living
+R0774,compound,帮我打开卫生间排风扇，关闭客厅空调,,"{""bath_fan"": 1, ""ac"": 0}",,0,living
+R0775,compound,帮我关掉客厅净化器然后开启书房台灯,,"{""purifier"": 0, ""study_lamp"": 45}",,0,living
+R0776,query,小栖，查询卫生间照明灯状态,,{},bath_light,0,living
+R0777,value,把主卧主灯调到100%,,"{""master_light"": 100}",,0,living
+R0778,value,把客厅空调调到19度,,"{""ac"": 19}",,0,living
+R0779,value,小栖，把客厅主灯调到50%,,"{""light"": 50}",,0,living
+R0780,compound,关掉卫生间照明灯然后开启客厅电视,,"{""bath_light"": 0, ""tv"": 1}",,0,living
+R0781,switch,小栖，开启主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R0782,indirect,小栖，次卧太暗了,,"{""guest_light"": 80}",,0,living
+R0783,switch,帮我启动客厅落地灯,,"{""lamp"": 45}",,0,living
+R0784,compound,小栖，打开次卧窗帘，关闭客厅主灯,,"{""guest_curtain"": 100, ""light"": 0}",,0,living
+R0785,compound,关掉客厅窗帘然后开启书房主灯,,"{""curtain"": 0, ""study_light"": 80}",,0,living
+R0786,value,客厅落地灯设为35%,,"{""lamp"": 35}",,0,living
+R0787,switch,关闭客厅主灯,,"{""light"": 0}",,0,living
+R0788,indirect,帮我次卧太暗了,,"{""guest_light"": 80}",,0,living
+R0789,guard,帮我过五分钟关闭浴室排风扇,,{},,1,living
+R0790,switch,关掉厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R0791,switch,帮我停止客厅空调,,"{""ac"": 0}",,0,living
+R0792,switch,帮我客厅窗帘开一下,,"{""curtain"": 100}",,0,living
+R0793,scene,阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R0794,compound,帮我关掉主卧床头灯然后开启书房台灯,,"{""master_lamp"": 0, ""study_lamp"": 45}",,0,living
+R0795,switch,停止卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R0796,compound,小栖，打开卫生间照明灯，关闭主卧主灯,,"{""bath_light"": 80, ""master_light"": 0}",,0,living
+R0797,switch,帮我书房空调关一下,,"{""study_ac"": 0}",,0,living
+R0798,value,帮我次卧主灯设为35%,,"{""guest_light"": 35}",,0,living
+R0799,compound,帮我关掉客厅扫地机然后开启厨房排风扇,,"{""vacuum"": 0, ""kitchen_fan"": 1}",,0,living
+R0800,compound,打开卫生间排风扇，关闭客厅落地灯,,"{""bath_fan"": 1, ""lamp"": 0}",,0,living
+R0801,switch,把主卧床头灯打开,,"{""master_lamp"": 45}",,0,living
+R0802,switch,关掉客厅落地灯,,"{""lamp"": 0}",,0,living
+R0803,compound,帮我关掉客厅窗帘然后开启次卧主灯,,"{""curtain"": 0, ""guest_light"": 80}",,0,living
+R0804,compound,帮我关掉书房主灯然后开启客厅音箱,,"{""study_light"": 0, ""speaker"": 30}",,0,living
+R0805,value,小栖，次卧主灯设为35%,,"{""guest_light"": 35}",,0,living
+R0806,value,把卫生间照明灯调到20%,,"{""bath_light"": 20}",,0,living
+R0807,value,书房空调设为16度,,"{""study_ac"": 16}",,0,living
+R0808,switch,小栖，启动次卧主灯,,"{""guest_light"": 80}",,0,living
+R0809,compound,帮我关掉客厅主灯然后开启主卧窗帘,,"{""light"": 0, ""master_curtain"": 100}",,0,living
+R0810,switch,把次卧窗帘关掉,,"{""guest_curtain"": 0}",,0,living
+R0811,switch,小栖，客厅扫地机关一下,,"{""vacuum"": 0}",,0,living
+R0812,switch,小栖，停止主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0813,compound,小栖，打开卧室的灯，关闭客厅的电视,,"{""master_light"": 80, ""tv"": 0}",,0,living
+R0814,compound,关掉客厅窗帘然后开启书房净化器,,"{""curtain"": 0, ""study_purifier"": 1}",,0,living
+R0815,switch,小栖，把客厅落地灯关掉,,"{""lamp"": 0}",,0,living
+R0816,compound,小栖，关掉主卧窗帘然后开启客厅空调,,"{""master_curtain"": 0, ""ac"": 26}",,0,living
+R0817,value,把客厅主灯调到50%,,"{""light"": 50}",,0,living
+R0818,switch,把客厅主灯关掉,,"{""light"": 0}",,0,living
+R0819,query,卫生间照明灯开着吗,,{},bath_light,0,living
+R0820,switch,帮我停止书房空调,,"{""study_ac"": 0}",,0,living
+R0821,value,小栖，把厨房照明灯调到50%,,"{""kitchen_light"": 50}",,0,living
+R0822,value,帮我客厅窗帘设为35%,,"{""curtain"": 35}",,0,living
+R0823,value,帮我把厨房照明灯调到100%,,"{""kitchen_light"": 100}",,0,living
+R0824,switch,帮我停止次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R0825,query,主卧空调开着吗,,{},master_ac,0,living
+R0826,query,小栖，客厅空调现在怎么样,,{},ac,0,living
+R0827,switch,帮我次卧窗帘开一下,,"{""guest_curtain"": 100}",,0,living
+R0828,query,查询客厅电视状态,,{},tv,0,living
+R0829,switch,小栖，关掉书房净化器,,"{""study_purifier"": 0}",,0,living
+R0830,compound,小栖，打开客厅主灯，关闭主卧主灯,,"{""light"": 80, ""master_light"": 0}",,0,living
+R0831,scope,帮我查询书房所有设备状态,,{},"study_light,study_lamp,study_ac,study_purifier",0,living
+R0832,switch,帮我停止厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R0833,value,帮我厨房照明灯设为35%,,"{""kitchen_light"": 35}",,0,living
+R0834,value,帮我把客厅落地灯调到100%,,"{""lamp"": 100}",,0,living
+R0835,switch,小栖，启动书房主灯,,"{""study_light"": 80}",,0,living
+R0836,switch,帮我书房净化器开一下,,"{""study_purifier"": 1}",,0,living
+R0837,compound,关掉次卧主灯然后开启卫生间照明灯,,"{""guest_light"": 0, ""bath_light"": 80}",,0,living
+R0838,compound,小栖，把客厅空调调到26度，卧室调到24度,,"{""ac"": 26, ""master_ac"": 24}",,0,living
+R0839,switch,打开厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R0840,value,帮我把客厅音箱调到50%,,"{""speaker"": 50}",,0,living
+R0841,value,小栖，厨房照明灯设为35%,,"{""kitchen_light"": 35}",,0,living
+R0842,switch,小栖，开启书房空调,,"{""study_ac"": 26}",,0,living
+R0843,compound,小栖，关掉主卧加湿器然后开启厨房照明灯,,"{""master_humidifier"": 0, ""kitchen_light"": 80}",,0,living
+R0844,query,客厅主灯开着吗,,{},light,0,living
+R0845,query,帮我客厅电视开着吗,,{},tv,0,living
+R0846,switch,关闭客厅音箱,,"{""speaker"": 0}",,0,living
+R0847,switch,启动客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0848,query,厨房排风扇开着吗,,{},kitchen_fan,0,living
+R0849,switch,小栖，关闭客厅空调,,"{""ac"": 0}",,0,living
+R0850,query,小栖，书房台灯现在怎么样,,{},study_lamp,0,living
+R0851,switch,帮我把客厅音箱关掉,,"{""speaker"": 0}",,0,living
+R0852,scene,帮我我要睡觉了,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R0853,value,主卧主灯设为5%,,"{""master_light"": 5}",,0,living
+R0854,compound,打开次卧窗帘，关闭厨房排风扇,,"{""guest_curtain"": 100, ""kitchen_fan"": 0}",,0,living
+R0855,compound,帮我打开客厅扫地机，关闭书房空调,,"{""vacuum"": 1, ""study_ac"": 0}",,0,living
+R0856,switch,停止客厅音箱,,"{""speaker"": 0}",,0,living
+R0857,query,小栖，查看书房主灯,,{},study_light,0,living
+R0858,switch,小栖，主卧主灯开一下,,"{""master_light"": 80}",,0,living
+R0859,value,帮我把主卧主灯调到100%,,"{""master_light"": 100}",,0,living
+R0860,switch,停止书房净化器,,"{""study_purifier"": 0}",,0,living
+R0861,value,次卧窗帘设为35%,,"{""guest_curtain"": 35}",,0,living
+R0862,compound,小栖，打开客厅音箱，关闭次卧主灯,,"{""speaker"": 30, ""guest_light"": 0}",,0,living
+R0863,indirect,帮我次卧有点热,,"{""guest_ac"": 24}",,0,living
+R0864,value,客厅空调设为28度,,"{""ac"": 28}",,0,living
+R0865,compound,帮我关掉客厅净化器然后开启卫生间排风扇,,"{""purifier"": 0, ""bath_fan"": 1}",,0,living
+R0866,scope,帮我关闭所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R0867,switch,启动主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R0868,query,帮我客厅空调开着吗,,{},ac,0,living
+R0869,switch,小栖，卫生间排风扇关一下,,"{""bath_fan"": 0}",,0,living
+R0870,value,小栖，主卧加湿器设为60%,,"{""master_humidifier"": 60}",,0,living
+R0871,query,小栖，查看客厅主灯,,{},light,0,living
+R0872,value,帮我把客厅主灯调到20%,,"{""light"": 20}",,0,living
+R0873,context,帮我灯调到33%,,"{""guest_light"": 33}",,0,guest
+R0874,compound,小栖，关掉卫生间排风扇然后开启客厅扫地机,,"{""bath_fan"": 0, ""vacuum"": 1}",,0,living
+R0875,switch,启动卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R0876,query,帮我查询书房净化器状态,,{},study_purifier,0,living
+R0877,compound,帮我打开主卧窗帘，关闭书房净化器,,"{""master_curtain"": 100, ""study_purifier"": 0}",,0,living
+R0878,switch,关闭主卧主灯,,"{""master_light"": 0}",,0,living
+R0879,switch,小栖，厨房照明灯开一下,,"{""kitchen_light"": 80}",,0,living
+R0880,scene,小栖，我到家了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0881,query,小栖，查询客厅加湿器状态,,{},humidifier,0,living
+R0882,compound,帮我关掉客厅主灯然后开启主卧主灯,,"{""light"": 0, ""master_light"": 80}",,0,living
+R0883,value,把客厅加湿器调到35%,,"{""humidifier"": 35}",,0,living
+R0884,value,帮我把客厅窗帘调到100%,,"{""curtain"": 100}",,0,living
+R0885,switch,把客厅加湿器打开,,"{""humidifier"": 50}",,0,living
+R0886,switch,打开书房台灯,,"{""study_lamp"": 45}",,0,living
+R0887,switch,帮我把客厅扫地机关掉,,"{""vacuum"": 0}",,0,living
+R0888,switch,帮我关闭客厅加湿器,,"{""humidifier"": 0}",,0,living
+R0889,switch,小栖，关掉次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R0890,compound,小栖，打开客厅音箱，关闭卫生间照明灯,,"{""speaker"": 30, ""bath_light"": 0}",,0,living
+R0891,compound,小栖，关掉客厅窗帘然后开启次卧主灯,,"{""curtain"": 0, ""guest_light"": 80}",,0,living
+R0892,query,帮我查看书房台灯,,{},study_lamp,0,living
+R0893,switch,小栖，客厅空调关一下,,"{""ac"": 0}",,0,living
+R0894,query,小栖，查看卫生间排风扇,,{},bath_fan,0,living
+R0895,guard,过五分钟关闭浴室排风扇,,{},,1,living
+R0896,value,小栖，主卧床头灯设为75%,,"{""master_lamp"": 75}",,0,living
+R0897,switch,开启卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R0898,switch,帮我次卧窗帘关一下,,"{""guest_curtain"": 0}",,0,living
+R0899,switch,小栖，关闭卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R0900,value,把书房主灯调到100%,,"{""study_light"": 100}",,0,living
+R0901,compound,帮我关掉主卧主灯然后开启次卧主灯,,"{""master_light"": 0, ""guest_light"": 80}",,0,living
+R0902,scene,切换晨起模式,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R0903,switch,帮我启动次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R0904,switch,停止主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R0905,value,客厅空调设为16度,,"{""ac"": 16}",,0,living
+R0906,query,帮我查询书房主灯状态,,{},study_light,0,living
+R0907,switch,关掉客厅电视,,"{""tv"": 0}",,0,living
+R0908,switch,小栖，启动客厅主灯,,"{""light"": 80}",,0,living
+R0909,switch,小栖，打开客厅音箱,,"{""speaker"": 30}",,0,living
+R0910,switch,小栖，把主卧床头灯关掉,,"{""master_lamp"": 0}",,0,living
+R0911,guard,小栖，打开阳台灯,,{},,1,living
+R0912,switch,卫生间照明灯关一下,,"{""bath_light"": 0}",,0,living
+R0913,compound,关掉厨房照明灯然后开启客厅空调,,"{""kitchen_light"": 0, ""ac"": 26}",,0,living
+R0914,value,小栖，主卧空调设为28度,,"{""master_ac"": 28}",,0,living
+R0915,scope,帮我关闭客厅所有设备,,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0916,compound,小栖，打开书房主灯，关闭客厅窗帘,,"{""study_light"": 80, ""curtain"": 0}",,0,living
+R0917,compound,打开客厅加湿器，关闭卫生间照明灯,,"{""humidifier"": 50, ""bath_light"": 0}",,0,living
+R0918,value,帮我把书房主灯调到20%,,"{""study_light"": 20}",,0,living
+R0919,compound,小栖，打开客厅加湿器，关闭卫生间照明灯,,"{""humidifier"": 50, ""bath_light"": 0}",,0,living
+R0920,compound,关掉书房净化器然后开启客厅窗帘,,"{""study_purifier"": 0, ""curtain"": 100}",,0,living
+R0921,compound,关掉客厅窗帘然后开启主卧空调,,"{""curtain"": 0, ""master_ac"": 26}",,0,living
+R0922,context,小栖，灯调到33%,,"{""guest_light"": 33}",,0,guest
+R0923,compound,打开客厅空调，关闭主卧床头灯,,"{""ac"": 26, ""master_lamp"": 0}",,0,living
+R0924,compound,小栖，关掉客厅主灯然后开启次卧空调,,"{""light"": 0, ""guest_ac"": 26}",,0,living
+R0925,compound,小栖，关掉客厅音箱然后开启书房净化器,,"{""speaker"": 0, ""study_purifier"": 1}",,0,living
+R0926,compound,帮我关掉卫生间排风扇然后开启客厅落地灯,,"{""bath_fan"": 0, ""lamp"": 45}",,0,living
+R0927,scene,我到家了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0928,switch,帮我停止客厅落地灯,,"{""lamp"": 0}",,0,living
+R0929,value,书房主灯设为5%,,"{""study_light"": 5}",,0,living
+R0930,compound,小栖，打开主卧主灯，关闭次卧主灯,,"{""master_light"": 80, ""guest_light"": 0}",,0,living
+R0931,switch,书房主灯关一下,,"{""study_light"": 0}",,0,living
+R0932,query,主卧床头灯现在怎么样,,{},master_lamp,0,living
+R0933,switch,开启主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R0934,value,小栖，卫生间照明灯设为5%,,"{""bath_light"": 5}",,0,living
+R0935,switch,小栖，客厅电视开一下,,"{""tv"": 1}",,0,living
+R0936,switch,打开客厅窗帘,,"{""curtain"": 100}",,0,living
+R0937,switch,启动次卧主灯,,"{""guest_light"": 80}",,0,living
+R0938,query,查看次卧主灯,,{},guest_light,0,living
+R0939,compound,关掉主卧窗帘然后开启书房净化器,,"{""master_curtain"": 0, ""study_purifier"": 1}",,0,living
+R0940,switch,停止客厅净化器,,"{""purifier"": 0}",,0,living
+R0941,value,帮我把厨房照明灯调到50%,,"{""kitchen_light"": 50}",,0,living
+R0942,value,小栖，客厅落地灯设为75%,,"{""lamp"": 75}",,0,living
+R0943,switch,帮我书房台灯开一下,,"{""study_lamp"": 45}",,0,living
+R0944,switch,打开客厅扫地机,,"{""vacuum"": 1}",,0,living
+R0945,switch,帮我关掉主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R0946,value,把客厅空调调到25度,,"{""ac"": 25}",,0,living
+R0947,switch,帮我把次卧空调关掉,,"{""guest_ac"": 0}",,0,living
+R0948,switch,小栖，客厅窗帘开一下,,"{""curtain"": 100}",,0,living
+R0949,compound,小栖，打开次卧空调，关闭卫生间排风扇,,"{""guest_ac"": 26, ""bath_fan"": 0}",,0,living
+R0950,compound,关掉主卧主灯然后开启次卧主灯,,"{""master_light"": 0, ""guest_light"": 80}",,0,living
+R0951,switch,帮我关闭客厅落地灯,,"{""lamp"": 0}",,0,living
+R0952,value,主卧窗帘设为75%,,"{""master_curtain"": 75}",,0,living
+R0953,compound,打开书房主灯，关闭客厅音箱,,"{""study_light"": 80, ""speaker"": 0}",,0,living
+R0954,switch,小栖，把客厅空调打开,,"{""ac"": 26}",,0,living
+R0955,value,小栖，客厅空调设为22度,,"{""ac"": 22}",,0,living
+R0956,value,小栖，把主卧主灯调到20%,,"{""master_light"": 20}",,0,living
+R0957,value,帮我客厅落地灯设为75%,,"{""lamp"": 75}",,0,living
+R0958,query,小栖，客厅扫地机现在怎么样,,{},vacuum,0,living
+R0959,query,帮我客厅主灯开着吗,,{},light,0,living
+R0960,compound,小栖，打开书房净化器，关闭客厅加湿器,,"{""study_purifier"": 1, ""humidifier"": 0}",,0,living
+R0961,switch,把主卧床头灯关掉,,"{""master_lamp"": 0}",,0,living
+R0962,value,主卧加湿器设为30%,,"{""master_humidifier"": 30}",,0,living
+R0963,value,帮我把书房空调调到30度,,"{""study_ac"": 30}",,0,living
+R0964,scene,帮我我想看电影,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0965,switch,帮我关闭厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R0966,query,小栖，主卧窗帘开着吗,,{},master_curtain,0,living
+R0967,switch,关闭客厅空调,,"{""ac"": 0}",,0,living
+R0968,switch,卫生间排风扇开一下,,"{""bath_fan"": 1}",,0,living
+R0969,switch,帮我打开卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R0970,query,查询厨房照明灯状态,,{},kitchen_light,0,living
+R0971,scene,帮我回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R0972,scope,小栖，关闭次卧所有设备,,"{""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0}",,0,living
+R0973,query,卫生间排风扇开着吗,,{},bath_fan,0,living
+R0974,query,查看主卧主灯,,{},master_light,0,living
+R0975,compound,小栖，关掉主卧主灯然后开启书房主灯,,"{""master_light"": 0, ""study_light"": 80}",,0,living
+R0976,compound,帮我关掉客厅加湿器然后开启卫生间照明灯,,"{""humidifier"": 0, ""bath_light"": 80}",,0,living
+R0977,switch,帮我开启客厅电视,,"{""tv"": 1}",,0,living
+R0978,switch,帮我把书房净化器关掉,,"{""study_purifier"": 0}",,0,living
+R0979,switch,小栖，客厅窗帘关一下,,"{""curtain"": 0}",,0,living
+R0980,value,小栖，把厨房照明灯调到100%,,"{""kitchen_light"": 100}",,0,living
+R0981,value,小栖，客厅窗帘设为75%,,"{""curtain"": 75}",,0,living
+R0982,compound,打开厨房排风扇，关闭客厅加湿器,,"{""kitchen_fan"": 1, ""humidifier"": 0}",,0,living
+R0983,scope,小栖，关闭主卧所有设备,,"{""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0}",,0,living
+R0984,switch,开启客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0985,query,次卧空调开着吗,,{},guest_ac,0,living
+R0986,switch,帮我启动厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R0987,switch,小栖，把主卧床头灯打开,,"{""master_lamp"": 45}",,0,living
+R0988,compound,关掉主卧加湿器然后开启客厅窗帘,,"{""master_humidifier"": 0, ""curtain"": 100}",,0,living
+R0989,value,主卧空调设为28度,,"{""master_ac"": 28}",,0,living
+R0990,value,帮我主卧空调设为28度,,"{""master_ac"": 28}",,0,living
+R0991,query,小栖，查看书房空调,,{},study_ac,0,living
+R0992,compound,小栖，打开次卧空调，关闭客厅窗帘,,"{""guest_ac"": 26, ""curtain"": 0}",,0,living
+R0993,compound,帮我打开主卧主灯，关闭次卧主灯,,"{""master_light"": 80, ""guest_light"": 0}",,0,living
+R0994,switch,小栖，打开客厅加湿器,,"{""humidifier"": 50}",,0,living
+R0995,switch,停止书房空调,,"{""study_ac"": 0}",,0,living
+R0996,switch,关掉书房净化器,,"{""study_purifier"": 0}",,0,living
+R0997,compound,打开主卧主灯，关闭次卧主灯,,"{""master_light"": 80, ""guest_light"": 0}",,0,living
+R0998,compound,帮我打开书房台灯，关闭客厅主灯,,"{""study_lamp"": 45, ""light"": 0}",,0,living
+R0999,query,查询卫生间照明灯状态,,{},bath_light,0,living
+R1000,switch,关闭主卧空调,,"{""master_ac"": 0}",,0,living
+R1001,compound,打开主卧加湿器，关闭客厅窗帘,,"{""master_humidifier"": 50, ""curtain"": 0}",,0,living
+R1002,switch,小栖，把客厅主灯打开,,"{""light"": 80}",,0,living
+R1003,switch,小栖，停止客厅电视,,"{""tv"": 0}",,0,living
+R1004,compound,帮我关掉次卧空调然后开启卫生间排风扇,,"{""guest_ac"": 0, ""bath_fan"": 1}",,0,living
+R1005,value,小栖，客厅加湿器设为60%,,"{""humidifier"": 60}",,0,living
+R1006,compound,小栖，关掉主卧加湿器然后开启客厅窗帘,,"{""master_humidifier"": 0, ""curtain"": 100}",,0,living
+R1007,value,小栖，把主卧窗帘调到20%,,"{""master_curtain"": 20}",,0,living
+R1008,switch,帮我把客厅主灯关掉,,"{""light"": 0}",,0,living
+R1009,scene,小栖，开始读书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1010,switch,停止书房台灯,,"{""study_lamp"": 0}",,0,living
+R1011,switch,打开书房净化器,,"{""study_purifier"": 1}",,0,living
+R1012,switch,帮我停止主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R1013,query,帮我次卧窗帘开着吗,,{},guest_curtain,0,living
+R1014,query,小栖，查询书房空调状态,,{},study_ac,0,living
+R1015,switch,帮我开启次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1016,compound,帮我打开次卧空调，关闭客厅窗帘,,"{""guest_ac"": 26, ""curtain"": 0}",,0,living
+R1017,indirect,主卧太暗了,,"{""master_light"": 80}",,0,living
+R1018,switch,帮我开启卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R1019,value,小栖，把书房空调调到25度,,"{""study_ac"": 25}",,0,living
+R1020,compound,关掉客厅落地灯然后开启书房空调,,"{""lamp"": 0, ""study_ac"": 26}",,0,living
+R1021,compound,帮我打开次卧空调，关闭书房台灯,,"{""guest_ac"": 26, ""study_lamp"": 0}",,0,living
+R1022,compound,关掉客厅电视然后开启书房台灯,,"{""tv"": 0, ""study_lamp"": 45}",,0,living
+R1023,compound,帮我打开主卧床头灯，关闭卫生间排风扇,,"{""master_lamp"": 45, ""bath_fan"": 0}",,0,living
+R1024,scene,帮我切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1025,switch,帮我关掉书房空调,,"{""study_ac"": 0}",,0,living
+R1026,compound,帮我关掉主卧床头灯然后开启卫生间排风扇,,"{""master_lamp"": 0, ""bath_fan"": 1}",,0,living
+R1027,compound,打开客厅扫地机，关闭主卧主灯,,"{""vacuum"": 1, ""master_light"": 0}",,0,living
+R1028,value,小栖，把厨房照明灯调到20%,,"{""kitchen_light"": 20}",,0,living
+R1029,compound,小栖，打开书房净化器，关闭卫生间排风扇,,"{""study_purifier"": 1, ""bath_fan"": 0}",,0,living
+R1030,switch,小栖，开启次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1031,compound,帮我打开卫生间照明灯，关闭客厅主灯,,"{""bath_light"": 80, ""light"": 0}",,0,living
+R1032,query,帮我次卧主灯开着吗,,{},guest_light,0,living
+R1033,compound,帮我关掉书房空调然后开启客厅扫地机,,"{""study_ac"": 0, ""vacuum"": 1}",,0,living
+R1034,compound,帮我关掉厨房排风扇然后开启客厅加湿器,,"{""kitchen_fan"": 0, ""humidifier"": 50}",,0,living
+R1035,query,查看客厅净化器,,{},purifier,0,living
+R1036,value,小栖，书房主灯设为5%,,"{""study_light"": 5}",,0,living
+R1037,query,帮我客厅净化器开着吗,,{},purifier,0,living
+R1038,compound,小栖，打开主卧空调，关闭厨房排风扇,,"{""master_ac"": 26, ""kitchen_fan"": 0}",,0,living
+R1039,compound,帮我打开客厅音箱，关闭书房净化器,,"{""speaker"": 30, ""study_purifier"": 0}",,0,living
+R1040,query,小栖，客厅电视现在怎么样,,{},tv,0,living
+R1041,compound,小栖，关掉主卧窗帘然后开启书房主灯,,"{""master_curtain"": 0, ""study_light"": 80}",,0,living
+R1042,switch,帮我把客厅净化器打开,,"{""purifier"": 1}",,0,living
+R1043,scene,早上好,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R1044,compound,小栖，关掉客厅空调然后开启次卧窗帘,,"{""ac"": 0, ""guest_curtain"": 100}",,0,living
+R1045,compound,打开书房净化器，关闭客厅窗帘,,"{""study_purifier"": 1, ""curtain"": 0}",,0,living
+R1046,query,查询客厅落地灯状态,,{},lamp,0,living
+R1047,value,小栖，客厅落地灯设为35%,,"{""lamp"": 35}",,0,living
+R1048,guard,关闭厨房的空调,,{},,1,living
+R1049,compound,帮我关掉卫生间照明灯然后开启客厅主灯,,"{""bath_light"": 0, ""light"": 80}",,0,living
+R1050,compound,帮我关掉客厅电视然后开启主卧窗帘,,"{""tv"": 0, ""master_curtain"": 100}",,0,living
+R1051,switch,启动主卧空调,,"{""master_ac"": 26}",,0,living
+R1052,compound,小栖，关掉主卧主灯然后开启次卧主灯,,"{""master_light"": 0, ""guest_light"": 80}",,0,living
+R1053,query,小栖，查询主卧主灯状态,,{},master_light,0,living
+R1054,compound,打开客厅扫地机，关闭书房空调,,"{""vacuum"": 1, ""study_ac"": 0}",,0,living
+R1055,query,查询客厅空调状态,,{},ac,0,living
+R1056,value,帮我把客厅加湿器调到35%,,"{""humidifier"": 35}",,0,living
+R1057,indirect,小栖，主卧有点热,,"{""master_ac"": 24}",,0,living
+R1058,switch,开启次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1059,value,小栖，把卫生间照明灯调到20%,,"{""bath_light"": 20}",,0,living
+R1060,scope,小栖，关闭除次卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1061,query,小栖，查看主卧空调,,{},master_ac,0,living
+R1062,value,小栖，主卧加湿器设为40%,,"{""master_humidifier"": 40}",,0,living
+R1063,query,客厅窗帘开着吗,,{},curtain,0,living
+R1064,switch,关掉主卧空调,,"{""master_ac"": 0}",,0,living
+R1065,switch,小栖，关闭客厅窗帘,,"{""curtain"": 0}",,0,living
+R1066,compound,帮我打开书房主灯，关闭卫生间排风扇,,"{""study_light"": 80, ""bath_fan"": 0}",,0,living
+R1067,query,查看客厅扫地机,,{},vacuum,0,living
+R1068,switch,帮我启动书房净化器,,"{""study_purifier"": 1}",,0,living
+R1069,scene,帮我我想看书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1070,compound,关掉厨房排风扇然后开启客厅音箱,,"{""kitchen_fan"": 0, ""speaker"": 30}",,0,living
+R1071,compound,打开卫生间排风扇，关闭客厅扫地机,,"{""bath_fan"": 1, ""vacuum"": 0}",,0,living
+R1072,query,查询客厅加湿器状态,,{},humidifier,0,living
+R1073,compound,帮我关掉主卧主灯然后开启书房净化器,,"{""master_light"": 0, ""study_purifier"": 1}",,0,living
+R1074,compound,关掉厨房排风扇然后开启卫生间排风扇,,"{""kitchen_fan"": 0, ""bath_fan"": 1}",,0,living
+R1075,value,小栖，把次卧空调调到19度,,"{""guest_ac"": 19}",,0,living
+R1076,scene,帮我开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1077,compound,关掉客厅加湿器然后开启卫生间照明灯,,"{""humidifier"": 0, ""bath_light"": 80}",,0,living
+R1078,compound,小栖，打开客厅净化器，关闭厨房照明灯,,"{""purifier"": 1, ""kitchen_light"": 0}",,0,living
+R1079,switch,小栖，关闭次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R1080,value,帮我把次卧空调调到25度,,"{""guest_ac"": 25}",,0,living
+R1081,switch,小栖，停止厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1082,value,小栖，把主卧床头灯调到50%,,"{""master_lamp"": 50}",,0,living
+R1083,compound,帮我打开客厅电视，关闭主卧窗帘,,"{""tv"": 1, ""master_curtain"": 0}",,0,living
+R1084,query,帮我查询客厅主灯状态,,{},light,0,living
+R1085,scene,切换离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1086,query,主卧加湿器现在怎么样,,{},master_humidifier,0,living
+R1087,scene,小栖，睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R1088,query,帮我查询主卧空调状态,,{},master_ac,0,living
+R1089,query,次卧窗帘现在怎么样,,{},guest_curtain,0,living
+R1090,compound,帮我打开客厅加湿器，关闭书房主灯,,"{""humidifier"": 50, ""study_light"": 0}",,0,living
+R1091,compound,小栖，打开主卧窗帘，关闭卫生间照明灯,,"{""master_curtain"": 100, ""bath_light"": 0}",,0,living
+R1092,switch,次卧窗帘关一下,,"{""guest_curtain"": 0}",,0,living
+R1093,compound,帮我关掉次卧主灯然后开启客厅空调,,"{""guest_light"": 0, ""ac"": 26}",,0,living
+R1094,compound,小栖，打开次卧主灯，关闭书房主灯,,"{""guest_light"": 80, ""study_light"": 0}",,0,living
+R1095,compound,小栖，关掉客厅电视然后开启书房台灯,,"{""tv"": 0, ""study_lamp"": 45}",,0,living
+R1096,switch,帮我开启主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R1097,compound,打开主卧主灯，关闭卫生间照明灯,,"{""master_light"": 80, ""bath_light"": 0}",,0,living
+R1098,switch,小栖，启动主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R1099,query,客厅加湿器开着吗,,{},humidifier,0,living
+R1100,switch,小栖，开启客厅空调,,"{""ac"": 26}",,0,living
+R1101,value,帮我主卧床头灯设为75%,,"{""master_lamp"": 75}",,0,living
+R1102,query,小栖，查看次卧空调,,{},guest_ac,0,living
+R1103,switch,帮我把书房空调关掉,,"{""study_ac"": 0}",,0,living
+R1104,switch,卫生间照明灯开一下,,"{""bath_light"": 80}",,0,living
+R1105,context,帮我灯调到36%,,"{""bath_light"": 36}",,0,bath
+R1106,compound,帮我关掉厨房照明灯然后开启客厅扫地机,,"{""kitchen_light"": 0, ""vacuum"": 1}",,0,living
+R1107,switch,小栖，书房净化器开一下,,"{""study_purifier"": 1}",,0,living
+R1108,compound,帮我关掉主卧主灯然后开启书房主灯,,"{""master_light"": 0, ""study_light"": 80}",,0,living
+R1109,scene,小栖，回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1110,switch,帮我开启主卧主灯,,"{""master_light"": 80}",,0,living
+R1111,scope,关闭除书房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1112,compound,小栖，关掉主卧加湿器然后开启书房台灯,,"{""master_humidifier"": 0, ""study_lamp"": 45}",,0,living
+R1113,guard,帮我主卧窗帘开到110%,,{},,1,living
+R1114,compound,帮我关掉客厅电视然后开启次卧空调,,"{""tv"": 0, ""guest_ac"": 26}",,0,living
+R1115,indirect,帮我书房有点热,,"{""study_ac"": 24}",,0,living
+R1116,compound,帮我关掉书房台灯然后开启客厅净化器,,"{""study_lamp"": 0, ""purifier"": 1}",,0,living
+R1117,query,小栖，次卧空调现在怎么样,,{},guest_ac,0,living
+R1118,value,小栖，次卧空调设为22度,,"{""guest_ac"": 22}",,0,living
+R1119,compound,帮我打开客厅净化器，关闭卫生间排风扇,,"{""purifier"": 1, ""bath_fan"": 0}",,0,living
+R1120,switch,帮我打开主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R1121,compound,打开客厅加湿器，关闭主卧床头灯,,"{""humidifier"": 50, ""master_lamp"": 0}",,0,living
+R1122,switch,帮我关闭书房空调,,"{""study_ac"": 0}",,0,living
+R1123,switch,帮我把书房主灯打开,,"{""study_light"": 80}",,0,living
+R1124,compound,小栖，打开厨房照明灯，关闭客厅空调,,"{""kitchen_light"": 80, ""ac"": 0}",,0,living
+R1125,switch,停止客厅电视,,"{""tv"": 0}",,0,living
+R1126,compound,打开卫生间排风扇，关闭客厅空调,,"{""bath_fan"": 1, ""ac"": 0}",,0,living
+R1127,compound,打开客厅落地灯，关闭书房空调,,"{""lamp"": 45, ""study_ac"": 0}",,0,living
+R1128,compound,小栖，关掉主卧主灯然后开启卫生间照明灯,,"{""master_light"": 0, ""bath_light"": 80}",,0,living
+R1129,compound,小栖，打开客厅电视，关闭主卧窗帘,,"{""tv"": 1, ""master_curtain"": 0}",,0,living
+R1130,compound,小栖，关掉厨房排风扇然后开启客厅加湿器,,"{""kitchen_fan"": 0, ""humidifier"": 50}",,0,living
+R1131,compound,小栖，关掉主卧空调然后开启次卧窗帘,,"{""master_ac"": 0, ""guest_curtain"": 100}",,0,living
+R1132,switch,帮我书房主灯关一下,,"{""study_light"": 0}",,0,living
+R1133,switch,帮我启动主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R1134,query,帮我主卧窗帘开着吗,,{},master_curtain,0,living
+R1135,compound,帮我关掉主卧床头灯然后开启次卧空调,,"{""master_lamp"": 0, ""guest_ac"": 26}",,0,living
+R1136,switch,帮我把客厅扫地机打开,,"{""vacuum"": 1}",,0,living
+R1137,switch,帮我开启主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R1138,compound,关掉客厅扫地机然后开启次卧窗帘,,"{""vacuum"": 0, ""guest_curtain"": 100}",,0,living
+R1139,query,小栖，次卧主灯现在怎么样,,{},guest_light,0,living
+R1140,compound,关掉客厅电视然后开启厨房照明灯,,"{""tv"": 0, ""kitchen_light"": 80}",,0,living
+R1141,compound,打开客厅窗帘，关闭书房主灯,,"{""curtain"": 100, ""study_light"": 0}",,0,living
+R1142,compound,小栖，关掉书房台灯然后开启客厅电视,,"{""study_lamp"": 0, ""tv"": 1}",,0,living
+R1143,compound,帮我关掉客厅窗帘然后开启主卧空调,,"{""curtain"": 0, ""master_ac"": 26}",,0,living
+R1144,query,帮我查询次卧空调状态,,{},guest_ac,0,living
+R1145,switch,厨房照明灯开一下,,"{""kitchen_light"": 80}",,0,living
+R1146,value,帮我主卧床头灯设为35%,,"{""master_lamp"": 35}",,0,living
+R1147,compound,小栖，关掉厨房排风扇然后开启客厅窗帘,,"{""kitchen_fan"": 0, ""curtain"": 100}",,0,living
+R1148,value,帮我书房空调设为22度,,"{""study_ac"": 22}",,0,living
+R1149,switch,把次卧主灯打开,,"{""guest_light"": 80}",,0,living
+R1150,guard,小栖，把次卧空调设为15度,,{},,1,living
+R1151,switch,把客厅落地灯打开,,"{""lamp"": 45}",,0,living
+R1152,switch,帮我开启客厅净化器,,"{""purifier"": 1}",,0,living
+R1153,compound,小栖，打开书房台灯，关闭客厅主灯,,"{""study_lamp"": 45, ""light"": 0}",,0,living
+R1154,compound,小栖，打开书房净化器，关闭客厅窗帘,,"{""study_purifier"": 1, ""curtain"": 0}",,0,living
+R1155,query,书房空调现在怎么样,,{},study_ac,0,living
+R1156,compound,小栖，关掉卫生间照明灯然后开启主卧主灯,,"{""bath_light"": 0, ""master_light"": 80}",,0,living
+R1157,query,帮我查看客厅扫地机,,{},vacuum,0,living
+R1158,switch,小栖，开启卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R1159,switch,小栖，打开次卧主灯,,"{""guest_light"": 80}",,0,living
+R1160,switch,厨房排风扇开一下,,"{""kitchen_fan"": 1}",,0,living
+R1161,switch,小栖，停止卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R1162,switch,启动次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1163,compound,小栖，关掉次卧主灯然后开启卫生间照明灯,,"{""guest_light"": 0, ""bath_light"": 80}",,0,living
+R1164,compound,打开主卧窗帘，关闭书房净化器,,"{""master_curtain"": 100, ""study_purifier"": 0}",,0,living
+R1165,query,小栖，查看主卧主灯,,{},master_light,0,living
+R1166,switch,小栖，把主卧加湿器关掉,,"{""master_humidifier"": 0}",,0,living
+R1167,compound,打开客厅落地灯，关闭次卧窗帘,,"{""lamp"": 45, ""guest_curtain"": 0}",,0,living
+R1168,switch,停止次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R1169,compound,打开主卧床头灯，关闭次卧空调,,"{""master_lamp"": 45, ""guest_ac"": 0}",,0,living
+R1170,compound,帮我关掉主卧空调然后开启厨房排风扇,,"{""master_ac"": 0, ""kitchen_fan"": 1}",,0,living
+R1171,switch,帮我启动书房空调,,"{""study_ac"": 26}",,0,living
+R1172,scene,我想看电影,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1173,switch,关闭主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R1174,query,小栖，主卧床头灯现在怎么样,,{},master_lamp,0,living
+R1175,scene,帮我我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1176,value,小栖，客厅加湿器设为30%,,"{""humidifier"": 30}",,0,living
+R1177,query,书房台灯开着吗,,{},study_lamp,0,living
+R1178,switch,小栖，客厅加湿器关一下,,"{""humidifier"": 0}",,0,living
+R1179,switch,启动客厅窗帘,,"{""curtain"": 100}",,0,living
+R1180,query,书房台灯现在怎么样,,{},study_lamp,0,living
+R1181,compound,关掉客厅主灯然后开启次卧空调,,"{""light"": 0, ""guest_ac"": 26}",,0,living
+R1182,guard,开书房灯，打开次卧净化器,,{},,1,living
+R1183,switch,帮我把次卧窗帘打开,,"{""guest_curtain"": 100}",,0,living
+R1184,scope,关闭书房所有设备,,"{""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0}",,0,living
+R1185,compound,打开主卧窗帘，关闭书房主灯,,"{""master_curtain"": 100, ""study_light"": 0}",,0,living
+R1186,switch,帮我关闭厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1187,value,把客厅加湿器调到70%,,"{""humidifier"": 70}",,0,living
+R1188,switch,小栖，客厅落地灯开一下,,"{""lamp"": 45}",,0,living
+R1189,value,帮我把客厅窗帘调到20%,,"{""curtain"": 20}",,0,living
+R1190,query,客厅加湿器现在怎么样,,{},humidifier,0,living
+R1191,compound,帮我关掉客厅加湿器然后开启书房主灯,,"{""humidifier"": 0, ""study_light"": 80}",,0,living
+R1192,value,帮我次卧空调设为22度,,"{""guest_ac"": 22}",,0,living
+R1193,switch,帮我主卧主灯开一下,,"{""master_light"": 80}",,0,living
+R1194,scope,关闭除主卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1195,switch,关掉客厅窗帘,,"{""curtain"": 0}",,0,living
+R1196,switch,小栖，停止书房净化器,,"{""study_purifier"": 0}",,0,living
+R1197,switch,帮我停止卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R1198,value,小栖，把客厅落地灯调到50%,,"{""lamp"": 50}",,0,living
+R1199,query,小栖，书房台灯开着吗,,{},study_lamp,0,living
+R1200,compound,帮我打开书房净化器，关闭卫生间排风扇,,"{""study_purifier"": 1, ""bath_fan"": 0}",,0,living
+R1201,switch,主卧加湿器关一下,,"{""master_humidifier"": 0}",,0,living
+R1202,query,帮我查询书房台灯状态,,{},study_lamp,0,living
+R1203,query,帮我客厅落地灯现在怎么样,,{},lamp,0,living
+R1204,switch,帮我把书房台灯关掉,,"{""study_lamp"": 0}",,0,living
+R1205,query,小栖，查看厨房照明灯,,{},kitchen_light,0,living
+R1206,compound,小栖，关掉客厅净化器然后开启卫生间排风扇,,"{""purifier"": 0, ""bath_fan"": 1}",,0,living
+R1207,value,客厅主灯设为5%,,"{""light"": 5}",,0,living
+R1208,scene,帮我早上好,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R1209,scene,帮我我回来了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1210,compound,打开客厅音箱，关闭书房主灯,,"{""speaker"": 30, ""study_light"": 0}",,0,living
+R1211,guard,小栖，卫生间排风扇调到30%,,{},,1,living
+R1212,compound,小栖，打开书房主灯，关闭客厅音箱,,"{""study_light"": 80, ""speaker"": 0}",,0,living
+R1213,switch,小栖，客厅净化器关一下,,"{""purifier"": 0}",,0,living
+R1214,query,查询书房主灯状态,,{},study_light,0,living
+R1215,switch,小栖，启动主卧空调,,"{""master_ac"": 26}",,0,living
+R1216,compound,小栖，打开厨房排风扇，关闭卫生间排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 0}",,0,living
+R1217,query,帮我卫生间排风扇现在怎么样,,{},bath_fan,0,living
+R1218,switch,小栖，主卧空调关一下,,"{""master_ac"": 0}",,0,living
+R1219,value,把主卧窗帘调到100%,,"{""master_curtain"": 100}",,0,living
+R1220,indirect,次卧太暗了,,"{""guest_light"": 80}",,0,living
+R1221,compound,帮我关掉主卧窗帘然后开启书房净化器,,"{""master_curtain"": 0, ""study_purifier"": 1}",,0,living
+R1222,query,小栖，卫生间照明灯开着吗,,{},bath_light,0,living
+R1223,switch,小栖，启动卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R1224,indirect,帮我客厅太暗了,,"{""light"": 80}",,0,living
+R1225,switch,小栖，开启主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R1226,switch,小栖，打开客厅电视,,"{""tv"": 1}",,0,living
+R1227,indirect,小栖，次卧有点热,,"{""guest_ac"": 24}",,0,living
+R1228,query,客厅扫地机现在怎么样,,{},vacuum,0,living
+R1229,compound,小栖，关掉书房净化器然后开启客厅音箱,,"{""study_purifier"": 0, ""speaker"": 30}",,0,living
+R1230,query,查看卫生间排风扇,,{},bath_fan,0,living
+R1231,switch,小栖，客厅加湿器开一下,,"{""humidifier"": 50}",,0,living
+R1232,switch,把客厅落地灯关掉,,"{""lamp"": 0}",,0,living
+R1233,guard,开灯，查询厨房排风扇状态,,{},,1,living
+R1234,compound,小栖，打开客厅空调，关闭主卧床头灯,,"{""ac"": 26, ""master_lamp"": 0}",,0,living
+R1235,query,客厅电视现在怎么样,,{},tv,0,living
+R1236,compound,帮我关掉客厅净化器然后开启厨房照明灯,,"{""purifier"": 0, ""kitchen_light"": 80}",,0,living
+R1237,switch,打开次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1238,switch,把书房净化器关掉,,"{""study_purifier"": 0}",,0,living
+R1239,compound,小栖，关掉主卧加湿器然后开启卫生间排风扇,,"{""master_humidifier"": 0, ""bath_fan"": 1}",,0,living
+R1240,compound,帮我打开客厅窗帘，关闭次卧主灯,,"{""curtain"": 100, ""guest_light"": 0}",,0,living
+R1241,compound,帮我关掉书房空调然后开启客厅落地灯,,"{""study_ac"": 0, ""lamp"": 45}",,0,living
+R1242,switch,开启客厅音箱,,"{""speaker"": 30}",,0,living
+R1243,value,帮我次卧窗帘设为5%,,"{""guest_curtain"": 5}",,0,living
+R1244,value,帮我把次卧空调调到30度,,"{""guest_ac"": 30}",,0,living
+R1245,compound,帮我关掉客厅音箱然后开启书房净化器,,"{""speaker"": 0, ""study_purifier"": 1}",,0,living
+R1246,compound,帮我打开客厅空调，关闭主卧床头灯,,"{""ac"": 26, ""master_lamp"": 0}",,0,living
+R1247,value,帮我把次卧窗帘调到100%,,"{""guest_curtain"": 100}",,0,living
+R1248,query,帮我次卧窗帘现在怎么样,,{},guest_curtain,0,living
+R1249,query,小栖，查看客厅扫地机,,{},vacuum,0,living
+R1250,compound,打开客厅音箱，关闭书房净化器,,"{""speaker"": 30, ""study_purifier"": 0}",,0,living
+R1251,compound,打开客厅主灯，关闭主卧窗帘,,"{""light"": 80, ""master_curtain"": 0}",,0,living
+R1252,compound,小栖，打开客厅扫地机，关闭次卧窗帘,,"{""vacuum"": 1, ""guest_curtain"": 0}",,0,living
+R1253,switch,小栖，把主卧窗帘打开,,"{""master_curtain"": 100}",,0,living
+R1254,switch,帮我次卧空调开一下,,"{""guest_ac"": 26}",,0,living
+R1255,compound,小栖，打开厨房排风扇，关闭客厅音箱,,"{""kitchen_fan"": 1, ""speaker"": 0}",,0,living
+R1256,switch,小栖，把厨房照明灯打开,,"{""kitchen_light"": 80}",,0,living
+R1257,switch,小栖，开启客厅主灯,,"{""light"": 80}",,0,living
+R1258,switch,小栖，打开客厅落地灯,,"{""lamp"": 45}",,0,living
+R1259,compound,关掉客厅空调然后开启主卧加湿器,,"{""ac"": 0, ""master_humidifier"": 50}",,0,living
+R1260,switch,小栖，把次卧主灯打开,,"{""guest_light"": 80}",,0,living
+R1261,query,帮我查看客厅落地灯,,{},lamp,0,living
+R1262,switch,小栖，开启客厅净化器,,"{""purifier"": 1}",,0,living
+R1263,switch,开启客厅落地灯,,"{""lamp"": 45}",,0,living
+R1264,compound,帮我关掉客厅空调然后开启书房空调,,"{""ac"": 0, ""study_ac"": 26}",,0,living
+R1265,value,卫生间照明灯设为5%,,"{""bath_light"": 5}",,0,living
+R1266,query,查询客厅音箱状态,,{},speaker,0,living
+R1267,switch,小栖，把客厅音箱关掉,,"{""speaker"": 0}",,0,living
+R1268,query,小栖，客厅窗帘开着吗,,{},curtain,0,living
+R1269,value,次卧空调设为16度,,"{""guest_ac"": 16}",,0,living
+R1270,query,客厅空调现在怎么样,,{},ac,0,living
+R1271,value,次卧主灯设为5%,,"{""guest_light"": 5}",,0,living
+R1272,compound,帮我打开厨房照明灯，关闭客厅扫地机,,"{""kitchen_light"": 80, ""vacuum"": 0}",,0,living
+R1273,switch,小栖，把主卧空调打开,,"{""master_ac"": 26}",,0,living
+R1274,compound,小栖，关掉次卧主灯然后开启客厅空调,,"{""guest_light"": 0, ""ac"": 26}",,0,living
+R1275,compound,小栖，打开客厅扫地机，关闭厨房排风扇,,"{""vacuum"": 1, ""kitchen_fan"": 0}",,0,living
+R1276,value,把书房空调调到30度,,"{""study_ac"": 30}",,0,living
+R1277,value,帮我把主卧空调调到25度,,"{""master_ac"": 25}",,0,living
+R1278,switch,小栖，打开书房空调,,"{""study_ac"": 26}",,0,living
+R1279,switch,帮我关闭卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R1280,compound,打开客厅音箱，关闭次卧主灯,,"{""speaker"": 30, ""guest_light"": 0}",,0,living
+R1281,compound,打开次卧空调，关闭书房台灯,,"{""guest_ac"": 26, ""study_lamp"": 0}",,0,living
+R1282,scope,小栖，查询客厅所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier",0,living
+R1283,scope,关闭卫生间所有设备,,"{""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1284,compound,打开主卧床头灯，关闭书房台灯,,"{""master_lamp"": 45, ""study_lamp"": 0}",,0,living
+R1285,switch,小栖，关掉次卧主灯,,"{""guest_light"": 0}",,0,living
+R1286,compound,小栖，打开客厅窗帘，关闭书房主灯,,"{""curtain"": 100, ""study_light"": 0}",,0,living
+R1287,switch,帮我厨房排风扇开一下,,"{""kitchen_fan"": 1}",,0,living
+R1288,switch,把客厅窗帘打开,,"{""curtain"": 100}",,0,living
+R1289,switch,停止厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1290,query,查询次卧主灯状态,,{},guest_light,0,living
+R1291,compound,小栖，关掉厨房排风扇然后开启客厅音箱,,"{""kitchen_fan"": 0, ""speaker"": 30}",,0,living
+R1292,compound,帮我关掉客厅电视然后开启书房台灯,,"{""tv"": 0, ""study_lamp"": 45}",,0,living
+R1293,switch,帮我客厅空调关一下,,"{""ac"": 0}",,0,living
+R1294,scene,小栖，我想看书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1295,value,小栖，把次卧主灯调到100%,,"{""guest_light"": 100}",,0,living
+R1296,compound,帮我打开客厅空调，关闭主卧加湿器,,"{""ac"": 26, ""master_humidifier"": 0}",,0,living
+R1297,value,小栖，把主卧窗帘调到50%,,"{""master_curtain"": 50}",,0,living
+R1298,query,帮我主卧床头灯开着吗,,{},master_lamp,0,living
+R1299,value,帮我客厅空调设为22度,,"{""ac"": 22}",,0,living
+R1300,compound,小栖，关掉客厅窗帘然后开启主卧空调,,"{""curtain"": 0, ""master_ac"": 26}",,0,living
+R1301,switch,主卧窗帘关一下,,"{""master_curtain"": 0}",,0,living
+R1302,query,帮我查询客厅净化器状态,,{},purifier,0,living
+R1303,switch,把客厅空调关掉,,"{""ac"": 0}",,0,living
+R1304,value,小栖，把客厅落地灯调到100%,,"{""lamp"": 100}",,0,living
+R1305,compound,小栖，主卧和次卧的灯都打开,,"{""master_light"": 80, ""guest_light"": 80}",,0,living
+R1306,compound,小栖，打开厨房和卫生间的排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 1}",,0,living
+R1307,scene,小栖，我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1308,switch,帮我把主卧窗帘打开,,"{""master_curtain"": 100}",,0,living
+R1309,query,查询客厅扫地机状态,,{},vacuum,0,living
+R1310,value,小栖，把次卧主灯调到50%,,"{""guest_light"": 50}",,0,living
+R1311,compound,帮我打开书房空调，关闭客厅落地灯,,"{""study_ac"": 26, ""lamp"": 0}",,0,living
+R1312,query,小栖，查看厨房排风扇,,{},kitchen_fan,0,living
+R1313,switch,把书房主灯关掉,,"{""study_light"": 0}",,0,living
+R1314,switch,帮我关闭次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R1315,switch,小栖，启动书房台灯,,"{""study_lamp"": 45}",,0,living
+R1316,compound,帮我关掉客厅扫地机然后开启次卧窗帘,,"{""vacuum"": 0, ""guest_curtain"": 100}",,0,living
+R1317,scope,帮我关闭除客厅以外的所有灯,,"{""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1318,switch,停止客厅空调,,"{""ac"": 0}",,0,living
+R1319,switch,客厅空调开一下,,"{""ac"": 26}",,0,living
+R1320,switch,客厅扫地机开一下,,"{""vacuum"": 1}",,0,living
+R1321,switch,帮我把客厅电视打开,,"{""tv"": 1}",,0,living
+R1322,value,把书房台灯调到100%,,"{""study_lamp"": 100}",,0,living
+R1323,switch,帮我停止客厅主灯,,"{""light"": 0}",,0,living
+R1324,value,小栖，卫生间照明灯设为75%,,"{""bath_light"": 75}",,0,living
+R1325,switch,小栖，关掉厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1326,query,帮我查看主卧主灯,,{},master_light,0,living
+R1327,compound,关掉客厅音箱然后开启次卧主灯,,"{""speaker"": 0, ""guest_light"": 80}",,0,living
+R1328,compound,打开客厅扫地机，关闭厨房排风扇,,"{""vacuum"": 1, ""kitchen_fan"": 0}",,0,living
+R1329,context,灯调到36%,,"{""bath_light"": 36}",,0,bath
+R1330,query,帮我查看客厅窗帘,,{},curtain,0,living
+R1331,switch,停止客厅扫地机,,"{""vacuum"": 0}",,0,living
+R1332,scene,切换观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1333,query,查看主卧加湿器,,{},master_humidifier,0,living
+R1334,switch,帮我打开次卧空调,,"{""guest_ac"": 26}",,0,living
+R1335,switch,帮我启动卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R1336,query,帮我查看主卧窗帘,,{},master_curtain,0,living
+R1337,query,小栖，客厅音箱现在怎么样,,{},speaker,0,living
+R1338,switch,帮我打开厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R1339,guard,帮我主卧加湿器设为80%,,{},,1,living
+R1340,value,小栖，把主卧加湿器调到70%,,"{""master_humidifier"": 70}",,0,living
+R1341,compound,帮我关掉客厅窗帘然后开启书房主灯,,"{""curtain"": 0, ""study_light"": 80}",,0,living
+R1342,switch,帮我停止客厅加湿器,,"{""humidifier"": 0}",,0,living
+R1343,compound,帮我关掉客厅落地灯然后开启书房空调,,"{""lamp"": 0, ""study_ac"": 26}",,0,living
+R1344,compound,关掉书房主灯然后开启厨房照明灯,,"{""study_light"": 0, ""kitchen_light"": 80}",,0,living
+R1345,compound,帮我关掉客厅音箱然后开启书房主灯,,"{""speaker"": 0, ""study_light"": 80}",,0,living
+R1346,switch,帮我把卫生间照明灯关掉,,"{""bath_light"": 0}",,0,living
+R1347,switch,帮我关掉厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R1348,switch,小栖，打开客厅扫地机,,"{""vacuum"": 1}",,0,living
+R1349,value,小栖，把主卧空调调到30度,,"{""master_ac"": 30}",,0,living
+R1350,compound,小栖，关掉书房台灯然后开启客厅净化器,,"{""study_lamp"": 0, ""purifier"": 1}",,0,living
+R1351,guard,打开阳台灯,,{},,1,living
+R1352,scope,查询书房所有设备状态,,{},"study_light,study_lamp,study_ac,study_purifier",0,living
+R1353,switch,帮我打开主卧空调,,"{""master_ac"": 26}",,0,living
+R1354,switch,小栖，打开主卧主灯,,"{""master_light"": 80}",,0,living
+R1355,scope,查询客厅所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier",0,living
+R1356,indirect,客厅有点热,,"{""ac"": 24}",,0,living
+R1357,switch,把书房净化器打开,,"{""study_purifier"": 1}",,0,living
+R1358,switch,小栖，开启书房台灯,,"{""study_lamp"": 45}",,0,living
+R1359,compound,关掉次卧主灯然后开启书房净化器,,"{""guest_light"": 0, ""study_purifier"": 1}",,0,living
+R1360,query,查询书房净化器状态,,{},study_purifier,0,living
+R1361,switch,客厅加湿器开一下,,"{""humidifier"": 50}",,0,living
+R1362,switch,启动客厅净化器,,"{""purifier"": 1}",,0,living
+R1363,compound,关掉书房台灯然后开启厨房排风扇,,"{""study_lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R1364,value,把客厅音箱调到50%,,"{""speaker"": 50}",,0,living
+R1365,compound,小栖，打开客厅扫地机，关闭书房空调,,"{""vacuum"": 1, ""study_ac"": 0}",,0,living
+R1366,switch,帮我把客厅窗帘关掉,,"{""curtain"": 0}",,0,living
+R1367,query,小栖，客厅主灯开着吗,,{},light,0,living
+R1368,value,小栖，把主卧空调调到19度,,"{""master_ac"": 19}",,0,living
+R1369,value,把主卧窗帘调到50%,,"{""master_curtain"": 50}",,0,living
+R1370,query,小栖，查询次卧窗帘状态,,{},guest_curtain,0,living
+R1371,switch,把主卧窗帘关掉,,"{""master_curtain"": 0}",,0,living
+R1372,switch,把客厅净化器打开,,"{""purifier"": 1}",,0,living
+R1373,switch,关闭次卧主灯,,"{""guest_light"": 0}",,0,living
+R1374,switch,小栖，把卫生间照明灯关掉,,"{""bath_light"": 0}",,0,living
+R1375,compound,帮我打开厨房排风扇，关闭客厅加湿器,,"{""kitchen_fan"": 1, ""humidifier"": 0}",,0,living
+R1376,switch,小栖，把客厅净化器打开,,"{""purifier"": 1}",,0,living
+R1377,switch,帮我把客厅窗帘打开,,"{""curtain"": 100}",,0,living
+R1378,compound,帮我打开客厅落地灯，关闭书房空调,,"{""lamp"": 45, ""study_ac"": 0}",,0,living
+R1379,switch,小栖，关掉主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R1380,switch,小栖，关掉客厅主灯,,"{""light"": 0}",,0,living
+R1381,scope,小栖，关闭除客厅以外的所有灯,,"{""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1382,switch,帮我启动客厅扫地机,,"{""vacuum"": 1}",,0,living
+R1383,switch,小栖，启动次卧空调,,"{""guest_ac"": 26}",,0,living
+R1384,switch,小栖，关掉客厅扫地机,,"{""vacuum"": 0}",,0,living
+R1385,compound,帮我打开客厅加湿器，关闭主卧床头灯,,"{""humidifier"": 50, ""master_lamp"": 0}",,0,living
+R1386,compound,帮我打开客厅净化器，关闭次卧空调,,"{""purifier"": 1, ""guest_ac"": 0}",,0,living
+R1387,switch,主卧主灯关一下,,"{""master_light"": 0}",,0,living
+R1388,query,小栖，查询客厅音箱状态,,{},speaker,0,living
+R1389,value,小栖，主卧窗帘设为5%,,"{""master_curtain"": 5}",,0,living
+R1390,value,把书房台灯调到20%,,"{""study_lamp"": 20}",,0,living
+R1391,value,小栖，把客厅加湿器调到35%,,"{""humidifier"": 35}",,0,living
+R1392,switch,开启书房净化器,,"{""study_purifier"": 1}",,0,living
+R1393,value,帮我把客厅主灯调到100%,,"{""light"": 100}",,0,living
+R1394,compound,打开书房台灯，关闭客厅主灯,,"{""study_lamp"": 45, ""light"": 0}",,0,living
+R1395,guard,打开书房电视,,{},,1,living
+R1396,compound,打开次卧窗帘，关闭客厅电视,,"{""guest_curtain"": 100, ""tv"": 0}",,0,living
+R1397,value,帮我次卧空调设为16度,,"{""guest_ac"": 16}",,0,living
+R1398,value,把次卧主灯调到20%,,"{""guest_light"": 20}",,0,living
+R1399,compound,帮我关掉书房空调然后开启卫生间照明灯,,"{""study_ac"": 0, ""bath_light"": 80}",,0,living
+R1400,switch,帮我打开书房净化器,,"{""study_purifier"": 1}",,0,living
+R1401,value,小栖，把主卧空调调到25度,,"{""master_ac"": 25}",,0,living
+R1402,switch,小栖，打开厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R1403,guard,帮我打开和关闭厨房灯,,{},,1,living
+R1404,switch,帮我关闭客厅净化器,,"{""purifier"": 0}",,0,living
+R1405,value,客厅加湿器设为30%,,"{""humidifier"": 30}",,0,living
+R1406,compound,关掉客厅净化器然后开启卫生间排风扇,,"{""purifier"": 0, ""bath_fan"": 1}",,0,living
+R1407,switch,帮我把次卧空调打开,,"{""guest_ac"": 26}",,0,living
+R1408,compound,帮我关掉书房台灯然后开启客厅主灯,,"{""study_lamp"": 0, ""light"": 80}",,0,living
+R1409,scope,查询所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier,master_light,master_lamp,master_ac,master_curtain,master_humidifier,guest_light,guest_ac,guest_curtain,study_light,study_lamp,study_ac,study_purifier,kitchen_light,kitchen_fan,bath_light,bath_fan",0,living
+R1410,query,查看主卧窗帘,,{},master_curtain,0,living
+R1411,compound,小栖，打开书房空调，关闭客厅扫地机,,"{""study_ac"": 26, ""vacuum"": 0}",,0,living
+R1412,value,帮我次卧空调设为28度,,"{""guest_ac"": 28}",,0,living
+R1413,switch,帮我打开客厅扫地机,,"{""vacuum"": 1}",,0,living
+R1414,value,次卧窗帘设为5%,,"{""guest_curtain"": 5}",,0,living
+R1415,query,查询主卧加湿器状态,,{},master_humidifier,0,living
+R1416,compound,小栖，打开书房空调，关闭客厅落地灯,,"{""study_ac"": 26, ""lamp"": 0}",,0,living
+R1417,switch,把主卧空调关掉,,"{""master_ac"": 0}",,0,living
+R1418,compound,帮我打开客厅电视，关闭厨房照明灯,,"{""tv"": 1, ""kitchen_light"": 0}",,0,living
+R1419,compound,小栖，关掉主卧空调然后开启书房空调,,"{""master_ac"": 0, ""study_ac"": 26}",,0,living
+R1420,switch,小栖，次卧窗帘开一下,,"{""guest_curtain"": 100}",,0,living
+R1421,query,主卧主灯现在怎么样,,{},master_light,0,living
+R1422,switch,小栖，关闭主卧空调,,"{""master_ac"": 0}",,0,living
+R1423,value,客厅窗帘设为35%,,"{""curtain"": 35}",,0,living
+R1424,guard,小栖，主卧窗帘开到110%,,{},,1,living
+R1425,guard,卫生间排风扇调到30%,,{},,1,living
+R1426,switch,帮我客厅主灯关一下,,"{""light"": 0}",,0,living
+R1427,compound,小栖，打开客厅加湿器，关闭主卧床头灯,,"{""humidifier"": 50, ""master_lamp"": 0}",,0,living
+R1428,query,查看次卧窗帘,,{},guest_curtain,0,living
+R1429,compound,小栖，关掉卫生间照明灯然后开启客厅电视,,"{""bath_light"": 0, ""tv"": 1}",,0,living
+R1430,value,把客厅空调调到30度,,"{""ac"": 30}",,0,living
+R1431,value,小栖，主卧主灯设为75%,,"{""master_light"": 75}",,0,living
+R1432,compound,帮我关掉次卧窗帘然后开启书房空调,,"{""guest_curtain"": 0, ""study_ac"": 26}",,0,living
+R1433,compound,打开卫生间排风扇，关闭主卧床头灯,,"{""bath_fan"": 1, ""master_lamp"": 0}",,0,living
+R1434,value,小栖，把主卧加湿器调到55%,,"{""master_humidifier"": 55}",,0,living
+R1435,switch,主卧主灯开一下,,"{""master_light"": 80}",,0,living
+R1436,switch,打开客厅空调,,"{""ac"": 26}",,0,living
+R1437,query,帮我查看次卧主灯,,{},guest_light,0,living
+R1438,compound,帮我打开客厅窗帘，关闭书房净化器,,"{""curtain"": 100, ""study_purifier"": 0}",,0,living
+R1439,switch,小栖，把次卧空调关掉,,"{""guest_ac"": 0}",,0,living
+R1440,switch,停止书房主灯,,"{""study_light"": 0}",,0,living
+R1441,compound,小栖，关掉客厅扫地机然后开启主卧主灯,,"{""vacuum"": 0, ""master_light"": 80}",,0,living
+R1442,switch,小栖，开启厨房照明灯,,"{""kitchen_light"": 80}",,0,living
+R1443,query,帮我客厅窗帘现在怎么样,,{},curtain,0,living
+R1444,switch,小栖，客厅净化器开一下,,"{""purifier"": 1}",,0,living
+R1445,compound,打开次卧空调，关闭客厅窗帘,,"{""guest_ac"": 26, ""curtain"": 0}",,0,living
+R1446,query,帮我书房主灯现在怎么样,,{},study_light,0,living
+R1447,value,书房台灯设为75%,,"{""study_lamp"": 75}",,0,living
+R1448,compound,小栖，关掉客厅空调然后开启主卧加湿器,,"{""ac"": 0, ""master_humidifier"": 50}",,0,living
+R1449,switch,帮我开启客厅音箱,,"{""speaker"": 30}",,0,living
+R1450,switch,小栖，主卧床头灯关一下,,"{""master_lamp"": 0}",,0,living
+R1451,compound,打开主卧主灯，关闭书房主灯,,"{""master_light"": 80, ""study_light"": 0}",,0,living
+R1452,compound,关掉书房净化器然后开启客厅加湿器,,"{""study_purifier"": 0, ""humidifier"": 50}",,0,living
+R1453,switch,开启书房空调,,"{""study_ac"": 26}",,0,living
+R1454,switch,小栖，关掉客厅加湿器,,"{""humidifier"": 0}",,0,living
+R1455,value,帮我把客厅主灯调到50%,,"{""light"": 50}",,0,living
+R1456,switch,帮我卫生间排风扇关一下,,"{""bath_fan"": 0}",,0,living
+R1457,switch,小栖，开启厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R1458,switch,帮我关掉客厅加湿器,,"{""humidifier"": 0}",,0,living
+R1459,switch,小栖，关闭客厅落地灯,,"{""lamp"": 0}",,0,living
+R1460,query,帮我查询卫生间照明灯状态,,{},bath_light,0,living
+R1461,query,帮我查看次卧空调,,{},guest_ac,0,living
+R1462,query,帮我次卧空调开着吗,,{},guest_ac,0,living
+R1463,switch,帮我客厅落地灯关一下,,"{""lamp"": 0}",,0,living
+R1464,value,小栖，把主卧主灯调到50%,,"{""master_light"": 50}",,0,living
+R1465,query,小栖，查看客厅净化器,,{},purifier,0,living
+R1466,value,帮我把书房主灯调到100%,,"{""study_light"": 100}",,0,living
+R1467,compound,关掉书房净化器然后开启卫生间排风扇,,"{""study_purifier"": 0, ""bath_fan"": 1}",,0,living
+R1468,value,小栖，客厅音箱设为5%,,"{""speaker"": 5}",,0,living
+R1469,value,小栖，把书房台灯调到50%,,"{""study_lamp"": 50}",,0,living
+R1470,compound,打开客厅窗帘，关闭次卧主灯,,"{""curtain"": 100, ""guest_light"": 0}",,0,living
+R1471,context,帮我灯调到34%,,"{""study_light"": 34}",,0,study
+R1472,query,书房净化器现在怎么样,,{},study_purifier,0,living
+R1473,switch,把客厅电视打开,,"{""tv"": 1}",,0,living
+R1474,switch,小栖，把卫生间排风扇打开,,"{""bath_fan"": 1}",,0,living
+R1475,switch,小栖，关掉书房空调,,"{""study_ac"": 0}",,0,living
+R1476,compound,小栖，关掉卫生间照明灯然后开启客厅净化器,,"{""bath_light"": 0, ""purifier"": 1}",,0,living
+R1477,query,小栖，客厅主灯现在怎么样,,{},light,0,living
+R1478,compound,小栖，关掉厨房照明灯然后开启客厅扫地机,,"{""kitchen_light"": 0, ""vacuum"": 1}",,0,living
+R1479,value,小栖，书房空调设为16度,,"{""study_ac"": 16}",,0,living
+R1480,compound,关掉客厅主灯然后开启主卧主灯,,"{""light"": 0, ""master_light"": 80}",,0,living
+R1481,compound,帮我关掉客厅主灯然后开启书房台灯,,"{""light"": 0, ""study_lamp"": 45}",,0,living
+R1482,value,小栖，次卧窗帘设为5%,,"{""guest_curtain"": 5}",,0,living
+R1483,compound,打开卫生间照明灯，关闭客厅电视,,"{""bath_light"": 80, ""tv"": 0}",,0,living
+R1484,query,小栖，次卧窗帘现在怎么样,,{},guest_curtain,0,living
+R1485,value,把客厅音箱调到100%,,"{""speaker"": 100}",,0,living
+R1486,compound,小栖，打开厨房照明灯，关闭客厅扫地机,,"{""kitchen_light"": 80, ""vacuum"": 0}",,0,living
+R1487,switch,帮我把客厅空调关掉,,"{""ac"": 0}",,0,living
+R1488,compound,打开主卧加湿器，关闭厨房照明灯,,"{""master_humidifier"": 50, ""kitchen_light"": 0}",,0,living
+R1489,query,客厅主灯现在怎么样,,{},light,0,living
+R1490,switch,帮我打开厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R1491,switch,把卫生间排风扇关掉,,"{""bath_fan"": 0}",,0,living
+R1492,query,查询客厅净化器状态,,{},purifier,0,living
+R1493,compound,小栖，关掉主卧床头灯然后开启厨房照明灯,,"{""master_lamp"": 0, ""kitchen_light"": 80}",,0,living
+R1494,switch,小栖，关闭客厅扫地机,,"{""vacuum"": 0}",,0,living
+R1495,value,书房台灯设为5%,,"{""study_lamp"": 5}",,0,living
+R1496,compound,帮我打开客厅加湿器，关闭卫生间照明灯,,"{""humidifier"": 50, ""bath_light"": 0}",,0,living
+R1497,indirect,书房有点热,,"{""study_ac"": 24}",,0,living
+R1498,scene,帮我观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1499,query,帮我查询客厅音箱状态,,{},speaker,0,living
+R1500,value,帮我把客厅加湿器调到55%,,"{""humidifier"": 55}",,0,living
+R1501,compound,帮我关掉书房净化器然后开启客厅加湿器,,"{""study_purifier"": 0, ""humidifier"": 50}",,0,living
+R1502,compound,帮我关掉客厅净化器然后开启次卧空调,,"{""purifier"": 0, ""guest_ac"": 26}",,0,living
+R1503,switch,帮我把厨房排风扇打开,,"{""kitchen_fan"": 1}",,0,living
+R1504,scene,小栖，切换睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R1505,compound,关掉主卧空调然后开启厨房排风扇,,"{""master_ac"": 0, ""kitchen_fan"": 1}",,0,living
+R1506,switch,帮我客厅电视关一下,,"{""tv"": 0}",,0,living
+R1507,guard,小栖，打开主卧落地灯,,{},,1,living
+R1508,switch,小栖，次卧窗帘关一下,,"{""guest_curtain"": 0}",,0,living
+R1509,switch,开启客厅窗帘,,"{""curtain"": 100}",,0,living
+R1510,value,小栖，书房台灯设为75%,,"{""study_lamp"": 75}",,0,living
+R1511,compound,帮我打开次卧窗帘，关闭厨房排风扇,,"{""guest_curtain"": 100, ""kitchen_fan"": 0}",,0,living
+R1512,query,次卧主灯开着吗,,{},guest_light,0,living
+R1513,switch,把次卧空调打开,,"{""guest_ac"": 26}",,0,living
+R1514,switch,小栖，关掉主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R1515,value,帮我客厅主灯设为75%,,"{""light"": 75}",,0,living
+R1516,indirect,帮我书房太暗了,,"{""study_light"": 80}",,0,living
+R1517,compound,小栖，打开次卧空调，关闭厨房照明灯,,"{""guest_ac"": 26, ""kitchen_light"": 0}",,0,living
+R1518,compound,小栖，打开厨房排风扇，关闭客厅窗帘,,"{""kitchen_fan"": 1, ""curtain"": 0}",,0,living
+R1519,switch,开启主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R1520,switch,小栖，关掉客厅落地灯,,"{""lamp"": 0}",,0,living
+R1521,switch,帮我书房台灯关一下,,"{""study_lamp"": 0}",,0,living
+R1522,value,主卧床头灯设为5%,,"{""master_lamp"": 5}",,0,living
+R1523,switch,帮我关闭书房主灯,,"{""study_light"": 0}",,0,living
+R1524,compound,帮我打开次卧窗帘，关闭客厅电视,,"{""guest_curtain"": 100, ""tv"": 0}",,0,living
+R1525,compound,帮我关掉客厅加湿器然后开启书房净化器,,"{""humidifier"": 0, ""study_purifier"": 1}",,0,living
+R1526,switch,帮我主卧床头灯开一下,,"{""master_lamp"": 45}",,0,living
+R1527,value,小栖，把客厅主灯调到100%,,"{""light"": 100}",,0,living
+R1528,scope,关闭除次卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1529,switch,帮我把主卧空调关掉,,"{""master_ac"": 0}",,0,living
+R1530,switch,把客厅扫地机打开,,"{""vacuum"": 1}",,0,living
+R1531,scene,切换睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R1532,value,把主卧窗帘调到20%,,"{""master_curtain"": 20}",,0,living
+R1533,value,帮我客厅音箱设为35%,,"{""speaker"": 35}",,0,living
+R1534,switch,小栖，停止次卧空调,,"{""guest_ac"": 0}",,0,living
+R1535,compound,小栖，打开主卧加湿器，关闭客厅窗帘,,"{""master_humidifier"": 50, ""curtain"": 0}",,0,living
+R1536,value,帮我把书房台灯调到20%,,"{""study_lamp"": 20}",,0,living
+R1537,compound,打开书房台灯，关闭客厅电视,,"{""study_lamp"": 45, ""tv"": 0}",,0,living
+R1538,switch,小栖，停止厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R1539,scene,小栖，切换回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1540,switch,启动主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R1541,compound,小栖，关掉客厅扫地机然后开启厨房排风扇,,"{""vacuum"": 0, ""kitchen_fan"": 1}",,0,living
+R1542,switch,关掉主卧主灯,,"{""master_light"": 0}",,0,living
+R1543,switch,启动客厅主灯,,"{""light"": 80}",,0,living
+R1544,compound,帮我打开卫生间排风扇，关闭客厅落地灯,,"{""bath_fan"": 1, ""lamp"": 0}",,0,living
+R1545,scope,帮我关闭厨房所有设备,,"{""kitchen_light"": 0, ""kitchen_fan"": 0}",,0,living
+R1546,value,把次卧主灯调到100%,,"{""guest_light"": 100}",,0,living
+R1547,query,帮我客厅主灯现在怎么样,,{},light,0,living
+R1548,value,小栖，书房主灯设为35%,,"{""study_light"": 35}",,0,living
+R1549,compound,小栖，打开卫生间排风扇，关闭客厅落地灯,,"{""bath_fan"": 1, ""lamp"": 0}",,0,living
+R1550,switch,小栖，主卧床头灯开一下,,"{""master_lamp"": 45}",,0,living
+R1551,compound,小栖，打开主卧床头灯，关闭厨房照明灯,,"{""master_lamp"": 45, ""kitchen_light"": 0}",,0,living
+R1552,switch,把客厅音箱关掉,,"{""speaker"": 0}",,0,living
+R1553,value,帮我客厅空调设为16度,,"{""ac"": 16}",,0,living
+R1554,compound,小栖，关掉主卧床头灯然后开启次卧空调,,"{""master_lamp"": 0, ""guest_ac"": 26}",,0,living
+R1555,switch,打开主卧窗帘,,"{""master_curtain"": 100}",,0,living
+R1556,compound,帮我打开主卧加湿器，关闭卫生间排风扇,,"{""master_humidifier"": 50, ""bath_fan"": 0}",,0,living
+R1557,value,小栖，把客厅加湿器调到70%,,"{""humidifier"": 70}",,0,living
+R1558,value,主卧床头灯设为35%,,"{""master_lamp"": 35}",,0,living
+R1559,compound,关掉主卧床头灯然后开启次卧空调,,"{""master_lamp"": 0, ""guest_ac"": 26}",,0,living
+R1560,indirect,帮我主卧太暗了,,"{""master_light"": 80}",,0,living
+R1561,query,查看客厅音箱,,{},speaker,0,living
+R1562,compound,打开书房主灯，关闭客厅窗帘,,"{""study_light"": 80, ""curtain"": 0}",,0,living
+R1563,compound,打开客厅电视，关闭厨房照明灯,,"{""tv"": 1, ""kitchen_light"": 0}",,0,living
+R1564,value,小栖，把书房主灯调到20%,,"{""study_light"": 20}",,0,living
+R1565,scope,小栖，关闭厨房所有设备,,"{""kitchen_light"": 0, ""kitchen_fan"": 0}",,0,living
+R1566,compound,小栖，关掉客厅音箱然后开启书房主灯,,"{""speaker"": 0, ""study_light"": 80}",,0,living
+R1567,compound,小栖，打开客厅电视，关闭书房台灯,,"{""tv"": 1, ""study_lamp"": 0}",,0,living
+R1568,scene,小栖，离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1569,compound,关掉客厅空调然后开启书房空调,,"{""ac"": 0, ""study_ac"": 26}",,0,living
+R1570,compound,小栖，打开主卧加湿器，关闭厨房照明灯,,"{""master_humidifier"": 50, ""kitchen_light"": 0}",,0,living
+R1571,query,查看客厅加湿器,,{},humidifier,0,living
+R1572,compound,关掉客厅加湿器然后开启书房净化器,,"{""humidifier"": 0, ""study_purifier"": 1}",,0,living
+R1573,switch,帮我开启客厅扫地机,,"{""vacuum"": 1}",,0,living
+R1574,compound,打开客厅音箱，关闭卫生间照明灯,,"{""speaker"": 30, ""bath_light"": 0}",,0,living
+R1575,scene,小栖，切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1576,switch,开启书房台灯,,"{""study_lamp"": 45}",,0,living
+R1577,compound,小栖，打开客厅空调，关闭次卧窗帘,,"{""ac"": 26, ""guest_curtain"": 0}",,0,living
+R1578,query,查询主卧空调状态,,{},master_ac,0,living
+R1579,switch,帮我客厅扫地机开一下,,"{""vacuum"": 1}",,0,living
+R1580,switch,开启客厅净化器,,"{""purifier"": 1}",,0,living
+R1581,compound,小栖，关掉次卧空调然后开启卫生间排风扇,,"{""guest_ac"": 0, ""bath_fan"": 1}",,0,living
+R1582,query,小栖，查看主卧窗帘,,{},master_curtain,0,living
+R1583,switch,小栖，停止主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R1584,switch,小栖，书房空调关一下,,"{""study_ac"": 0}",,0,living
+R1585,switch,关闭客厅扫地机,,"{""vacuum"": 0}",,0,living
+R1586,switch,关闭次卧窗帘,,"{""guest_curtain"": 0}",,0,living
+R1587,switch,小栖，关掉客厅净化器,,"{""purifier"": 0}",,0,living
+R1588,compound,帮我关掉卫生间照明灯然后开启主卧主灯,,"{""bath_light"": 0, ""master_light"": 80}",,0,living
+R1589,compound,小栖，打开客厅净化器，关闭次卧空调,,"{""purifier"": 1, ""guest_ac"": 0}",,0,living
+R1590,value,把主卧空调调到25度,,"{""master_ac"": 25}",,0,living
+R1591,switch,关掉主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R1592,compound,小栖，关掉书房台灯然后开启厨房排风扇,,"{""study_lamp"": 0, ""kitchen_fan"": 1}",,0,living
+R1593,switch,帮我把客厅落地灯打开,,"{""lamp"": 45}",,0,living
+R1594,value,帮我主卧空调设为16度,,"{""master_ac"": 16}",,0,living
+R1595,compound,小栖，打开书房净化器，关闭客厅音箱,,"{""study_purifier"": 1, ""speaker"": 0}",,0,living
+R1596,switch,开启主卧空调,,"{""master_ac"": 26}",,0,living
+R1597,compound,帮我打开主卧窗帘，关闭客厅空调,,"{""master_curtain"": 100, ""ac"": 0}",,0,living
+R1598,switch,停止厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R1599,value,次卧空调设为22度,,"{""guest_ac"": 22}",,0,living
+R1600,query,查看主卧空调,,{},master_ac,0,living
+R1601,switch,帮我开启书房空调,,"{""study_ac"": 26}",,0,living
+R1602,query,帮我查询客厅加湿器状态,,{},humidifier,0,living
+R1603,switch,帮我启动次卧空调,,"{""guest_ac"": 26}",,0,living
+R1604,switch,帮我把次卧主灯关掉,,"{""guest_light"": 0}",,0,living
+R1605,compound,关掉卫生间排风扇然后开启客厅空调,,"{""bath_fan"": 0, ""ac"": 26}",,0,living
+R1606,value,小栖，卫生间照明灯设为35%,,"{""bath_light"": 35}",,0,living
+R1607,compound,小栖，关掉书房空调然后开启客厅空调,,"{""study_ac"": 0, ""ac"": 26}",,0,living
+R1608,switch,把客厅电视关掉,,"{""tv"": 0}",,0,living
+R1609,compound,帮我关掉主卧空调然后开启次卧窗帘,,"{""master_ac"": 0, ""guest_curtain"": 100}",,0,living
+R1610,scope,帮我关闭除卫生间以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0}",,0,living
+R1611,switch,客厅净化器关一下,,"{""purifier"": 0}",,0,living
+R1612,switch,帮我关掉次卧主灯,,"{""guest_light"": 0}",,0,living
+R1613,compound,关掉卫生间排风扇然后开启客厅落地灯,,"{""bath_fan"": 0, ""lamp"": 45}",,0,living
+R1614,compound,关掉主卧空调然后开启客厅主灯,,"{""master_ac"": 0, ""light"": 80}",,0,living
+R1615,switch,帮我把主卧加湿器关掉,,"{""master_humidifier"": 0}",,0,living
+R1616,value,把书房主灯调到50%,,"{""study_light"": 50}",,0,living
+R1617,value,客厅落地灯设为5%,,"{""lamp"": 5}",,0,living
+R1618,value,帮我把客厅音箱调到20%,,"{""speaker"": 20}",,0,living
+R1619,indirect,客厅太暗了,,"{""light"": 80}",,0,living
+R1620,value,帮我把书房空调调到25度,,"{""study_ac"": 25}",,0,living
+R1621,value,小栖，客厅窗帘设为35%,,"{""curtain"": 35}",,0,living
+R1622,query,小栖，书房空调开着吗,,{},study_ac,0,living
+R1623,compound,帮我打开书房台灯，关闭客厅净化器,,"{""study_lamp"": 45, ""purifier"": 0}",,0,living
+R1624,switch,小栖，客厅主灯开一下,,"{""light"": 80}",,0,living
+R1625,guard,关闭厨房灯，打开厨房灯,,{},,1,living
+R1626,value,小栖，把次卧窗帘调到50%,,"{""guest_curtain"": 50}",,0,living
+R1627,compound,小栖，打开客厅电视，关闭次卧空调,,"{""tv"": 1, ""guest_ac"": 0}",,0,living
+R1628,switch,帮我启动客厅净化器,,"{""purifier"": 1}",,0,living
+R1629,scene,开始读书,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1630,value,帮我把主卧窗帘调到100%,,"{""master_curtain"": 100}",,0,living
+R1631,switch,打开主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R1632,scope,关闭客厅所有设备,,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1633,scope,关闭除客厅以外的所有灯,,"{""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1634,compound,小栖，打开客厅落地灯，关闭厨房排风扇,,"{""lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R1635,value,小栖，次卧主灯设为75%,,"{""guest_light"": 75}",,0,living
+R1636,compound,小栖，关掉次卧空调然后开启客厅窗帘,,"{""guest_ac"": 0, ""curtain"": 100}",,0,living
+R1637,compound,小栖，打开主卧床头灯，关闭次卧空调,,"{""master_lamp"": 45, ""guest_ac"": 0}",,0,living
+R1638,compound,小栖，打开主卧空调，关闭次卧窗帘,,"{""master_ac"": 26, ""guest_curtain"": 0}",,0,living
+R1639,compound,小栖，关掉客厅空调然后开启主卧床头灯,,"{""ac"": 0, ""master_lamp"": 45}",,0,living
+R1640,query,帮我查询书房空调状态,,{},study_ac,0,living
+R1641,value,把次卧空调调到19度,,"{""guest_ac"": 19}",,0,living
+R1642,switch,帮我关掉主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R1643,switch,关闭客厅净化器,,"{""purifier"": 0}",,0,living
+R1644,switch,帮我客厅空调开一下,,"{""ac"": 26}",,0,living
+R1645,switch,把厨房排风扇关掉,,"{""kitchen_fan"": 0}",,0,living
+R1646,compound,帮我打开客厅电视，关闭次卧空调,,"{""tv"": 1, ""guest_ac"": 0}",,0,living
+R1647,switch,小栖，开启客厅音箱,,"{""speaker"": 30}",,0,living
+R1648,value,帮我把客厅音箱调到100%,,"{""speaker"": 100}",,0,living
+R1649,switch,小栖，关闭客厅加湿器,,"{""humidifier"": 0}",,0,living
+R1650,switch,开启书房主灯,,"{""study_light"": 80}",,0,living
+R1651,query,小栖，查询卫生间排风扇状态,,{},bath_fan,0,living
+R1652,compound,小栖，打开书房台灯，关闭客厅净化器,,"{""study_lamp"": 45, ""purifier"": 0}",,0,living
+R1653,scope,帮我关闭次卧所有设备,,"{""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0}",,0,living
+R1654,compound,小栖，打开客厅加湿器，关闭书房净化器,,"{""humidifier"": 50, ""study_purifier"": 0}",,0,living
+R1655,switch,帮我把卫生间排风扇关掉,,"{""bath_fan"": 0}",,0,living
+R1656,switch,把次卧窗帘打开,,"{""guest_curtain"": 100}",,0,living
+R1657,compound,关掉次卧窗帘然后开启厨房排风扇,,"{""guest_curtain"": 0, ""kitchen_fan"": 1}",,0,living
+R1658,switch,小栖，关闭主卧加湿器,,"{""master_humidifier"": 0}",,0,living
+R1659,switch,小栖，停止客厅扫地机,,"{""vacuum"": 0}",,0,living
+R1660,switch,小栖，开启客厅窗帘,,"{""curtain"": 100}",,0,living
+R1661,value,小栖，把次卧窗帘调到100%,,"{""guest_curtain"": 100}",,0,living
+R1662,switch,小栖，停止客厅落地灯,,"{""lamp"": 0}",,0,living
+R1663,value,帮我书房台灯设为35%,,"{""study_lamp"": 35}",,0,living
+R1664,compound,小栖，关掉卫生间排风扇然后开启客厅空调,,"{""bath_fan"": 0, ""ac"": 26}",,0,living
+R1665,compound,小栖，关掉书房空调然后开启客厅扫地机,,"{""study_ac"": 0, ""vacuum"": 1}",,0,living
+R1666,switch,关闭主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R1667,switch,小栖，把主卧加湿器打开,,"{""master_humidifier"": 50}",,0,living
+R1668,context,帮我灯调到32%,,"{""master_light"": 32}",,0,master
+R1669,switch,书房主灯开一下,,"{""study_light"": 80}",,0,living
+R1670,query,小栖，主卧空调开着吗,,{},master_ac,0,living
+R1671,switch,开启卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R1672,guard,推荐一部电影,,{},,1,living
+R1673,query,小栖，客厅加湿器现在怎么样,,{},humidifier,0,living
+R1674,value,小栖，次卧窗帘设为35%,,"{""guest_curtain"": 35}",,0,living
+R1675,query,查看次卧空调,,{},guest_ac,0,living
+R1676,compound,小栖，关掉次卧主灯然后开启书房主灯,,"{""guest_light"": 0, ""study_light"": 80}",,0,living
+R1677,compound,帮我打开书房空调，关闭客厅空调,,"{""study_ac"": 26, ""ac"": 0}",,0,living
+R1678,compound,关掉厨房排风扇然后开启客厅窗帘,,"{""kitchen_fan"": 0, ""curtain"": 100}",,0,living
+R1679,compound,打开厨房排风扇，关闭卫生间排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 0}",,0,living
+R1680,query,小栖，客厅扫地机开着吗,,{},vacuum,0,living
+R1681,switch,帮我开启客厅加湿器,,"{""humidifier"": 50}",,0,living
+R1682,switch,打开客厅主灯,,"{""light"": 80}",,0,living
+R1683,switch,打开次卧主灯,,"{""guest_light"": 80}",,0,living
+R1684,value,把主卧床头灯调到20%,,"{""master_lamp"": 20}",,0,living
+R1685,compound,帮我关掉客厅扫地机然后开启主卧主灯,,"{""vacuum"": 0, ""master_light"": 80}",,0,living
+R1686,value,帮我次卧主灯设为5%,,"{""guest_light"": 5}",,0,living
+R1687,value,次卧空调设为28度,,"{""guest_ac"": 28}",,0,living
+R1688,guard,如果天黑就打开次卧主灯,,{},,1,living
+R1689,compound,小栖，打开书房台灯，关闭客厅电视,,"{""study_lamp"": 45, ""tv"": 0}",,0,living
+R1690,switch,帮我启动书房主灯,,"{""study_light"": 80}",,0,living
+R1691,scope,帮我查询主卧所有设备状态,,{},"master_light,master_lamp,master_ac,master_curtain,master_humidifier",0,living
+R1692,compound,小栖，关掉次卧窗帘然后开启厨房排风扇,,"{""guest_curtain"": 0, ""kitchen_fan"": 1}",,0,living
+R1693,compound,关掉主卧床头灯然后开启厨房照明灯,,"{""master_lamp"": 0, ""kitchen_light"": 80}",,0,living
+R1694,compound,小栖，打开客厅落地灯，关闭书房空调,,"{""lamp"": 45, ""study_ac"": 0}",,0,living
+R1695,scene,小栖，我要睡觉了,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R1696,context,灯调到34%,,"{""study_light"": 34}",,0,study
+R1697,compound,小栖，关掉客厅扫地机然后开启书房空调,,"{""vacuum"": 0, ""study_ac"": 26}",,0,living
+R1698,value,小栖，把书房主灯调到50%,,"{""study_light"": 50}",,0,living
+R1699,query,小栖，查看主卧床头灯,,{},master_lamp,0,living
+R1700,value,小栖，客厅加湿器设为40%,,"{""humidifier"": 40}",,0,living
+R1701,value,小栖，主卧床头灯设为35%,,"{""master_lamp"": 35}",,0,living
+R1702,query,厨房排风扇现在怎么样,,{},kitchen_fan,0,living
+R1703,switch,关闭客厅加湿器,,"{""humidifier"": 0}",,0,living
+R1704,switch,打开主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R1705,compound,关掉客厅扫地机然后开启主卧主灯,,"{""vacuum"": 0, ""master_light"": 80}",,0,living
+R1706,switch,帮我关闭书房台灯,,"{""study_lamp"": 0}",,0,living
+R1707,switch,开启客厅电视,,"{""tv"": 1}",,0,living
+R1708,value,帮我把卫生间照明灯调到20%,,"{""bath_light"": 20}",,0,living
+R1709,value,小栖，厨房照明灯设为5%,,"{""kitchen_light"": 5}",,0,living
+R1710,scene,小栖，我回来了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1711,scene,帮我切换回家模式,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1712,compound,帮我关掉次卧窗帘然后开启厨房排风扇,,"{""guest_curtain"": 0, ""kitchen_fan"": 1}",,0,living
+R1713,value,小栖，把客厅空调调到30度,,"{""ac"": 30}",,0,living
+R1714,switch,帮我启动主卧空调,,"{""master_ac"": 26}",,0,living
+R1715,value,帮我主卧主灯设为5%,,"{""master_light"": 5}",,0,living
+R1716,scope,小栖，关闭除卫生间以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0}",,0,living
+R1717,compound,小栖，关掉次卧窗帘然后开启客厅电视,,"{""guest_curtain"": 0, ""tv"": 1}",,0,living
+R1718,value,把书房台灯调到50%,,"{""study_lamp"": 50}",,0,living
+R1719,compound,帮我打开书房台灯，关闭厨房排风扇,,"{""study_lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R1720,switch,关闭书房台灯,,"{""study_lamp"": 0}",,0,living
+R1721,query,小栖，查询书房主灯状态,,{},study_light,0,living
+R1722,compound,帮我关掉主卧加湿器然后开启书房台灯,,"{""master_humidifier"": 0, ""study_lamp"": 45}",,0,living
+R1723,switch,帮我书房净化器关一下,,"{""study_purifier"": 0}",,0,living
+R1724,switch,小栖，主卧加湿器关一下,,"{""master_humidifier"": 0}",,0,living
+R1725,switch,开启客厅主灯,,"{""light"": 80}",,0,living
+R1726,value,帮我厨房照明灯设为5%,,"{""kitchen_light"": 5}",,0,living
+R1727,scope,帮我关闭卫生间所有设备,,"{""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1728,switch,把卫生间照明灯关掉,,"{""bath_light"": 0}",,0,living
+R1729,query,小栖，客厅净化器开着吗,,{},purifier,0,living
+R1730,compound,小栖，关掉客厅落地灯然后开启次卧窗帘,,"{""lamp"": 0, ""guest_curtain"": 100}",,0,living
+R1731,value,帮我把次卧主灯调到100%,,"{""guest_light"": 100}",,0,living
+R1732,switch,小栖，打开主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R1733,value,小栖，厨房照明灯设为75%,,"{""kitchen_light"": 75}",,0,living
+R1734,switch,主卧加湿器开一下,,"{""master_humidifier"": 50}",,0,living
+R1735,query,小栖，次卧空调开着吗,,{},guest_ac,0,living
+R1736,switch,小栖，把主卧空调关掉,,"{""master_ac"": 0}",,0,living
+R1737,compound,小栖，关掉卫生间排风扇然后开启客厅落地灯,,"{""bath_fan"": 0, ""lamp"": 45}",,0,living
+R1738,compound,小栖，打开书房空调，关闭客厅空调,,"{""study_ac"": 26, ""ac"": 0}",,0,living
+R1739,query,帮我书房台灯开着吗,,{},study_lamp,0,living
+R1740,switch,小栖，开启主卧主灯,,"{""master_light"": 80}",,0,living
+R1741,switch,帮我关掉主卧空调,,"{""master_ac"": 0}",,0,living
+R1742,switch,关闭次卧空调,,"{""guest_ac"": 0}",,0,living
+R1743,value,客厅窗帘设为75%,,"{""curtain"": 75}",,0,living
+R1744,compound,打开客厅主灯，关闭书房台灯,,"{""light"": 80, ""study_lamp"": 0}",,0,living
+R1745,scope,帮我查询卫生间所有设备状态,,{},"bath_light,bath_fan",0,living
+R1746,compound,帮我打开次卧主灯，关闭书房净化器,,"{""guest_light"": 80, ""study_purifier"": 0}",,0,living
+R1747,value,小栖，把客厅落地灯调到20%,,"{""lamp"": 20}",,0,living
+R1748,switch,帮我启动卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R1749,query,小栖，卫生间照明灯现在怎么样,,{},bath_light,0,living
+R1750,value,小栖，客厅主灯设为75%,,"{""light"": 75}",,0,living
+R1751,compound,打开客厅加湿器，关闭书房主灯,,"{""humidifier"": 50, ""study_light"": 0}",,0,living
+R1752,scope,关闭厨房所有设备,,"{""kitchen_light"": 0, ""kitchen_fan"": 0}",,0,living
+R1753,query,小栖，厨房照明灯开着吗,,{},kitchen_light,0,living
+R1754,switch,小栖，关闭书房主灯,,"{""study_light"": 0}",,0,living
+R1755,query,小栖，查询主卧床头灯状态,,{},master_lamp,0,living
+R1756,switch,小栖，开启主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R1757,switch,小栖，把次卧窗帘关掉,,"{""guest_curtain"": 0}",,0,living
+R1758,switch,小栖，关闭主卧主灯,,"{""master_light"": 0}",,0,living
+R1759,scene,切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1760,query,小栖，书房空调现在怎么样,,{},study_ac,0,living
+R1761,value,帮我把客厅空调调到30度,,"{""ac"": 30}",,0,living
+R1762,scope,帮我关闭除厨房以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""bath_light"": 0}",,0,living
+R1763,value,客厅加湿器设为60%,,"{""humidifier"": 60}",,0,living
+R1764,query,查询主卧床头灯状态,,{},master_lamp,0,living
+R1765,compound,小栖，关掉客厅落地灯然后开启书房空调,,"{""lamp"": 0, ""study_ac"": 26}",,0,living
+R1766,compound,帮我打开次卧窗帘，关闭书房空调,,"{""guest_curtain"": 100, ""study_ac"": 0}",,0,living
+R1767,value,客厅主灯设为35%,,"{""light"": 35}",,0,living
+R1768,scene,小栖，早上好,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R1769,compound,帮我关掉客厅音箱然后开启次卧主灯,,"{""speaker"": 0, ""guest_light"": 80}",,0,living
+R1770,switch,小栖，打开书房净化器,,"{""study_purifier"": 1}",,0,living
+R1771,compound,打开书房净化器，关闭客厅音箱,,"{""study_purifier"": 1, ""speaker"": 0}",,0,living
+R1772,switch,帮我把客厅加湿器打开,,"{""humidifier"": 50}",,0,living
+R1773,switch,小栖，启动主卧主灯,,"{""master_light"": 80}",,0,living
+R1774,compound,主卧和次卧的灯都打开,,"{""master_light"": 80, ""guest_light"": 80}",,0,living
+R1775,compound,帮我关掉书房净化器然后开启卫生间排风扇,,"{""study_purifier"": 0, ""bath_fan"": 1}",,0,living
+R1776,switch,把客厅音箱打开,,"{""speaker"": 30}",,0,living
+R1777,value,小栖，把客厅音箱调到50%,,"{""speaker"": 50}",,0,living
+R1778,switch,主卧窗帘开一下,,"{""master_curtain"": 100}",,0,living
+R1779,compound,打开厨房照明灯，关闭客厅空调,,"{""kitchen_light"": 80, ""ac"": 0}",,0,living
+R1780,scene,观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1781,compound,关掉主卧主灯然后开启卫生间照明灯,,"{""master_light"": 0, ""bath_light"": 80}",,0,living
+R1782,scope,查询卫生间所有设备状态,,{},"bath_light,bath_fan",0,living
+R1783,compound,小栖，打开书房主灯，关闭厨房照明灯,,"{""study_light"": 80, ""kitchen_light"": 0}",,0,living
+R1784,compound,帮我关掉书房空调然后开启客厅空调,,"{""study_ac"": 0, ""ac"": 26}",,0,living
+R1785,guard,不要关闭主卧灯,,{},,1,living
+R1786,compound,打开客厅净化器，关闭卫生间排风扇,,"{""purifier"": 1, ""bath_fan"": 0}",,0,living
+R1787,switch,帮我把客厅净化器关掉,,"{""purifier"": 0}",,0,living
+R1788,compound,小栖，关掉卫生间照明灯然后开启客厅主灯,,"{""bath_light"": 0, ""light"": 80}",,0,living
+R1789,value,小栖，把书房台灯调到20%,,"{""study_lamp"": 20}",,0,living
+R1790,compound,小栖，关掉厨房照明灯然后开启客厅落地灯,,"{""kitchen_light"": 0, ""lamp"": 45}",,0,living
+R1791,scope,帮我打开全屋的空调,,"{""ac"": 26, ""master_ac"": 26, ""guest_ac"": 26, ""study_ac"": 26}",,0,living
+R1792,switch,帮我关闭书房净化器,,"{""study_purifier"": 0}",,0,living
+R1793,value,把主卧床头灯调到100%,,"{""master_lamp"": 100}",,0,living
+R1794,compound,打开书房空调，关闭卫生间照明灯,,"{""study_ac"": 26, ""bath_light"": 0}",,0,living
+R1795,compound,小栖，打开客厅加湿器，关闭书房主灯,,"{""humidifier"": 50, ""study_light"": 0}",,0,living
+R1796,value,小栖，书房台灯设为35%,,"{""study_lamp"": 35}",,0,living
+R1797,value,帮我客厅落地灯设为35%,,"{""lamp"": 35}",,0,living
+R1798,value,小栖，客厅主灯设为35%,,"{""light"": 35}",,0,living
+R1799,value,帮我把主卧床头灯调到100%,,"{""master_lamp"": 100}",,0,living
+R1800,value,小栖，客厅落地灯设为5%,,"{""lamp"": 5}",,0,living
+R1801,query,帮我书房净化器开着吗,,{},study_purifier,0,living
+R1802,switch,启动书房净化器,,"{""study_purifier"": 1}",,0,living
+R1803,switch,小栖，启动客厅落地灯,,"{""lamp"": 45}",,0,living
+R1804,context,灯调到32%,,"{""master_light"": 32}",,0,master
+R1805,scope,查询次卧所有设备状态,,{},"guest_light,guest_ac,guest_curtain",0,living
+R1806,compound,帮我关掉客厅电视然后开启厨房照明灯,,"{""tv"": 0, ""kitchen_light"": 80}",,0,living
+R1807,compound,帮我关掉书房台灯然后开启客厅电视,,"{""study_lamp"": 0, ""tv"": 1}",,0,living
+R1808,compound,小栖，关掉次卧空调然后开启书房台灯,,"{""guest_ac"": 0, ""study_lamp"": 45}",,0,living
+R1809,scope,帮我关闭除次卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""master_light"": 0, ""master_lamp"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1810,switch,关闭厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1811,query,帮我厨房排风扇开着吗,,{},kitchen_fan,0,living
+R1812,switch,次卧主灯关一下,,"{""guest_light"": 0}",,0,living
+R1813,value,帮我书房空调设为28度,,"{""study_ac"": 28}",,0,living
+R1814,switch,帮我把主卧主灯关掉,,"{""master_light"": 0}",,0,living
+R1815,value,客厅窗帘设为5%,,"{""curtain"": 5}",,0,living
+R1816,compound,关掉次卧窗帘然后开启客厅主灯,,"{""guest_curtain"": 0, ""light"": 80}",,0,living
+R1817,context,小栖，灯调到34%,,"{""study_light"": 34}",,0,study
+R1818,switch,帮我把书房主灯关掉,,"{""study_light"": 0}",,0,living
+R1819,switch,帮我停止客厅音箱,,"{""speaker"": 0}",,0,living
+R1820,query,查询主卧主灯状态,,{},master_light,0,living
+R1821,switch,小栖，把卫生间排风扇关掉,,"{""bath_fan"": 0}",,0,living
+R1822,compound,帮我关掉厨房照明灯然后开启客厅空调,,"{""kitchen_light"": 0, ""ac"": 26}",,0,living
+R1823,switch,帮我开启书房净化器,,"{""study_purifier"": 1}",,0,living
+R1824,value,小栖，主卧主灯设为5%,,"{""master_light"": 5}",,0,living
+R1825,switch,帮我启动客厅加湿器,,"{""humidifier"": 50}",,0,living
+R1826,switch,帮我打开客厅空调,,"{""ac"": 26}",,0,living
+R1827,switch,客厅电视开一下,,"{""tv"": 1}",,0,living
+R1828,switch,帮我主卧空调开一下,,"{""master_ac"": 26}",,0,living
+R1829,compound,关掉客厅电视然后开启次卧空调,,"{""tv"": 0, ""guest_ac"": 26}",,0,living
+R1830,switch,次卧主灯开一下,,"{""guest_light"": 80}",,0,living
+R1831,compound,帮我关掉次卧主灯然后开启书房净化器,,"{""guest_light"": 0, ""study_purifier"": 1}",,0,living
+R1832,compound,关掉卫生间照明灯然后开启客厅主灯,,"{""bath_light"": 0, ""light"": 80}",,0,living
+R1833,switch,小栖，关闭厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R1834,compound,帮我打开客厅主灯，关闭次卧空调,,"{""light"": 80, ""guest_ac"": 0}",,0,living
+R1835,compound,帮我打开主卧加湿器，关闭客厅窗帘,,"{""master_humidifier"": 50, ""curtain"": 0}",,0,living
+R1836,compound,小栖，关掉客厅电视然后开启次卧空调,,"{""tv"": 0, ""guest_ac"": 26}",,0,living
+R1837,query,小栖，书房主灯现在怎么样,,{},study_light,0,living
+R1838,query,小栖，查询厨房排风扇状态,,{},kitchen_fan,0,living
+R1839,scope,小栖，关闭书房所有设备,,"{""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0}",,0,living
+R1840,indirect,次卧有点热,,"{""guest_ac"": 24}",,0,living
+R1841,compound,帮我打开卫生间照明灯，关闭主卧主灯,,"{""bath_light"": 80, ""master_light"": 0}",,0,living
+R1842,switch,小栖，次卧主灯关一下,,"{""guest_light"": 0}",,0,living
+R1843,switch,小栖，开启主卧空调,,"{""master_ac"": 26}",,0,living
+R1844,compound,小栖，关掉书房主灯然后开启卫生间排风扇,,"{""study_light"": 0, ""bath_fan"": 1}",,0,living
+R1845,switch,帮我把次卧主灯打开,,"{""guest_light"": 80}",,0,living
+R1846,query,帮我主卧空调开着吗,,{},master_ac,0,living
+R1847,compound,打开书房台灯，关闭厨房排风扇,,"{""study_lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R1848,switch,启动客厅落地灯,,"{""lamp"": 45}",,0,living
+R1849,compound,小栖，打开客厅净化器，关闭书房台灯,,"{""purifier"": 1, ""study_lamp"": 0}",,0,living
+R1850,switch,小栖，启动次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R1851,switch,关闭客厅电视,,"{""tv"": 0}",,0,living
+R1852,query,帮我查看书房空调,,{},study_ac,0,living
+R1853,compound,小栖，关掉客厅加湿器然后开启书房主灯,,"{""humidifier"": 0, ""study_light"": 80}",,0,living
+R1854,switch,帮我把客厅主灯打开,,"{""light"": 80}",,0,living
+R1855,switch,把客厅空调打开,,"{""ac"": 26}",,0,living
+R1856,scene,小栖，阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,living
+R1857,switch,把厨房照明灯打开,,"{""kitchen_light"": 80}",,0,living
+R1858,scene,帮我我到家了,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1859,switch,次卧窗帘开一下,,"{""guest_curtain"": 100}",,0,living
+R1860,switch,把客厅窗帘关掉,,"{""curtain"": 0}",,0,living
+R1861,switch,小栖，关掉客厅空调,,"{""ac"": 0}",,0,living
+R1862,query,帮我厨房照明灯现在怎么样,,{},kitchen_light,0,living
+R1863,switch,小栖，关闭卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R1864,switch,启动卫生间照明灯,,"{""bath_light"": 80}",,0,living
+R1865,switch,帮我停止客厅净化器,,"{""purifier"": 0}",,0,living
+R1866,value,帮我把主卧窗帘调到20%,,"{""master_curtain"": 20}",,0,living
+R1867,compound,关掉主卧窗帘然后开启客厅空调,,"{""master_curtain"": 0, ""ac"": 26}",,0,living
+R1868,compound,打开客厅净化器，关闭厨房照明灯,,"{""purifier"": 1, ""kitchen_light"": 0}",,0,living
+R1869,compound,帮我关掉卫生间排风扇然后开启客厅空调,,"{""bath_fan"": 0, ""ac"": 26}",,0,living
+R1870,switch,小栖，把次卧窗帘打开,,"{""guest_curtain"": 100}",,0,living
+R1871,query,书房主灯开着吗,,{},study_light,0,living
+R1872,switch,小栖，启动客厅音箱,,"{""speaker"": 30}",,0,living
+R1873,switch,打开主卧主灯,,"{""master_light"": 80}",,0,living
+R1874,switch,小栖，书房台灯开一下,,"{""study_lamp"": 45}",,0,living
+R1875,switch,小栖，停止客厅音箱,,"{""speaker"": 0}",,0,living
+R1876,query,小栖，查询次卧空调状态,,{},guest_ac,0,living
+R1877,switch,帮我客厅扫地机关一下,,"{""vacuum"": 0}",,0,living
+R1878,switch,小栖，开启客厅扫地机,,"{""vacuum"": 1}",,0,living
+R1879,switch,打开客厅落地灯,,"{""lamp"": 45}",,0,living
+R1880,switch,小栖，次卧主灯开一下,,"{""guest_light"": 80}",,0,living
+R1881,compound,小栖，打开书房台灯，关闭厨房排风扇,,"{""study_lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R1882,value,把客厅窗帘调到50%,,"{""curtain"": 50}",,0,living
+R1883,compound,帮我关掉厨房排风扇然后开启卫生间排风扇,,"{""kitchen_fan"": 0, ""bath_fan"": 1}",,0,living
+R1884,compound,小栖，打开客厅窗帘，关闭次卧主灯,,"{""curtain"": 100, ""guest_light"": 0}",,0,living
+R1885,scope,帮我查询所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier,master_light,master_lamp,master_ac,master_curtain,master_humidifier,guest_light,guest_ac,guest_curtain,study_light,study_lamp,study_ac,study_purifier,kitchen_light,kitchen_fan,bath_light,bath_fan",0,living
+R1886,switch,小栖，把客厅电视关掉,,"{""tv"": 0}",,0,living
+R1887,switch,帮我把厨房排风扇关掉,,"{""kitchen_fan"": 0}",,0,living
+R1888,value,小栖，客厅窗帘设为5%,,"{""curtain"": 5}",,0,living
+R1889,compound,小栖，打开次卧窗帘，关闭厨房排风扇,,"{""guest_curtain"": 100, ""kitchen_fan"": 0}",,0,living
+R1890,compound,帮我打开客厅扫地机，关闭主卧主灯,,"{""vacuum"": 1, ""master_light"": 0}",,0,living
+R1891,switch,帮我启动次卧主灯,,"{""guest_light"": 80}",,0,living
+R1892,compound,小栖，关掉书房净化器然后开启卫生间排风扇,,"{""study_purifier"": 0, ""bath_fan"": 1}",,0,living
+R1893,compound,小栖，关掉次卧窗帘然后开启客厅主灯,,"{""guest_curtain"": 0, ""light"": 80}",,0,living
+R1894,switch,帮我关闭客厅主灯,,"{""light"": 0}",,0,living
+R1895,guard,小栖，打开和关闭厨房灯,,{},,1,living
+R1896,value,帮我次卧窗帘设为35%,,"{""guest_curtain"": 35}",,0,living
+R1897,switch,小栖，书房净化器关一下,,"{""study_purifier"": 0}",,0,living
+R1898,value,帮我把次卧空调调到19度,,"{""guest_ac"": 19}",,0,living
+R1899,switch,帮我打开客厅加湿器,,"{""humidifier"": 50}",,0,living
+R1900,compound,打开书房主灯，关闭卫生间排风扇,,"{""study_light"": 80, ""bath_fan"": 0}",,0,living
+R1901,compound,小栖，打开主卧加湿器，关闭卫生间排风扇,,"{""master_humidifier"": 50, ""bath_fan"": 0}",,0,living
+R1902,switch,关闭厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R1903,switch,停止主卧空调,,"{""master_ac"": 0}",,0,living
+R1904,switch,小栖，开启客厅落地灯,,"{""lamp"": 45}",,0,living
+R1905,query,帮我查询客厅扫地机状态,,{},vacuum,0,living
+R1906,value,主卧主灯设为75%,,"{""master_light"": 75}",,0,living
+R1907,switch,小栖，启动客厅净化器,,"{""purifier"": 1}",,0,living
+R1908,switch,厨房排风扇关一下,,"{""kitchen_fan"": 0}",,0,living
+R1909,query,帮我查看卫生间排风扇,,{},bath_fan,0,living
+R1910,switch,帮我停止厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R1911,switch,启动主卧主灯,,"{""master_light"": 80}",,0,living
+R1912,indirect,主卧有点热,,"{""master_ac"": 24}",,0,living
+R1913,switch,帮我把卫生间排风扇打开,,"{""bath_fan"": 1}",,0,living
+R1914,compound,帮我关掉主卧窗帘然后开启客厅空调,,"{""master_curtain"": 0, ""ac"": 26}",,0,living
+R1915,query,帮我客厅音箱开着吗,,{},speaker,0,living
+R1916,compound,关掉主卧加湿器然后开启书房台灯,,"{""master_humidifier"": 0, ""study_lamp"": 45}",,0,living
+R1917,compound,打开客厅空调，关闭主卧加湿器,,"{""ac"": 26, ""master_humidifier"": 0}",,0,living
+R1918,query,查看客厅窗帘,,{},curtain,0,living
+R1919,query,帮我查询次卧主灯状态,,{},guest_light,0,living
+R1920,compound,打开次卧空调，关闭厨房照明灯,,"{""guest_ac"": 26, ""kitchen_light"": 0}",,0,living
+R1921,indirect,小栖，主卧太暗了,,"{""master_light"": 80}",,0,living
+R1922,switch,帮我关掉客厅主灯,,"{""light"": 0}",,0,living
+R1923,compound,帮我关掉客厅空调然后开启主卧床头灯,,"{""ac"": 0, ""master_lamp"": 45}",,0,living
+R1924,compound,小栖，打开卫生间照明灯，关闭客厅净化器,,"{""bath_light"": 80, ""purifier"": 0}",,0,living
+R1925,compound,关掉书房台灯然后开启客厅净化器,,"{""study_lamp"": 0, ""purifier"": 1}",,0,living
+R1926,compound,打开卫生间照明灯，关闭客厅主灯,,"{""bath_light"": 80, ""light"": 0}",,0,living
+R1927,switch,关闭卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R1928,compound,打开主卧空调，关闭书房空调,,"{""master_ac"": 26, ""study_ac"": 0}",,0,living
+R1929,compound,小栖，打开客厅扫地机，关闭主卧主灯,,"{""vacuum"": 1, ""master_light"": 0}",,0,living
+R1930,query,帮我查询次卧窗帘状态,,{},guest_curtain,0,living
+R1931,switch,帮我打开书房主灯,,"{""study_light"": 80}",,0,living
+R1932,switch,帮我关闭客厅电视,,"{""tv"": 0}",,0,living
+R1933,switch,主卧床头灯关一下,,"{""master_lamp"": 0}",,0,living
+R1934,scope,帮我关闭除主卧以外的所有灯,,"{""light"": 0, ""lamp"": 0, ""guest_light"": 0, ""study_light"": 0, ""study_lamp"": 0, ""kitchen_light"": 0, ""bath_light"": 0}",,0,living
+R1935,switch,小栖，打开客厅净化器,,"{""purifier"": 1}",,0,living
+R1936,switch,帮我客厅加湿器关一下,,"{""humidifier"": 0}",,0,living
+R1937,switch,小栖，把书房台灯打开,,"{""study_lamp"": 45}",,0,living
+R1938,compound,关掉次卧窗帘然后开启客厅电视,,"{""guest_curtain"": 0, ""tv"": 1}",,0,living
+R1939,guard,小栖，主卧加湿器设为80%,,{},,1,living
+R1940,compound,打开客厅净化器，关闭书房台灯,,"{""purifier"": 1, ""study_lamp"": 0}",,0,living
+R1941,compound,打开卫生间照明灯，关闭客厅净化器,,"{""bath_light"": 80, ""purifier"": 0}",,0,living
+R1942,scene,小栖，我起床了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,living
+R1943,query,小栖，查询主卧加湿器状态,,{},master_humidifier,0,living
+R1944,query,小栖，次卧主灯开着吗,,{},guest_light,0,living
+R1945,compound,帮我打开次卧主灯，关闭卫生间照明灯,,"{""guest_light"": 80, ""bath_light"": 0}",,0,living
+R1946,value,小栖，次卧窗帘设为75%,,"{""guest_curtain"": 75}",,0,living
+R1947,indirect,小栖，书房太暗了,,"{""study_light"": 80}",,0,living
+R1948,compound,小栖，关掉客厅空调然后开启书房空调,,"{""ac"": 0, ""study_ac"": 26}",,0,living
+R1949,compound,小栖，打开次卧空调，关闭书房台灯,,"{""guest_ac"": 26, ""study_lamp"": 0}",,0,living
+R1950,compound,关掉客厅主灯然后开启书房台灯,,"{""light"": 0, ""study_lamp"": 45}",,0,living
+R1951,switch,小栖，次卧空调开一下,,"{""guest_ac"": 26}",,0,living
+R1952,guard,帮我不要关闭主卧灯,,{},,1,living
+R1953,switch,关掉客厅净化器,,"{""purifier"": 0}",,0,living
+R1954,value,小栖，次卧主灯设为5%,,"{""guest_light"": 5}",,0,living
+R1955,compound,小栖，关掉厨房排风扇然后开启卫生间排风扇,,"{""kitchen_fan"": 0, ""bath_fan"": 1}",,0,living
+R1956,switch,小栖，打开卫生间排风扇,,"{""bath_fan"": 1}",,0,living
+R1957,compound,小栖，关掉客厅窗帘然后开启书房主灯,,"{""curtain"": 0, ""study_light"": 80}",,0,living
+R1958,query,帮我主卧床头灯现在怎么样,,{},master_lamp,0,living
+R1959,compound,帮我打开客厅音箱，关闭卫生间照明灯,,"{""speaker"": 30, ""bath_light"": 0}",,0,living
+R1960,scope,小栖，关闭卫生间所有设备,,"{""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1961,switch,小栖，把书房主灯打开,,"{""study_light"": 80}",,0,living
+R1962,value,帮我客厅空调设为28度,,"{""ac"": 28}",,0,living
+R1963,switch,启动次卧空调,,"{""guest_ac"": 26}",,0,living
+R1964,value,小栖，客厅空调设为28度,,"{""ac"": 28}",,0,living
+R1965,compound,小栖，打开客厅落地灯，关闭主卧加湿器,,"{""lamp"": 45, ""master_humidifier"": 0}",,0,living
+R1966,value,把厨房照明灯调到50%,,"{""kitchen_light"": 50}",,0,living
+R1967,compound,小栖，打开客厅空调，关闭书房空调,,"{""ac"": 26, ""study_ac"": 0}",,0,living
+R1968,switch,小栖，打开主卧加湿器,,"{""master_humidifier"": 50}",,0,living
+R1969,query,小栖，卫生间排风扇现在怎么样,,{},bath_fan,0,living
+R1970,query,小栖，查询客厅空调状态,,{},ac,0,living
+R1971,scene,小栖，我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,living
+R1972,value,帮我主卧加湿器设为40%,,"{""master_humidifier"": 40}",,0,living
+R1973,value,厨房照明灯设为75%,,"{""kitchen_light"": 75}",,0,living
+R1974,query,帮我卫生间照明灯现在怎么样,,{},bath_light,0,living
+R1975,scene,帮我睡眠模式,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R1976,switch,帮我把主卧窗帘关掉,,"{""master_curtain"": 0}",,0,living
+R1977,compound,小栖，打开次卧主灯，关闭卫生间照明灯,,"{""guest_light"": 80, ""bath_light"": 0}",,0,living
+R1978,guard,帮我开书房灯，打开次卧净化器,,{},,1,living
+R1979,query,客厅空调开着吗,,{},ac,0,living
+R1980,switch,客厅加湿器关一下,,"{""humidifier"": 0}",,0,living
+R1981,scene,小栖，我想看电影,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R1982,query,帮我客厅空调现在怎么样,,{},ac,0,living
+R1983,compound,打开主卧加湿器，关闭卫生间排风扇,,"{""master_humidifier"": 50, ""bath_fan"": 0}",,0,living
+R1984,value,书房台灯设为35%,,"{""study_lamp"": 35}",,0,living
+R1985,compound,帮我关掉次卧主灯然后开启书房主灯,,"{""guest_light"": 0, ""study_light"": 80}",,0,living
+R1986,query,小栖，客厅空调开着吗,,{},ac,0,living
+R1987,compound,关掉卫生间排风扇然后开启客厅扫地机,,"{""bath_fan"": 0, ""vacuum"": 1}",,0,living
+R1988,value,帮我客厅音箱设为5%,,"{""speaker"": 5}",,0,living
+R1989,compound,帮我打开客厅扫地机，关闭厨房排风扇,,"{""vacuum"": 1, ""kitchen_fan"": 0}",,0,living
+R1990,compound,帮我关掉客厅落地灯然后开启次卧窗帘,,"{""lamp"": 0, ""guest_curtain"": 100}",,0,living
+R1991,compound,小栖，关掉客厅电视然后开启厨房照明灯,,"{""tv"": 0, ""kitchen_light"": 80}",,0,living
+R1992,value,主卧窗帘设为5%,,"{""master_curtain"": 5}",,0,living
+R1993,switch,帮我启动书房台灯,,"{""study_lamp"": 45}",,0,living
+R1994,compound,小栖，关掉次卧窗帘然后开启书房空调,,"{""guest_curtain"": 0, ""study_ac"": 26}",,0,living
+R1995,guard,小栖，打开书房电视,,{},,1,living
+R1996,compound,小栖，打开书房空调，关闭卫生间照明灯,,"{""study_ac"": 26, ""bath_light"": 0}",,0,living
+R1997,query,小栖，查看书房台灯,,{},study_lamp,0,living
+R1998,query,帮我卫生间排风扇开着吗,,{},bath_fan,0,living
+R1999,value,帮我把书房主灯调到50%,,"{""study_light"": 50}",,0,living
+R2000,compound,小栖，打开主卧床头灯，关闭卫生间排风扇,,"{""master_lamp"": 45, ""bath_fan"": 0}",,0,living
+R2001,query,小栖，查询客厅扫地机状态,,{},vacuum,0,living
+R2002,compound,帮我打开主卧空调，关闭次卧窗帘,,"{""master_ac"": 26, ""guest_curtain"": 0}",,0,living
+R2003,compound,小栖，关掉书房空调然后开启卫生间照明灯,,"{""study_ac"": 0, ""bath_light"": 80}",,0,living
+R2004,compound,关掉书房空调然后开启卫生间照明灯,,"{""study_ac"": 0, ""bath_light"": 80}",,0,living
+R2005,scope,关闭次卧所有设备,,"{""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0}",,0,living
+R2006,compound,关掉客厅净化器然后开启厨房照明灯,,"{""purifier"": 0, ""kitchen_light"": 80}",,0,living
+R2007,switch,帮我启动主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R2008,switch,帮我开启客厅主灯,,"{""light"": 80}",,0,living
+R2009,compound,小栖，打开主卧主灯，关闭书房净化器,,"{""master_light"": 80, ""study_purifier"": 0}",,0,living
+R2010,switch,帮我关掉客厅落地灯,,"{""lamp"": 0}",,0,living
+R2011,query,查看客厅空调,,{},ac,0,living
+R2012,switch,把卫生间照明灯打开,,"{""bath_light"": 80}",,0,living
+R2013,query,小栖，主卧床头灯开着吗,,{},master_lamp,0,living
+R2014,compound,打开厨房照明灯，关闭客厅扫地机,,"{""kitchen_light"": 80, ""vacuum"": 0}",,0,living
+R2015,query,小栖，客厅音箱开着吗,,{},speaker,0,living
+R2016,query,帮我查询主卧窗帘状态,,{},master_curtain,0,living
+R2017,query,帮我主卧窗帘现在怎么样,,{},master_curtain,0,living
+R2018,value,帮我把主卧床头灯调到20%,,"{""master_lamp"": 20}",,0,living
+R2019,switch,帮我把客厅落地灯关掉,,"{""lamp"": 0}",,0,living
+R2020,compound,帮我关掉客厅音箱然后开启卫生间照明灯,,"{""speaker"": 0, ""bath_light"": 80}",,0,living
+R2021,value,帮我把厨房照明灯调到20%,,"{""kitchen_light"": 20}",,0,living
+R2022,switch,帮我打开书房空调,,"{""study_ac"": 26}",,0,living
+R2023,value,帮我卫生间照明灯设为75%,,"{""bath_light"": 75}",,0,living
+R2024,switch,小栖，把客厅窗帘关掉,,"{""curtain"": 0}",,0,living
+R2025,compound,帮我关掉卫生间排风扇然后开启客厅扫地机,,"{""bath_fan"": 0, ""vacuum"": 1}",,0,living
+R2026,query,查询客厅主灯状态,,{},light,0,living
+R2027,switch,小栖，关掉厨房照明灯,,"{""kitchen_light"": 0}",,0,living
+R2028,compound,关掉主卧加湿器然后开启厨房照明灯,,"{""master_humidifier"": 0, ""kitchen_light"": 80}",,0,living
+R2029,value,把次卧窗帘调到20%,,"{""guest_curtain"": 20}",,0,living
+R2030,switch,帮我关掉客厅空调,,"{""ac"": 0}",,0,living
+R2031,query,小栖，查询客厅窗帘状态,,{},curtain,0,living
+R2032,switch,小栖，开启次卧主灯,,"{""guest_light"": 80}",,0,living
+R2033,compound,帮我打开厨房照明灯，关闭卫生间照明灯,,"{""kitchen_light"": 80, ""bath_light"": 0}",,0,living
+R2034,compound,打开厨房照明灯，关闭客厅落地灯,,"{""kitchen_light"": 80, ""lamp"": 0}",,0,living
+R2035,switch,帮我停止书房净化器,,"{""study_purifier"": 0}",,0,living
+R2036,query,帮我查看主卧空调,,{},master_ac,0,living
+R2037,compound,帮我关掉客厅空调然后开启主卧加湿器,,"{""ac"": 0, ""master_humidifier"": 50}",,0,living
+R2038,value,卫生间照明灯设为35%,,"{""bath_light"": 35}",,0,living
+R2039,switch,小栖，启动厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R2040,guard,帮我卫生间排风扇调到30%,,{},,1,living
+R2041,compound,小栖，关掉主卧空调然后开启厨房排风扇,,"{""master_ac"": 0, ""kitchen_fan"": 1}",,0,living
+R2042,switch,关掉客厅扫地机,,"{""vacuum"": 0}",,0,living
+R2043,value,把客厅落地灯调到100%,,"{""lamp"": 100}",,0,living
+R2044,indirect,小栖，客厅太暗了,,"{""light"": 80}",,0,living
+R2045,query,小栖，客厅电视开着吗,,{},tv,0,living
+R2046,value,主卧空调设为22度,,"{""master_ac"": 22}",,0,living
+R2047,compound,打开主卧加湿器，关闭书房台灯,,"{""master_humidifier"": 50, ""study_lamp"": 0}",,0,living
+R2048,context,小栖，灯调到36%,,"{""bath_light"": 36}",,0,bath
+R2049,compound,帮我关掉主卧主灯然后开启卫生间照明灯,,"{""master_light"": 0, ""bath_light"": 80}",,0,living
+R2050,compound,帮我关掉主卧窗帘然后开启书房主灯,,"{""master_curtain"": 0, ""study_light"": 80}",,0,living
+R2051,value,把客厅音箱调到20%,,"{""speaker"": 20}",,0,living
+R2052,switch,关闭书房主灯,,"{""study_light"": 0}",,0,living
+R2053,switch,小栖，把书房净化器关掉,,"{""study_purifier"": 0}",,0,living
+R2054,compound,小栖，打开客厅窗帘，关闭书房净化器,,"{""curtain"": 100, ""study_purifier"": 0}",,0,living
+R2055,switch,帮我打开客厅音箱,,"{""speaker"": 30}",,0,living
+R2056,value,小栖，把客厅窗帘调到50%,,"{""curtain"": 50}",,0,living
+R2057,compound,帮我关掉卫生间照明灯然后开启客厅电视,,"{""bath_light"": 0, ""tv"": 1}",,0,living
+R2058,compound,关掉书房净化器然后开启客厅音箱,,"{""study_purifier"": 0, ""speaker"": 30}",,0,living
+R2059,value,厨房照明灯设为5%,,"{""kitchen_light"": 5}",,0,living
+R2060,compound,小栖，关掉书房主灯然后开启客厅窗帘,,"{""study_light"": 0, ""curtain"": 100}",,0,living
+R2061,compound,帮我打开厨房照明灯，关闭客厅落地灯,,"{""kitchen_light"": 80, ""lamp"": 0}",,0,living
+R2062,compound,帮我打开客厅落地灯，关闭厨房排风扇,,"{""lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R2063,compound,小栖，打开客厅落地灯，关闭次卧窗帘,,"{""lamp"": 45, ""guest_curtain"": 0}",,0,living
+R2064,compound,小栖，关掉主卧主灯然后开启书房净化器,,"{""master_light"": 0, ""study_purifier"": 1}",,0,living
+R2065,query,小栖，书房净化器现在怎么样,,{},study_purifier,0,living
+R2066,switch,小栖，卫生间排风扇开一下,,"{""bath_fan"": 1}",,0,living
+R2067,query,小栖，主卧窗帘现在怎么样,,{},master_curtain,0,living
+R2068,switch,帮我卫生间排风扇开一下,,"{""bath_fan"": 1}",,0,living
+R2069,compound,帮我打开客厅净化器，关闭厨房照明灯,,"{""purifier"": 1, ""kitchen_light"": 0}",,0,living
+R2070,switch,帮我把主卧空调打开,,"{""master_ac"": 26}",,0,living
+R2071,compound,小栖，打开卫生间排风扇，关闭主卧床头灯,,"{""bath_fan"": 1, ""master_lamp"": 0}",,0,living
+R2072,switch,关掉次卧主灯,,"{""guest_light"": 0}",,0,living
+R2073,switch,小栖，关掉主卧窗帘,,"{""master_curtain"": 0}",,0,living
+R2074,scene,小栖，开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R2075,compound,关掉次卧窗帘然后开启书房空调,,"{""guest_curtain"": 0, ""study_ac"": 26}",,0,living
+R2076,value,小栖，客厅空调设为16度,,"{""ac"": 16}",,0,living
+R2077,switch,客厅电视关一下,,"{""tv"": 0}",,0,living
+R2078,compound,帮我打开主卧空调，关闭书房空调,,"{""master_ac"": 26, ""study_ac"": 0}",,0,living
+R2079,compound,帮我打开客厅窗帘，关闭书房主灯,,"{""curtain"": 100, ""study_light"": 0}",,0,living
+R2080,query,小栖，查看客厅电视,,{},tv,0,living
+R2081,switch,小栖，停止客厅主灯,,"{""light"": 0}",,0,living
+R2082,guard,帮我打开书房灯然后关闭餐厅灯,,{},,1,living
+R2083,compound,打开主卧空调，关闭厨房排风扇,,"{""master_ac"": 26, ""kitchen_fan"": 0}",,0,living
+R2084,switch,小栖，打开客厅空调,,"{""ac"": 26}",,0,living
+R2085,switch,帮我书房主灯开一下,,"{""study_light"": 80}",,0,living
+R2086,switch,帮我客厅电视开一下,,"{""tv"": 1}",,0,living
+R2087,value,小栖，主卧空调设为22度,,"{""master_ac"": 22}",,0,living
+R2088,compound,帮我打开主卧窗帘，关闭书房主灯,,"{""master_curtain"": 100, ""study_light"": 0}",,0,living
+R2089,switch,客厅净化器开一下,,"{""purifier"": 1}",,0,living
+R2090,switch,帮我把卫生间照明灯打开,,"{""bath_light"": 80}",,0,living
+R2091,switch,关掉厨房排风扇,,"{""kitchen_fan"": 0}",,0,living
+R2092,compound,小栖，关掉书房台灯然后开启客厅主灯,,"{""study_lamp"": 0, ""light"": 80}",,0,living
+R2093,switch,小栖，把书房净化器打开,,"{""study_purifier"": 1}",,0,living
+R2094,compound,帮我关掉次卧空调然后开启厨房照明灯,,"{""guest_ac"": 0, ""kitchen_light"": 80}",,0,living
+R2095,query,帮我查看主卧床头灯,,{},master_lamp,0,living
+R2096,compound,关掉主卧床头灯然后开启卫生间排风扇,,"{""master_lamp"": 0, ""bath_fan"": 1}",,0,living
+R2097,query,小栖，厨房照明灯现在怎么样,,{},kitchen_light,0,living
+R2098,value,小栖，把主卧加湿器调到35%,,"{""master_humidifier"": 35}",,0,living
+R2099,value,帮我把客厅加湿器调到70%,,"{""humidifier"": 70}",,0,living
+R2100,switch,小栖，关掉卫生间排风扇,,"{""bath_fan"": 0}",,0,living
+R2101,query,客厅净化器现在怎么样,,{},purifier,0,living
+R2102,switch,小栖，停止客厅净化器,,"{""purifier"": 0}",,0,living
+R2103,query,帮我查询客厅电视状态,,{},tv,0,living
+R2104,compound,帮我关掉卫生间排风扇然后开启主卧床头灯,,"{""bath_fan"": 0, ""master_lamp"": 45}",,0,living
+R2105,query,小栖，查询客厅落地灯状态,,{},lamp,0,living
+R2106,guard,小栖，打开客厅电视，主卧空调调到45度,,{},,1,living
+R2107,query,小栖，查询主卧窗帘状态,,{},master_curtain,0,living
+R2108,compound,关掉客厅窗帘然后开启次卧主灯,,"{""curtain"": 0, ""guest_light"": 80}",,0,living
+R2109,switch,小栖，主卧窗帘关一下,,"{""master_curtain"": 0}",,0,living
+R2110,value,小栖，把次卧空调调到25度,,"{""guest_ac"": 25}",,0,living
+R2111,switch,帮我停止书房台灯,,"{""study_lamp"": 0}",,0,living
+R2112,value,小栖，客厅音箱设为75%,,"{""speaker"": 75}",,0,living
+R2113,compound,帮我打开客厅主灯，关闭书房台灯,,"{""light"": 80, ""study_lamp"": 0}",,0,living
+R2114,context,灯调到31%,,"{""light"": 31}",,0,living
+R2115,query,帮我查看次卧窗帘,,{},guest_curtain,0,living
+R2116,switch,小栖，打开客厅主灯,,"{""light"": 80}",,0,living
+R2117,value,帮我客厅加湿器设为30%,,"{""humidifier"": 30}",,0,living
+R2118,compound,帮我打开书房台灯，关闭客厅电视,,"{""study_lamp"": 45, ""tv"": 0}",,0,living
+R2119,scene,小栖，晚安,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,living
+R2120,guard,打开主卧落地灯,,{},,1,living
+R2121,scene,小栖，切换观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,living
+R2122,switch,帮我关闭次卧空调,,"{""guest_ac"": 0}",,0,living
+R2123,query,客厅音箱开着吗,,{},speaker,0,living
+R2124,compound,打开厨房和卫生间的排风扇,,"{""kitchen_fan"": 1, ""bath_fan"": 1}",,0,living
+R2125,switch,小栖，停止主卧主灯,,"{""master_light"": 0}",,0,living
+R2126,context,帮我灯调到35%,,"{""kitchen_light"": 35}",,0,kitchen
+R2127,query,帮我主卧加湿器现在怎么样,,{},master_humidifier,0,living
+R2128,switch,帮我启动客厅主灯,,"{""light"": 80}",,0,living
+R2129,switch,帮我关闭卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R2130,switch,小栖，停止客厅加湿器,,"{""humidifier"": 0}",,0,living
+R2131,switch,帮我开启厨房排风扇,,"{""kitchen_fan"": 1}",,0,living
+R2132,compound,小栖，打开次卧主灯，关闭客厅空调,,"{""guest_light"": 80, ""ac"": 0}",,0,living
+R2133,guard,小栖，开书房灯，打开次卧净化器,,{},,1,living
+R2134,guard,帮我明早打开主卧窗帘,,{},,1,living
+R2135,value,主卧加湿器设为60%,,"{""master_humidifier"": 60}",,0,living
+R2136,compound,帮我打开客厅音箱，关闭书房主灯,,"{""speaker"": 30, ""study_light"": 0}",,0,living
+R2137,value,小栖，把客厅主灯调到20%,,"{""light"": 20}",,0,living
+R2138,compound,关掉主卧窗帘然后开启卫生间照明灯,,"{""master_curtain"": 0, ""bath_light"": 80}",,0,living
+R2139,compound,关掉卫生间照明灯然后开启客厅净化器,,"{""bath_light"": 0, ""purifier"": 1}",,0,living
+R2140,switch,把书房空调关掉,,"{""study_ac"": 0}",,0,living
+R2141,query,帮我书房空调开着吗,,{},study_ac,0,living
+R2142,switch,小栖，把客厅电视打开,,"{""tv"": 1}",,0,living
+R2143,query,帮我查看厨房照明灯,,{},kitchen_light,0,living
+R2144,query,帮我查看客厅加湿器,,{},humidifier,0,living
+R2145,switch,小栖，把客厅加湿器打开,,"{""humidifier"": 50}",,0,living
+R2146,value,小栖，把客厅音箱调到20%,,"{""speaker"": 20}",,0,living
+R2147,switch,客厅窗帘关一下,,"{""curtain"": 0}",,0,living
+R2148,value,客厅落地灯设为75%,,"{""lamp"": 75}",,0,living
+R2149,scope,小栖，查询次卧所有设备状态,,{},"guest_light,guest_ac,guest_curtain",0,living
+R2150,compound,小栖，把次卧和书房的空调分别调到22度和25度,,"{""guest_ac"": 22, ""study_ac"": 25}",,0,living
+R2151,switch,小栖，启动客厅扫地机,,"{""vacuum"": 1}",,0,living
+R2152,switch,帮我停止主卧空调,,"{""master_ac"": 0}",,0,living
+R2153,switch,书房台灯关一下,,"{""study_lamp"": 0}",,0,living
+R2154,switch,书房净化器开一下,,"{""study_purifier"": 1}",,0,living
+R2155,compound,小栖，打开厨房照明灯，关闭卫生间照明灯,,"{""kitchen_light"": 80, ""bath_light"": 0}",,0,living
+R2156,query,小栖，查看主卧加湿器,,{},master_humidifier,0,living
+R2157,value,小栖，主卧窗帘设为75%,,"{""master_curtain"": 75}",,0,living
+R2158,guard,主卧窗帘开到110%,,{},,1,living
+R2159,value,帮我把主卧加湿器调到35%,,"{""master_humidifier"": 35}",,0,living
+R2160,query,客厅扫地机开着吗,,{},vacuum,0,living
+R2161,query,帮我查看卫生间照明灯,,{},bath_light,0,living
+R2162,compound,打开书房空调，关闭客厅扫地机,,"{""study_ac"": 26, ""vacuum"": 0}",,0,living
+R2163,scope,帮我查询厨房所有设备状态,,{},"kitchen_light,kitchen_fan",0,living
+R2164,switch,打开主卧空调,,"{""master_ac"": 26}",,0,living
+R2165,compound,帮我关掉次卧空调然后开启客厅窗帘,,"{""guest_ac"": 0, ""curtain"": 100}",,0,living
+R2166,compound,打开主卧床头灯，关闭卫生间排风扇,,"{""master_lamp"": 45, ""bath_fan"": 0}",,0,living
+R2167,switch,帮我关掉客厅电视,,"{""tv"": 0}",,0,living
+R2168,value,帮我把主卧加湿器调到70%,,"{""master_humidifier"": 70}",,0,living
+R2169,switch,小栖，关闭书房净化器,,"{""study_purifier"": 0}",,0,living
+R2170,switch,小栖，打开次卧窗帘,,"{""guest_curtain"": 100}",,0,living
+R2171,value,小栖，把客厅空调调到19度,,"{""ac"": 19}",,0,living
+R2172,compound,小栖，打开主卧空调，关闭书房空调,,"{""master_ac"": 26, ""study_ac"": 0}",,0,living
+R2173,compound,帮我打开客厅窗帘，关闭主卧空调,,"{""curtain"": 100, ""master_ac"": 0}",,0,living
+R2174,query,小栖，查看次卧窗帘,,{},guest_curtain,0,living
+R2175,switch,小栖，停止主卧空调,,"{""master_ac"": 0}",,0,living
+R2176,compound,帮我打开主卧加湿器，关闭厨房照明灯,,"{""master_humidifier"": 50, ""kitchen_light"": 0}",,0,living
+R2177,switch,启动书房空调,,"{""study_ac"": 26}",,0,living
+R2178,value,把卫生间照明灯调到50%,,"{""bath_light"": 50}",,0,living
+R2179,value,把客厅加湿器调到55%,,"{""humidifier"": 55}",,0,living
+R2180,value,主卧窗帘设为35%,,"{""master_curtain"": 35}",,0,living
+R2181,compound,帮我关掉客厅加湿器然后开启主卧床头灯,,"{""humidifier"": 0, ""master_lamp"": 45}",,0,living
+R2182,query,帮我客厅电视现在怎么样,,{},tv,0,living
+R2183,value,帮我主卧加湿器设为60%,,"{""master_humidifier"": 60}",,0,living
+R2184,compound,打开主卧床头灯，关闭厨房照明灯,,"{""master_lamp"": 45, ""kitchen_light"": 0}",,0,living
+R2185,compound,关掉书房主灯然后开启客厅音箱,,"{""study_light"": 0, ""speaker"": 30}",,0,living
+R2186,value,帮我把书房台灯调到100%,,"{""study_lamp"": 100}",,0,living
+R2187,value,客厅加湿器设为40%,,"{""humidifier"": 40}",,0,living
+R2188,query,查看书房台灯,,{},study_lamp,0,living
+R2189,switch,关闭卫生间照明灯,,"{""bath_light"": 0}",,0,living
+R2190,guard,明早打开主卧窗帘,,{},,1,living
+R2191,guard,主卧加湿器设为80%,,{},,1,living
+R2192,switch,小栖，客厅音箱开一下,,"{""speaker"": 30}",,0,living
+R2193,compound,小栖，关掉主卧空调然后开启客厅主灯,,"{""master_ac"": 0, ""light"": 80}",,0,living
+R2194,switch,小栖，把客厅落地灯打开,,"{""lamp"": 45}",,0,living
+R2195,compound,关掉次卧主灯然后开启书房主灯,,"{""guest_light"": 0, ""study_light"": 80}",,0,living
+R2196,compound,关掉主卧空调然后开启次卧窗帘,,"{""master_ac"": 0, ""guest_curtain"": 100}",,0,living
+R2197,switch,帮我关掉客厅窗帘,,"{""curtain"": 0}",,0,living
+R2198,query,小栖，查询客厅电视状态,,{},tv,0,living
+R2199,switch,帮我打开主卧床头灯,,"{""master_lamp"": 45}",,0,living
+R2200,switch,小栖，把书房台灯关掉,,"{""study_lamp"": 0}",,0,living
+R2201,compound,打开次卧主灯，关闭客厅空调,,"{""guest_light"": 80, ""ac"": 0}",,0,living
+R2202,switch,帮我开启客厅落地灯,,"{""lamp"": 45}",,0,living
+R2203,switch,小栖，把书房空调打开,,"{""study_ac"": 26}",,0,living
+R2204,switch,帮我客厅净化器关一下,,"{""purifier"": 0}",,0,living
+R2205,guard,关闭卧室的灯，厨房空调调到25度,,{},,1,living
+R2206,query,卫生间照明灯现在怎么样,,{},bath_light,0,living
+R2207,switch,客厅窗帘开一下,,"{""curtain"": 100}",,0,living
+R2208,value,把主卧加湿器调到35%,,"{""master_humidifier"": 35}",,0,living
+R2209,query,帮我书房主灯开着吗,,{},study_light,0,living
+R2210,switch,启动书房台灯,,"{""study_lamp"": 45}",,0,living
+R2211,compound,打开客厅落地灯，关闭厨房排风扇,,"{""lamp"": 45, ""kitchen_fan"": 0}",,0,living
+R2212,switch,小栖，启动书房空调,,"{""study_ac"": 26}",,0,living
+R2213,compound,帮我打开客厅落地灯，关闭主卧加湿器,,"{""lamp"": 45, ""master_humidifier"": 0}",,0,living
+R2214,switch,帮我关闭客厅音箱,,"{""speaker"": 0}",,0,living
+R2215,switch,帮我开启书房主灯,,"{""study_light"": 80}",,0,living
+R2216,switch,小栖，主卧空调开一下,,"{""master_ac"": 26}",,0,living
+R2217,switch,关掉客厅加湿器,,"{""humidifier"": 0}",,0,living
+R2218,switch,帮我关闭次卧主灯,,"{""guest_light"": 0}",,0,living
+R2219,switch,帮我关掉书房主灯,,"{""study_light"": 0}",,0,living
+R2220,query,厨房照明灯现在怎么样,,{},kitchen_light,0,living
+R2221,query,小栖，客厅加湿器开着吗,,{},humidifier,0,living
+R2222,switch,小栖，客厅主灯关一下,,"{""light"": 0}",,0,living
+R2223,switch,小栖，关闭次卧主灯,,"{""guest_light"": 0}",,0,living
+R2224,compound,关掉厨房排风扇然后开启客厅加湿器,,"{""kitchen_fan"": 0, ""humidifier"": 50}",,0,living
+R2225,query,小栖，查询主卧空调状态,,{},master_ac,0,living
+R2226,switch,小栖，厨房照明灯关一下,,"{""kitchen_light"": 0}",,0,living
+R2227,switch,帮我停止主卧床头灯,,"{""master_lamp"": 0}",,0,living
+R2228,switch,客厅空调关一下,,"{""ac"": 0}",,0,living
+R2229,scope,小栖，查询所有设备状态,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier,master_light,master_lamp,master_ac,master_curtain,master_humidifier,guest_light,guest_ac,guest_curtain,study_light,study_lamp,study_ac,study_purifier,kitchen_light,kitchen_fan,bath_light,bath_fan",0,living
+R2230,compound,帮我关掉主卧空调然后开启客厅主灯,,"{""master_ac"": 0, ""light"": 80}",,0,living
+R2231,switch,帮我主卧空调关一下,,"{""master_ac"": 0}",,0,living
+R2232,compound,小栖，关掉客厅落地灯然后开启主卧加湿器,,"{""lamp"": 0, ""master_humidifier"": 50}",,0,living
+R2233,query,小栖，查看客厅空调,,{},ac,0,living
+R2234,value,帮我把客厅空调调到19度,,"{""ac"": 19}",,0,living
+R2235,query,查看厨房照明灯,,{},kitchen_light,0,living
+R2236,query,小栖，查看客厅落地灯,,{},lamp,0,living
+R2237,guard,帮我开灯，查询厨房排风扇状态,,{},,1,living
+R2238,switch,小栖，关闭客厅音箱,,"{""speaker"": 0}",,0,living
+R2239,switch,帮我关掉客厅扫地机,,"{""vacuum"": 0}",,0,living
+R2240,value,小栖，主卧空调设为16度,,"{""master_ac"": 16}",,0,living
+R2241,value,帮我主卧窗帘设为35%,,"{""master_curtain"": 35}",,0,living
+R2242,switch,帮我开启次卧主灯,,"{""guest_light"": 80}",,0,living
+R2243,switch,关掉客厅空调,,"{""ac"": 0}",,0,living
+R2244,value,客厅音箱设为75%,,"{""speaker"": 75}",,0,living

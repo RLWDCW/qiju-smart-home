@@ -1,0 +1,50 @@
+﻿mode,id,text,scene,actions,query,reject,pred_scene,pred_actions,pred_query,message,route
+laya,R0031,小栖，书房有点热,,"{""study_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0037,帮我客厅有点热,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0166,开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0200,小栖，客厅有点热,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0315,帮我主卧有点热,,"{""master_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0317,小栖，观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0404,帮我我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0484,书房太暗了,,"{""study_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0489,小栖，切换离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0550,我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0584,晚安,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0691,我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0764,帮我离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0782,小栖，次卧太暗了,,"{""guest_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0788,帮我次卧太暗了,,"{""guest_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0793,阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R0863,帮我次卧有点热,,"{""guest_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1017,主卧太暗了,,"{""master_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1024,帮我切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1057,小栖，主卧有点热,,"{""master_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1076,帮我开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1085,切换离家模式,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1115,帮我书房有点热,,"{""study_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1175,帮我我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1208,帮我早上好,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 50, ""master_lamp"": 0, ""master_curtain"": 100, ""master_humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1220,次卧太暗了,,"{""guest_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1224,帮我客厅太暗了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1227,小栖，次卧有点热,,"{""guest_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1307,小栖，我要去上班,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1332,切换观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1356,客厅有点热,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1497,书房有点热,,"{""study_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1498,帮我观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1516,帮我书房太暗了,,"{""study_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1560,帮我主卧太暗了,,"{""master_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1575,小栖，切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1619,客厅太暗了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1759,切换阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1780,观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1840,次卧有点热,,"{""guest_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1856,小栖，阅读模式,read,"{""study_light"": 65, ""study_lamp"": 100, ""study_ac"": 26, ""study_purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1912,主卧有点热,,"{""master_ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1921,小栖，主卧太暗了,,"{""master_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1947,小栖，书房太暗了,,"{""study_light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R1971,小栖，我出门了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 0, ""master_ac"": 0, ""master_curtain"": 0, ""master_humidifier"": 0, ""guest_light"": 0, ""guest_ac"": 0, ""guest_curtain"": 0, ""study_light"": 0, ""study_lamp"": 0, ""study_ac"": 0, ""study_purifier"": 0, ""kitchen_light"": 0, ""kitchen_fan"": 0, ""bath_light"": 0, ""bath_fan"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R2044,小栖，客厅太暗了,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R2074,小栖，开启影院模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R2119,小栖，晚安,sleep,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0, ""master_light"": 0, ""master_lamp"": 10, ""master_curtain"": 0, ""master_ac"": 26, ""master_humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya
+laya,R2121,小栖，切换观影模式,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,laya

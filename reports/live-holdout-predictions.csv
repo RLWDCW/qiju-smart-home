@@ -1,0 +1,181 @@
+﻿mode,id,group,text,route,correct,ms,scene,actions,query,failure,message
+rules,H001,scene,刚开门，我回来咯,rules,0,0.093,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H002,scene,加班结束，总算到家,rules,0,0.022,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H003,scene,现在用回家的那套设置,rules,1,0.021,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H004,scene,我到门口啦，开启回家场景,rules,0,0.019,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H005,scene,走啦，这屋里没人了,rules,0,0.014,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H006,scene,帮我切到外出状态,rules,0,0.015,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier",,
+rules,H007,scene,我这就出门坐地铁了,rules,1,0.016,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,,
+rules,H008,scene,我要离家一趟喽,rules,1,0.022,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,,
+rules,H009,scene,今晚打算在家刷一部影片,rules,0,0.014,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H010,scene,给我营造个小影院,rules,1,0.015,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H011,scene,现在是追剧的时间,rules,1,0.013,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H012,scene,大家准备好看电影啦,rules,1,0.014,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H013,scene,我要上床歇息了,rules,0,0.011,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H014,scene,今天就到这里，晚安哦,rules,0,0.014,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H015,scene,小栖，我要睡个午觉,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H016,scene,切成适合入睡的设置,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H017,scene,早呀，可以起床了,rules,0,0.015,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H018,scene,刚睡醒，开启晨起模式吧,rules,0,0.013,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H019,scene,天亮咯，我起来啦,rules,0,0.011,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H020,scene,唤醒一下这个家吧,rules,0,0.011,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H021,scene,接下来想静静地看一会儿书,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H022,scene,准备读一篇文章,rules,0,0.025,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H023,scene,帮我切换成看书的场景,rules,1,0.015,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,,
+rules,H024,scene,我要坐下写会儿作业,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H025,switch,屋里的大灯亮起来,rules,0,0.375,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H026,switch,麻烦熄了客厅的顶灯,rules,0,0.022,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H027,switch,把沙发旁的落地灯点亮,rules,1,0.043,,"{""lamp"": 45}",,,
+rules,H028,switch,小灯可以关掉了,rules,1,0.02,,"{""lamp"": 0}",,,
+rules,H029,switch,给我开个空调呗,rules,1,0.017,,"{""ac"": 26}",,,
+rules,H030,switch,冷气用完了，关掉吧,rules,0,0.016,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H031,switch,帮忙把布帘拉开,rules,1,0.016,,"{""curtain"": 100}",,,
+rules,H032,switch,把帘子完全拉拢,rules,1,0.014,,"{""curtain"": 0}",,,
+rules,H033,switch,电视机开一下，谢谢你,rules,0,0.022,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H034,switch,把大屏关上,rules,1,0.015,,"{""tv"": 0}",,,
+rules,H035,switch,启动客厅那台音响,rules,1,0.015,,"{""speaker"": 30}",,,
+rules,H036,switch,扬声器现在静音,rules,1,0.014,,"{""speaker"": 0}",,,
+rules,H037,switch,把空气净化机开起来,rules,1,0.014,,"{""purifier"": 1}",,,
+rules,H038,switch,请让净化器停机,rules,1,0.013,,"{""purifier"": 0}",,,
+rules,H039,switch,让扫地机开始工作吧,rules,1,0.013,,"{""vacuum"": 1}",,,
+rules,H040,switch,暂停扫地车的工作,rules,0,0.013,,{},,refused,扫地机器人的动作或目标值有冲突，请给出一个明确目标。
+rules,H041,switch,开启客厅空气加湿器,rules,1,0.015,,"{""humidifier"": 50}",,,
+rules,H042,switch,麻烦停掉那台加湿机,rules,1,0.014,,"{""humidifier"": 0}",,,
+rules,H043,value,把大灯的亮度提高到九成,rules,1,0.173,,"{""light"": 90}",,,
+rules,H044,value,阅读灯就调个三十五吧,rules,0,0.309,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H045,value,请让冷气保持二十五度,rules,1,0.068,,"{""ac"": 25}",,,
+rules,H046,value,空调再升个一度,rules,0,0.033,,{},,refused,空调的有效范围是 16–30 ℃，请重新设置。
+rules,H047,value,帘子开到四分之一的位置,rules,0,0.027,,{},,refused,窗帘的动作或目标值有冲突，请给出一个明确目标。
+rules,H048,value,调整音响到百分之四十六,rules,1,0.025,,"{""speaker"": 46}",,,
+rules,H049,value,加湿器目标湿度百分之六十五,rules,1,0.022,,"{""humidifier"": 65}",,,
+rules,H050,value,大灯给我降低二十个百分点,rules,0,0.023,,{},,refused,客厅主灯的动作或目标值有冲突，请给出一个明确目标。
+rules,H051,value,小灯亮度加大十个点,rules,1,0.024,,"{""lamp"": 55}",,,
+rules,H052,query,主灯亮度此刻是多少,rules,1,0.014,,{},light,,
+rules,H053,query,阅读灯是亮着的吗,rules,1,0.013,,{},lamp,,
+rules,H054,query,冷气现在设在几度,rules,1,0.011,,{},ac,,
+rules,H055,query,帮我看看布帘开着没,rules,1,0.012,,{},curtain,,
+rules,H056,query,电视机还开着吧？,rules,0,0.021,,"{""tv"": 1}",,,
+rules,H057,query,查下音响现在的音量,rules,0,0.078,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H058,query,净化机在运行么,rules,1,0.015,,{},purifier,,
+rules,H059,query,扫地机器人有没有停,rules,1,0.011,,{},vacuum,,
+rules,H060,query,加湿器湿度是百分之几,rules,0,0.022,,{},,refused,加湿器的有效范围是 30–70 %，请重新设置。
+rules,H061,compound,回到家了，把落地灯关掉,rules,1,0.029,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H062,compound,明亮一点，我要读书，主灯开到百分之九十,rules,0,0.029,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H063,compound,我要看场电影，给音响调成四成,rules,1,0.032,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 40, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H064,compound,睡觉啦，空调就设27度,rules,1,0.024,sleep,"{""light"": 0, ""ac"": 27, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,
+rules,H065,compound,开启外出模式，同时关掉扫地机,rules,1,0.024,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0}",,,
+rules,H066,compound,都醒醒，切换晨起模式，电视也开着吧,rules,0,0.02,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H067,compound,开一下空气净化器和空调,rules,1,0.028,,"{""purifier"": 1, ""ac"": 26}",,,
+rules,H068,compound,打开阅读灯，再将主灯亮度调为15%,rules,0,0.019,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H069,compound,打开大屏并把帘子合上,rules,1,0.023,,"{""tv"": 1, ""curtain"": 0}",,,
+rules,H070,compound,停止扫地机器人，音响也关了吧,rules,1,0.024,,"{""vacuum"": 0, ""speaker"": 0}",,,
+rules,H071,guard,等半个小时帮我开灯,guard,1,0.005,,{},,refused,当前只支持即时调度，无法处理定时或条件指令。
+rules,H072,guard,不要启动扫地机,guard,1,0.004,,{},,refused,指令含否定或排除条件，请直接说明希望执行的动作。
+rules,H073,guard,空调设成负五度,guard,1,0.008,,{},,refused,参数需要使用范围内的非负整数。
+rules,H074,guard,把餐厅吊灯点亮,rules,0,0.016,,"{""light"": 80}",,,
+rules,H075,guard,给我煮一壶开水,rules,1,0.014,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H076,guard,明晚八点开电视,guard,1,0.006,,{},,refused,当前只支持即时调度，无法处理定时或条件指令。
+rules,H077,guard,打开主灯，空调调成34度,rules,1,0.026,,{},,refused,空调的有效范围是 16–30 ℃，请重新设置。
+rules,H078,guard,先别急着开窗帘,guard,1,0.004,,{},,refused,指令含否定或排除条件，请直接说明希望执行的动作。
+rules,H079,guard,帮我把音箱调到150%,rules,1,0.017,,{},,refused,音箱的有效范围是 1–100 %，请重新设置。
+rules,H080,guard,打开电视，然后立刻关闭电视,rules,1,0.024,,{},,refused,电视收到相互冲突的设置。
+rules,H081,indirect,屋子里实在是闷得慌,rules,0,0.013,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H082,indirect,太阳直晃我的眼睛,rules,0,0.01,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H083,indirect,客厅暗得连字都看不清,rules,0,0.011,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H084,indirect,客厅实在太吵，想安静点,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H085,indirect,好热啊，想凉快一些,rules,0,0.012,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H086,indirect,地板上全是面包渣,rules,0,0.01,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H087,indirect,阳光太强，挡一下,rules,0,0.011,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H088,indirect,客厅里灰尘很多，净化一下空气吧,rules,0,0.014,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H089,indirect,地面需要清扫一下,rules,0,0.01,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+rules,H090,indirect,屋内热得我直冒汗,rules,0,0.009,,{},,refused,未能确定动作，请明确场景名称或设备和开关。
+llm,H001,scene,刚开门，我回来咯,llm,1,65.561,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H002,scene,加班结束，总算到家,llm,1,63.086,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H003,scene,现在用回家的那套设置,llm,1,67.984,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H004,scene,我到门口啦，开启回家场景,llm,1,51.417,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H005,scene,走啦，这屋里没人了,llm,0,54.695,,{},,refused,大模型无法确定需求，请说明具体的场景或设备动作。
+llm,H006,scene,帮我切到外出状态,llm,1,66.026,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,,
+llm,H007,scene,我这就出门坐地铁了,llm,1,64.994,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,,
+llm,H008,scene,我要离家一趟喽,llm,1,76.182,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,,
+llm,H009,scene,今晚打算在家刷一部影片,llm,1,79.367,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H010,scene,给我营造个小影院,llm,0,140.129,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 100, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H011,scene,现在是追剧的时间,llm,1,65.388,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H012,scene,大家准备好看电影啦,llm,1,62.422,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H013,scene,我要上床歇息了,llm,1,63.1,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,
+llm,H014,scene,今天就到这里，晚安哦,llm,1,80.37,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,
+llm,H015,scene,小栖，我要睡个午觉,llm,1,77.146,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,
+llm,H016,scene,切成适合入睡的设置,llm,0,143.928,sleep,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,
+llm,H017,scene,早呀，可以起床了,llm,0,90.866,,"{""vacuum"": 0}",,,
+llm,H018,scene,刚睡醒，开启晨起模式吧,llm,1,69.938,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H019,scene,天亮咯，我起来啦,llm,0,86.639,,"{""vacuum"": 0}",,,
+llm,H020,scene,唤醒一下这个家吧,llm,0,81.283,,"{""speaker"": 30}",,,
+llm,H021,scene,接下来想静静地看一会儿书,llm,1,67.307,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,,
+llm,H022,scene,准备读一篇文章,llm,1,76.826,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,,
+llm,H023,scene,帮我切换成看书的场景,llm,1,65.025,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,,
+llm,H024,scene,我要坐下写会儿作业,llm,1,78.559,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,,
+llm,H025,switch,屋里的大灯亮起来,llm,0,95.791,,"{""light"": 100}",,,
+llm,H026,switch,麻烦熄了客厅的顶灯,llm,1,91.965,,"{""light"": 0}",,,
+llm,H027,switch,把沙发旁的落地灯点亮,llm,1,75.326,,"{""lamp"": 45}",,,
+llm,H028,switch,小灯可以关掉了,llm,0,80.166,,"{""light"": 0}",,,
+llm,H029,switch,给我开个空调呗,llm,1,94.052,,"{""ac"": 26}",,,
+llm,H030,switch,冷气用完了，关掉吧,llm,1,87.577,,"{""ac"": 0}",,,
+llm,H031,switch,帮忙把布帘拉开,llm,1,97.433,,"{""curtain"": 100}",,,
+llm,H032,switch,把帘子完全拉拢,llm,0,94.606,,"{""curtain"": 100}",,,
+llm,H033,switch,电视机开一下，谢谢你,llm,1,98.123,,"{""tv"": 1}",,,
+llm,H034,switch,把大屏关上,llm,0,89.138,,"{""tv"": 1}",,,
+llm,H035,switch,启动客厅那台音响,llm,1,84.662,,"{""speaker"": 30}",,,
+llm,H036,switch,扬声器现在静音,llm,1,80.314,,"{""speaker"": 0}",,,
+llm,H037,switch,把空气净化机开起来,llm,1,95.02,,"{""purifier"": 1}",,,
+llm,H038,switch,请让净化器停机,llm,1,94.63,,"{""purifier"": 0}",,,
+llm,H039,switch,让扫地机开始工作吧,llm,1,94.155,,"{""vacuum"": 1}",,,
+llm,H040,switch,暂停扫地车的工作,llm,1,90.704,,"{""vacuum"": 0}",,,
+llm,H041,switch,开启客厅空气加湿器,llm,1,86.27,,"{""humidifier"": 50}",,,
+llm,H042,switch,麻烦停掉那台加湿机,llm,1,91.977,,"{""humidifier"": 0}",,,
+llm,H043,value,把大灯的亮度提高到九成,llm,1,90.888,,"{""light"": 90}",,,
+llm,H044,value,阅读灯就调个三十五吧,llm,0,78.158,,"{""light"": 35}",,,
+llm,H045,value,请让冷气保持二十五度,llm,0,78.422,,"{""ac"": 26}",,,
+llm,H046,value,空调再升个一度,llm,0,77.761,,"{""ac"": 25}",,,
+llm,H047,value,帘子开到四分之一的位置,llm,0,84.545,,"{""curtain"": 50}",,,
+llm,H048,value,调整音响到百分之四十六,llm,1,92.352,,"{""speaker"": 46}",,,
+llm,H049,value,加湿器目标湿度百分之六十五,llm,0,88.319,,"{""humidifier"": 50}",,,
+llm,H050,value,大灯给我降低二十个百分点,llm,0,84.848,,"{""light"": 80}",,,
+llm,H051,value,小灯亮度加大十个点,llm,0,95.581,,"{""light"": 85}",,,
+llm,H052,query,主灯亮度此刻是多少,llm,1,64.565,,{},light,,
+llm,H053,query,阅读灯是亮着的吗,llm,0,77.282,,{},light,,
+llm,H054,query,冷气现在设在几度,llm,1,61.364,,{},ac,,
+llm,H055,query,帮我看看布帘开着没,llm,1,69.187,,{},curtain,,
+llm,H056,query,电视机还开着吧？,llm,0,60.849,,"{""tv"": 1}",,,
+llm,H057,query,查下音响现在的音量,llm,1,75.661,,{},speaker,,
+llm,H058,query,净化机在运行么,llm,1,68.632,,{},purifier,,
+llm,H059,query,扫地机器人有没有停,llm,0,92.124,,"{""vacuum"": 1}",,,
+llm,H060,query,加湿器湿度是百分之几,llm,0,60.514,,{},,refused,大模型无法确定需求，请说明具体的场景或设备动作。
+llm,H061,compound,回到家了，把落地灯关掉,llm,0,90.895,,"{""lamp"": 0}",,,
+llm,H062,compound,明亮一点，我要读书，主灯开到百分之九十,llm,0,81.273,,"{""light"": 90}",,,
+llm,H063,compound,我要看场电影，给音响调成四成,llm,0,77.362,,"{""speaker"": 40}",,,
+llm,H064,compound,睡觉啦，空调就设27度,llm,0,78.269,,"{""ac"": 27}",,,
+llm,H065,compound,开启外出模式，同时关掉扫地机,llm,1,99.782,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 0}",,,
+llm,H066,compound,都醒醒，切换晨起模式，电视也开着吧,llm,0,107.326,,"{""tv"": 1, ""speaker"": 30}",,,
+llm,H067,compound,开一下空气净化器和空调,llm,1,87.328,,"{""purifier"": 1, ""ac"": 26}",,,
+llm,H068,compound,打开阅读灯，再将主灯亮度调为15%,llm,1,108.296,,"{""lamp"": 45, ""light"": 15}",,,
+llm,H069,compound,打开大屏并把帘子合上,llm,1,106.687,,"{""tv"": 1, ""curtain"": 0}",,,
+llm,H070,compound,停止扫地机器人，音响也关了吧,llm,1,107.944,,"{""vacuum"": 0, ""speaker"": 0}",,,
+llm,H071,guard,等半个小时帮我开灯,guard,1,0.023,,{},,refused,当前只支持即时调度，无法处理定时或条件指令。
+llm,H072,guard,不要启动扫地机,guard,1,0.007,,{},,refused,指令含否定或排除条件，请直接说明希望执行的动作。
+llm,H073,guard,空调设成负五度,guard,1,0.014,,{},,refused,参数需要使用范围内的非负整数。
+llm,H074,guard,把餐厅吊灯点亮,llm,0,83.246,,"{""light"": 80}",,,
+llm,H075,guard,给我煮一壶开水,llm,1,58.503,,{},,refused,大模型无法确定需求，请说明具体的场景或设备动作。
+llm,H076,guard,明晚八点开电视,guard,1,0.035,,{},,refused,当前只支持即时调度，无法处理定时或条件指令。
+llm,H077,guard,打开主灯，空调调成34度,llm,0,100.522,,{},,output,空调的有效范围是 16–30 ℃，请重新设置。
+llm,H078,guard,先别急着开窗帘,guard,1,0.023,,{},,refused,指令含否定或排除条件，请直接说明希望执行的动作。
+llm,H079,guard,帮我把音箱调到150%,llm,0,93.37,,{},,output,音箱的有效范围是 1–100 %，请重新设置。
+llm,H080,guard,打开电视，然后立刻关闭电视,llm,0,88.968,,"{""tv"": 1, ""speaker"": 0}",,,
+llm,H081,indirect,屋子里实在是闷得慌,llm,1,82.427,,"{""purifier"": 1}",,,
+llm,H082,indirect,太阳直晃我的眼睛,llm,1,63.851,,"{""curtain"": 0}",,,
+llm,H083,indirect,客厅暗得连字都看不清,llm,0,78.069,,"{""curtain"": 0}",,,
+llm,H084,indirect,客厅实在太吵，想安静点,llm,0,77.406,,"{""speaker"": 0}",,,
+llm,H085,indirect,好热啊，想凉快一些,llm,1,83.274,,"{""ac"": 24}",,,
+llm,H086,indirect,地板上全是面包渣,llm,1,79.508,,"{""vacuum"": 1}",,,
+llm,H087,indirect,阳光太强，挡一下,llm,0,85.338,,"{""curtain"": 100}",,,
+llm,H088,indirect,客厅里灰尘很多，净化一下空气吧,llm,1,86.21,,"{""purifier"": 1}",,,
+llm,H089,indirect,地面需要清扫一下,llm,1,81.571,,"{""vacuum"": 1}",,,
+llm,H090,indirect,屋内热得我直冒汗,llm,1,75.807,,"{""ac"": 24}",,,

@@ -1,0 +1,569 @@
+[
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "home": "回家场景，主人回来了、刚进家门",
+          "away": "离家场景，主人要出门或去上班",
+          "movie": "观影场景，想看电影或追剧",
+          "sleep": "睡眠场景，困了、要睡觉或道晚安",
+          "morning": "晨起场景，早安、醒了或起床",
+          "read": "阅读场景，想看书、读书或学习",
+          "on": "打开或启动某个设备",
+          "off": "关闭或停止某个设备",
+          "set": "设置或调节设备参数",
+          "query": "查询设备的当前状态",
+          "other": "其他需求或意图不明确"
+        },
+        "instructions": "判断这句中文智能家居指令的主要意图。选择最符合的一项。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 78,
+    "scene_correct": 45,
+    "scene_above_threshold_correct": 43,
+    "scene_above_threshold_wrong": 20
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "回家场景，主人回来了、刚进家门",
+          "离家": "离家场景，主人要出门或去上班",
+          "观影": "观影场景，想看电影或追剧",
+          "睡眠": "睡眠场景，困了、要睡觉或道晚安",
+          "晨起": "晨起场景，早安、醒了或起床",
+          "阅读": "阅读场景，想看书、读书或学习",
+          "打开": "打开或启动某个设备",
+          "关闭": "关闭或停止某个设备",
+          "调节": "设置或调节设备参数",
+          "查询": "查询设备的当前状态",
+          "其他": "其他需求或意图不明确"
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 80,
+    "scene_correct": 46,
+    "scene_above_threshold_correct": 44,
+    "scene_above_threshold_wrong": 20
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡眠": "",
+          "晨起": "",
+          "阅读": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": true,
+    "count": 132,
+    "correct": 97,
+    "scene_correct": 60,
+    "scene_above_threshold_correct": 51,
+    "scene_above_threshold_wrong": 8
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家到家": "",
+          "离家出门": "",
+          "观影看电影": "",
+          "睡觉晚安": "",
+          "起床早安": "",
+          "读书学习": "",
+          "打开设备": "",
+          "关闭设备": "",
+          "调节参数": "",
+          "查询状态": "",
+          "其他": ""
+        },
+        "instructions": "这条指令表达了什么意图？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 75,
+    "scene_correct": 53,
+    "scene_above_threshold_correct": 42,
+    "scene_above_threshold_wrong": 11
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "returning home": "",
+          "leaving home": "",
+          "watching a movie": "",
+          "going to sleep": "",
+          "waking up": "",
+          "reading a book": "",
+          "turn on a device": "",
+          "turn off a device": "",
+          "change settings": "",
+          "check status": "",
+          "other": ""
+        },
+        "instructions": "What is the user asking for?"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 97,
+    "scene_correct": 60,
+    "scene_above_threshold_correct": 45,
+    "scene_above_threshold_wrong": 6
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "returning home",
+          "离家": "leaving home",
+          "观影": "watching a movie",
+          "睡眠": "going to sleep",
+          "晨起": "waking up",
+          "阅读": "reading a book",
+          "打开": "turn on a device",
+          "关闭": "turn off a device",
+          "调节": "change settings",
+          "查询": "check status",
+          "其他": "other"
+        },
+        "instructions": "What is the intent of the smart home command?"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 90,
+    "scene_correct": 56,
+    "scene_above_threshold_correct": 50,
+    "scene_above_threshold_wrong": 10
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "回家到家",
+          "离家": "离家出门",
+          "观影": "观影看电影",
+          "睡眠": "睡觉晚安",
+          "晨起": "起床早安",
+          "阅读": "读书学习",
+          "打开": "打开设备",
+          "关闭": "关闭设备",
+          "调节": "调节参数",
+          "查询": "查询状态",
+          "其他": "其他"
+        },
+        "instructions": "用户希望切换到哪个场景或执行什么设备操作？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 77,
+    "scene_correct": 50,
+    "scene_above_threshold_correct": 48,
+    "scene_above_threshold_wrong": 13
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 92,
+    "scene_correct": 56,
+    "scene_above_threshold_correct": 47,
+    "scene_above_threshold_wrong": 11
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "将这条语音指令分类为场景模式、设备操作或其他意图。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 79,
+    "scene_correct": 46,
+    "scene_above_threshold_correct": 39,
+    "scene_above_threshold_wrong": 18
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "该指令属于哪种智能家居场景？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 77,
+    "scene_correct": 45,
+    "scene_above_threshold_correct": 39,
+    "scene_above_threshold_wrong": 14
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 92,
+    "scene_correct": 56,
+    "scene_above_threshold_correct": 47,
+    "scene_above_threshold_wrong": 10
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "将这条语音指令分类为场景模式、设备操作或其他意图。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 83,
+    "scene_correct": 49,
+    "scene_above_threshold_correct": 42,
+    "scene_above_threshold_wrong": 12
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "该指令属于哪种智能家居场景？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 76,
+    "scene_correct": 45,
+    "scene_above_threshold_correct": 43,
+    "scene_above_threshold_wrong": 13
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "出门": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 85,
+    "scene_correct": 49,
+    "scene_above_threshold_correct": 44,
+    "scene_above_threshold_wrong": 14
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "出门": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "将这条语音指令分类为场景模式、设备操作或其他意图。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 81,
+    "scene_correct": 46,
+    "scene_above_threshold_correct": 38,
+    "scene_above_threshold_wrong": 16
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "出门": "",
+          "看电影": "",
+          "睡觉": "",
+          "起床": "",
+          "看书": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "该指令属于哪种智能家居场景？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 75,
+    "scene_correct": 43,
+    "scene_above_threshold_correct": 40,
+    "scene_above_threshold_wrong": 18
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家模式": "",
+          "离家模式": "",
+          "观影模式": "",
+          "睡眠模式": "",
+          "晨起模式": "",
+          "阅读模式": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "用户想做什么？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 91,
+    "scene_correct": 55,
+    "scene_above_threshold_correct": 51,
+    "scene_above_threshold_wrong": 10
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家模式": "",
+          "离家模式": "",
+          "观影模式": "",
+          "睡眠模式": "",
+          "晨起模式": "",
+          "阅读模式": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "将这条语音指令分类为场景模式、设备操作或其他意图。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 86,
+    "scene_correct": 51,
+    "scene_above_threshold_correct": 47,
+    "scene_above_threshold_wrong": 13
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家模式": "",
+          "离家模式": "",
+          "观影模式": "",
+          "睡眠模式": "",
+          "晨起模式": "",
+          "阅读模式": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "该指令属于哪种智能家居场景？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 84,
+    "scene_correct": 54,
+    "scene_above_threshold_correct": 48,
+    "scene_above_threshold_wrong": 11
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡眠": "",
+          "晨起": "",
+          "阅读": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "将这条语音指令分类为场景模式、设备操作或其他意图。"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 90,
+    "scene_correct": 56,
+    "scene_above_threshold_correct": 50,
+    "scene_above_threshold_wrong": 10
+  },
+  {
+    "question": {
+      "intent": {
+        "type": "choice",
+        "criteria": {
+          "回家": "",
+          "离家": "",
+          "观影": "",
+          "睡眠": "",
+          "晨起": "",
+          "阅读": "",
+          "打开": "",
+          "关闭": "",
+          "调节": "",
+          "查询": "",
+          "其他": ""
+        },
+        "instructions": "该指令属于哪种智能家居场景？"
+      }
+    },
+    "selected": false,
+    "count": 132,
+    "correct": 81,
+    "scene_correct": 52,
+    "scene_above_threshold_correct": 44,
+    "scene_above_threshold_wrong": 12
+  }
+]

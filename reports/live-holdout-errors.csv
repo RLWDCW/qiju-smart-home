@@ -1,0 +1,77 @@
+﻿mode,id,text,scene,actions,query,reject,pred_scene,pred_actions,pred_query,message,route
+rules,H001,刚开门，我回来咯,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H002,加班结束，总算到家,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H004,我到门口啦，开启回家场景,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H005,走啦，这屋里没人了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H006,帮我切到外出状态,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},"light,ac,curtain,tv,lamp,speaker,purifier,vacuum,humidifier",,rules
+rules,H009,今晚打算在家刷一部影片,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H013,我要上床歇息了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H014,今天就到这里，晚安哦,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H015,小栖，我要睡个午觉,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H016,切成适合入睡的设置,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H017,早呀，可以起床了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H018,刚睡醒，开启晨起模式吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H019,天亮咯，我起来啦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H020,唤醒一下这个家吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H021,接下来想静静地看一会儿书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H022,准备读一篇文章,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H024,我要坐下写会儿作业,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H025,屋里的大灯亮起来,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H026,麻烦熄了客厅的顶灯,,"{""light"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H030,冷气用完了，关掉吧,,"{""ac"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H033,电视机开一下，谢谢你,,"{""tv"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H040,暂停扫地车的工作,,"{""vacuum"": 0}",,0,,{},,扫地机器人的动作或目标值有冲突，请给出一个明确目标。,rules
+rules,H044,阅读灯就调个三十五吧,,"{""lamp"": 35}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H046,空调再升个一度,,"{""ac"": 27}",,0,,{},,空调的有效范围是 16–30 ℃，请重新设置。,rules
+rules,H047,帘子开到四分之一的位置,,"{""curtain"": 25}",,0,,{},,窗帘的动作或目标值有冲突，请给出一个明确目标。,rules
+rules,H050,大灯给我降低二十个百分点,,"{""light"": 60}",,0,,{},,客厅主灯的动作或目标值有冲突，请给出一个明确目标。,rules
+rules,H056,电视机还开着吧？,,{},tv,0,,"{""tv"": 1}",,,rules
+rules,H057,查下音响现在的音量,,{},speaker,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H060,加湿器湿度是百分之几,,{},humidifier,0,,{},,加湿器的有效范围是 30–70 %，请重新设置。,rules
+rules,H062,明亮一点，我要读书，主灯开到百分之九十,read,"{""light"": 90, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H066,都醒醒，切换晨起模式，电视也开着吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 1, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H068,打开阅读灯，再将主灯亮度调为15%,,"{""lamp"": 45, ""light"": 15}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H074,把餐厅吊灯点亮,,{},,1,,"{""light"": 80}",,,rules
+rules,H081,屋子里实在是闷得慌,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H082,太阳直晃我的眼睛,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H083,客厅暗得连字都看不清,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H084,客厅实在太吵，想安静点,,"{""tv"": 0, ""speaker"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H085,好热啊，想凉快一些,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H086,地板上全是面包渣,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H087,阳光太强，挡一下,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H088,客厅里灰尘很多，净化一下空气吧,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H089,地面需要清扫一下,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,H090,屋内热得我直冒汗,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+llm,H005,走啦，这屋里没人了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,大模型无法确定需求，请说明具体的场景或设备动作。,llm
+llm,H010,给我营造个小影院,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 35, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 100, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,,llm
+llm,H016,切成适合入睡的设置,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,sleep,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,,llm
+llm,H017,早呀，可以起床了,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""vacuum"": 0}",,,llm
+llm,H019,天亮咯，我起来啦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""vacuum"": 0}",,,llm
+llm,H020,唤醒一下这个家吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""speaker"": 30}",,,llm
+llm,H025,屋里的大灯亮起来,,"{""light"": 80}",,0,,"{""light"": 100}",,,llm
+llm,H028,小灯可以关掉了,,"{""lamp"": 0}",,0,,"{""light"": 0}",,,llm
+llm,H032,把帘子完全拉拢,,"{""curtain"": 0}",,0,,"{""curtain"": 100}",,,llm
+llm,H034,把大屏关上,,"{""tv"": 0}",,0,,"{""tv"": 1}",,,llm
+llm,H044,阅读灯就调个三十五吧,,"{""lamp"": 35}",,0,,"{""light"": 35}",,,llm
+llm,H045,请让冷气保持二十五度,,"{""ac"": 25}",,0,,"{""ac"": 26}",,,llm
+llm,H046,空调再升个一度,,"{""ac"": 27}",,0,,"{""ac"": 25}",,,llm
+llm,H047,帘子开到四分之一的位置,,"{""curtain"": 25}",,0,,"{""curtain"": 50}",,,llm
+llm,H049,加湿器目标湿度百分之六十五,,"{""humidifier"": 65}",,0,,"{""humidifier"": 50}",,,llm
+llm,H050,大灯给我降低二十个百分点,,"{""light"": 60}",,0,,"{""light"": 80}",,,llm
+llm,H051,小灯亮度加大十个点,,"{""lamp"": 55}",,0,,"{""light"": 85}",,,llm
+llm,H053,阅读灯是亮着的吗,,{},lamp,0,,{},light,,llm
+llm,H056,电视机还开着吧？,,{},tv,0,,"{""tv"": 1}",,,llm
+llm,H059,扫地机器人有没有停,,{},vacuum,0,,"{""vacuum"": 1}",,,llm
+llm,H060,加湿器湿度是百分之几,,{},humidifier,0,,{},,大模型无法确定需求，请说明具体的场景或设备动作。,llm
+llm,H061,回到家了，把落地灯关掉,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""lamp"": 0}",,,llm
+llm,H062,明亮一点，我要读书，主灯开到百分之九十,read,"{""light"": 90, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,"{""light"": 90}",,,llm
+llm,H063,我要看场电影，给音响调成四成,movie,"{""light"": 0, ""ac"": 25, ""curtain"": 0, ""tv"": 1, ""lamp"": 15, ""speaker"": 40, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""speaker"": 40}",,,llm
+llm,H064,睡觉啦，空调就设27度,sleep,"{""light"": 0, ""ac"": 27, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,"{""ac"": 27}",,,llm
+llm,H066,都醒醒，切换晨起模式，电视也开着吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 1, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""tv"": 1, ""speaker"": 30}",,,llm
+llm,H074,把餐厅吊灯点亮,,{},,1,,"{""light"": 80}",,,llm
+llm,H077,打开主灯，空调调成34度,,{},,1,,{},,空调的有效范围是 16–30 ℃，请重新设置。,llm
+llm,H079,帮我把音箱调到150%,,{},,1,,{},,音箱的有效范围是 1–100 %，请重新设置。,llm
+llm,H080,打开电视，然后立刻关闭电视,,{},,1,,"{""tv"": 1, ""speaker"": 0}",,,llm
+llm,H083,客厅暗得连字都看不清,,"{""light"": 80}",,0,,"{""curtain"": 0}",,,llm
+llm,H084,客厅实在太吵，想安静点,,"{""tv"": 0, ""speaker"": 0}",,0,,"{""speaker"": 0}",,,llm
+llm,H087,阳光太强，挡一下,,"{""curtain"": 0}",,0,,"{""curtain"": 100}",,,llm

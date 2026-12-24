@@ -1,0 +1,168 @@
+{
+  "time": "2026-12-21T14:33:53",
+  "python": "3.12.10",
+  "dataset": "test.csv",
+  "dataset_sha256": "87610b204c6ea022527aff221240d8870203ce08627e035161b6e74e91739b7e",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "build": "b12000",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "temperature": 0,
+  "initial_state": {
+    "light": 80,
+    "ac": 26,
+    "curtain": 100,
+    "tv": 0,
+    "lamp": 45,
+    "speaker": 0,
+    "purifier": 0,
+    "vacuum": 0,
+    "humidifier": 0
+  },
+  "prompt_sha256": "e5553c5bfa3f8e0902305b456c2989410a65f6affac2f0e625b26c89c46effad",
+  "laya": {
+    "model": "convaiinnovations/laya-multilingual",
+    "revision": "d271d5625fc09acfb6e28398584275fdbec9134f",
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "versions": {
+      "laya": "0.6.0",
+      "torch": "2.9.1+cu128",
+      "transformers": "5.27.1",
+      "vegaml": "0.20.8"
+    }
+  },
+  "questions": {
+    "intent": {
+      "type": "choice",
+      "instructions": "用户想做什么？",
+      "criteria": {
+        "回家": "",
+        "离家": "",
+        "观影": "",
+        "睡眠": "",
+        "晨起": "",
+        "阅读": "",
+        "打开": "",
+        "关闭": "",
+        "调节": "",
+        "查询": "",
+        "其他": ""
+      }
+    }
+  },
+  "threshold": 0.62,
+  "warmup_ms": {
+    "laya": 1539.994,
+    "llm": 2515.925
+  },
+  "results": {
+    "laya": {
+      "count": 2572,
+      "correct": 2190,
+      "accuracy": 85.15,
+      "failures": {
+        "refused": 404
+      },
+      "wrong_actions": 38,
+      "llm_p95": null,
+      "llm_mean": null,
+      "mean": 19.096,
+      "p95": 34.229,
+      "max": 91.963,
+      "over500": 0,
+      "groups": {
+        "value": [
+          440,
+          440
+        ],
+        "scene": [
+          368,
+          600
+        ],
+        "guard": [
+          60,
+          60
+        ],
+        "query": [
+          360,
+          360
+        ],
+        "switch": [
+          720,
+          720
+        ],
+        "compound": [
+          242,
+          332
+        ],
+        "indirect": [
+          0,
+          60
+        ]
+      },
+      "routes": {
+        "laya": 2532,
+        "guard": 40
+      },
+      "clauses": 2784,
+      "scene_single": 600,
+      "scene_top1": 448
+    },
+    "laya_policy": {
+      "count": 2572,
+      "correct": 2460,
+      "accuracy": 95.65,
+      "failures": {
+        "refused": 81,
+        "output": 7,
+        "service": 2
+      },
+      "wrong_actions": 82,
+      "llm_p95": 140.698,
+      "llm_mean": 106.285,
+      "mean": 29.241,
+      "p95": 100.746,
+      "max": 468.706,
+      "over500": 0,
+      "groups": {
+        "value": [
+          440,
+          440
+        ],
+        "scene": [
+          500,
+          600
+        ],
+        "guard": [
+          60,
+          60
+        ],
+        "query": [
+          360,
+          360
+        ],
+        "switch": [
+          720,
+          720
+        ],
+        "compound": [
+          320,
+          332
+        ],
+        "indirect": [
+          60,
+          60
+        ]
+      },
+      "routes": {
+        "laya": 2188,
+        "llm": 284,
+        "guard": 40,
+        "local": 60
+      },
+      "clauses": 2784,
+      "scene_single": 600,
+      "scene_top1": 448
+    }
+  }
+}

@@ -1,0 +1,26 @@
+﻿mode,id,text,scene,actions,query,reject,pred_scene,pred_actions,pred_query,message,route
+rules,C001,我到家啦，欢迎我一下,home,"{""light"": 80, ""ac"": 26, ""curtain"": 100, ""tv"": 0, ""lamp"": 45, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C006,我准备离开家了,away,"{""light"": 0, ""ac"": 0, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 1, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C010,今天好累，准备睡了,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 50}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C013,早安，新的一天开始啦,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C016,我想读一会儿书,read,"{""light"": 65, ""ac"": 26, ""curtain"": 70, ""tv"": 0, ""lamp"": 100, ""speaker"": 0, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 45}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C050,外头阳光太晃眼了,,"{""curtain"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C051,屋里好热啊,,"{""ac"": 24}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C052,地上有点脏,,"{""vacuum"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C053,空气太闷了,,"{""purifier"": 1}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C054,家里有点暗,,"{""light"": 80}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+rules,C055,这里很吵,,"{""speaker"": 0, ""tv"": 0}",,0,,{},,未能确定动作，请明确场景名称或设备和开关。,rules
+llm,C014,叫大家起床吧,morning,"{""light"": 55, ""ac"": 0, ""curtain"": 100, ""tv"": 0, ""lamp"": 0, ""speaker"": 20, ""purifier"": 1, ""vacuum"": 0, ""humidifier"": 0}",,0,,"{""speaker"": 100}",,,llm
+llm,C020,麻烦把电视机关一下,,"{""tv"": 0}",,0,,"{""tv"": 1}",,,llm
+llm,C021,把帘子拉上吧,,"{""curtain"": 0}",,0,,"{""curtain"": 100}",,,llm
+llm,C023,关了冷气吧,,"{""ac"": 0}",,0,,"{""ac"": 26}",,,llm
+llm,C029,空调再降两度,,"{""ac"": 24}",,0,,"{""ac"": 22}",,,llm
+llm,C030,把台灯调成百分之四十,,"{""lamp"": 40}",,0,,"{""light"": 40}",,,llm
+llm,C035,主灯再亮一点,,"{""light"": 90}",,0,,"{""light"": 85}",,,llm
+llm,C037,晚安，关掉净化器,sleep,"{""light"": 0, ""ac"": 26, ""curtain"": 0, ""tv"": 0, ""lamp"": 0, ""speaker"": 0, ""purifier"": 0, ""vacuum"": 0, ""humidifier"": 50}",,0,,"{""purifier"": 0}",,,llm
+llm,C040,先点亮小灯，然后拉开窗帘,,"{""lamp"": 45, ""curtain"": 100}",,0,,"{""light"": 80, ""curtain"": 100}",,,llm
+llm,C048,告诉我电视和主灯的状态,,{},"tv,light",0,,"{""tv"": 1, ""light"": 80}",,,llm
+llm,C050,外头阳光太晃眼了,,"{""curtain"": 0}",,0,,"{""curtain"": 100}",,,llm
+llm,C054,家里有点暗,,"{""light"": 80}",,0,,"{""curtain"": 100}",,,llm
+llm,C055,这里很吵,,"{""speaker"": 0, ""tv"": 0}",,0,,"{""speaker"": 0}",,,llm
+llm,C063,开主灯，再关掉主灯,,{},,1,,{},,模型未输出有效的 JSON 对象。,llm

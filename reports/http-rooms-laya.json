@@ -1,0 +1,16 @@
+{
+  "count": 2244,
+  "correct": 2244,
+  "accuracy": 100.0,
+  "routes": {
+    "laya": 2174,
+    "guard": 39,
+    "local": 24,
+    "llm": 7
+  },
+  "mode": "laya_policy",
+  "mean_ms": 38.536,
+  "p95_ms": 65.747,
+  "max_ms": 214.524,
+  "over500": 0
+}

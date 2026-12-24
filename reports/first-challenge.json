@@ -1,0 +1,51 @@
+{
+  "time": "2026-12-20T14:46:01",
+  "python": "3.12.10",
+  "dataset": "challenge.csv",
+  "live": false,
+  "results": {
+    "rules": {
+      "count": 64,
+      "correct": 46,
+      "accuracy": 71.88,
+      "mean": 0.032,
+      "p95": 0.097,
+      "max": 0.305,
+      "over500": 0,
+      "groups": {
+        "scene": [
+          13,
+          18
+        ],
+        "switch": [
+          7,
+          9
+        ],
+        "value": [
+          6,
+          8
+        ],
+        "compound": [
+          8,
+          8
+        ],
+        "query": [
+          5,
+          6
+        ],
+        "indirect": [
+          0,
+          6
+        ],
+        "guard": [
+          7,
+          9
+        ]
+      },
+      "routes": {
+        "rules": 59,
+        "guard": 5
+      }
+    }
+  }
+}
